@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-12-14T16:16:14.149827+00:00",
+  "runs": [
+    {
+      "branch": "proprietary",
+      "status": "complete",
+      "started_utc_approximate": "2026-12-14T15:15:37.192635+00:00",
+      "start_evidence": "Creation timestamp of original append-only run.log on this filesystem; inferred launch time, not a recorded monotonic start.",
+      "finished_utc": "2026-12-14T15:39:28.499402+00:00",
+      "elapsed_wall_seconds_approximate": 1431.306767,
+      "completed_final_cases": 14,
+      "total_cases": 14,
+      "model_seconds": 909.2645165746799,
+      "ranked_classification_seconds": 397.66554590384476,
+      "codemapper_extra_classification_seconds": 7.795428376412019,
+      "selective_review_seconds": 503.8035422944231,
+      "codemapper_discovery_elapsed_seconds_approximate": 450.2782995700836
+    },
+    {
+      "branch": "local",
+      "status": "running",
+      "started_utc_approximate": "2026-12-14T16:08:32.716980+00:00",
+      "start_evidence": "Creation timestamp of original append-only run.log on this filesystem; inferred launch time, not a recorded monotonic start.",
+      "finished_utc": null,
+      "elapsed_wall_seconds_approximate": 461.432847,
+      "completed_final_cases": 0,
+      "total_cases": 14,
+      "model_seconds": 441.5207977062091,
+      "ranked_classification_seconds": 437.24313912319485,
+      "codemapper_extra_classification_seconds": 4.277658583014272,
+      "selective_review_seconds": 0,
+      "codemapper_discovery": "Reused cached candidates; no new service calls."
+    }
+  ]
+}
