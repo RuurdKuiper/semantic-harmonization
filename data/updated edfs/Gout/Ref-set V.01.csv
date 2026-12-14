@@ -1,0 +1,1010 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Gout,ICD10CM,M10.461,"Other secondary gout, right knee",C2893520,"Other secondary gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.462,"Other secondary gout, left knee",C2893521,"Other secondary gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.0,Idiopathic gout,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10,Gout,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.469,"Other secondary gout, unspecified knee",C2893522,"Other secondary gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.471,"Other secondary gout, right ankle and foot",C2893523,"Other secondary gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.472,"Other secondary gout, left ankle and foot",C2893524,"Other secondary gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.479,"Other secondary gout, unspecified ankle and foot",C2893525,"Other secondary gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.48,"Other secondary gout, vertebrae",C2893526,"Other secondary gout, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.432,"Other secondary gout, left wrist",C2893510,"Other secondary gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.439,"Other secondary gout, unspecified wrist",C2893511,"Other secondary gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.441,"Other secondary gout, right hand",C2893512,"Other secondary gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.442,"Other secondary gout, left hand",C2893513,"Other secondary gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.449,"Other secondary gout, unspecified hand",C2893514,"Other secondary gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.45,"Other secondary gout, hip",C2893515,"Other secondary gout, hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.451,"Other secondary gout, right hip",C2893516,"Other secondary gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.452,"Other secondary gout, left hip",C2893517,"Other secondary gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.459,"Other secondary gout, unspecified hip",C2893518,"Other secondary gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.46,"Other secondary gout, knee",C2893519,"Other secondary gout, knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.121,"Lead-induced gout, right elbow",C2893422,"Lead-induced gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.122,"Lead-induced gout, left elbow",C2893423,"Lead-induced gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.129,"Lead-induced gout, unspecified elbow",C2893424,"Lead-induced gout, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.131,"Lead-induced gout, right wrist",C2893426,"Lead-induced gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.132,"Lead-induced gout, left wrist",C2893427,"Lead-induced gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.139,"Lead-induced gout, unspecified wrist",C2893428,"Lead-induced gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.141,"Lead-induced gout, right hand",C2893429,"Lead-induced gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M11.2,Chondrocalcinosis NOS,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,ICD10CM,M11.20,"Other chondrocalcinosis, unspecified site",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.21,"Other chondrocalcinosis, shoulder",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.211,"Other chondrocalcinosis, right shoulder",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.212,"Other chondrocalcinosis, left shoulder",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.219,"Other chondrocalcinosis, unspecified shoulder",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.22,"Other chondrocalcinosis, elbow",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.221,"Other chondrocalcinosis, right elbow",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.222,"Other chondrocalcinosis, left elbow",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.229,"Other chondrocalcinosis, unspecified elbow",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.23,"Other chondrocalcinosis, wrist",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.231,"Other chondrocalcinosis, right wrist",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.232,"Other chondrocalcinosis, left wrist",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.239,"Other chondrocalcinosis, unspecified wrist",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.24,"Other chondrocalcinosis, hand",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.241,"Other chondrocalcinosis, right hand",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.242,"Other chondrocalcinosis, left hand",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.249,"Other chondrocalcinosis, unspecified hand",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.25,"Other chondrocalcinosis, hip",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.251,"Other chondrocalcinosis, right hip",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.252,"Other chondrocalcinosis, left hip",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.259,"Other chondrocalcinosis, unspecified hip",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.26,"Other chondrocalcinosis, knee",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.261,"Other chondrocalcinosis, right knee",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.262,"Other chondrocalcinosis, left knee",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.269,"Other chondrocalcinosis, unspecified knee",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.27,"Other chondrocalcinosis, ankle and foot",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.271,"Other chondrocalcinosis, right ankle and foot",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.272,"Other chondrocalcinosis, left ankle and foot",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.279,"Other chondrocalcinosis, unspecified ankle and foot",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.28,"Other chondrocalcinosis, vertebrae",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M11.29,"Other chondrocalcinosis, multiple sites",-,-,exclude,Desc: code M11.2,E,GOUT,COV
+Gout,ICD10CM,M10.49,"Other secondary gout, multiple sites",C0837831,"Other secondary gout, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.44,"Other secondary gout, hand",C0837835,"Other secondary gout, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.47,"Other secondary gout, ankle and foot",C0837838,"Other secondary gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.41,"Other secondary gout, shoulder",C2893500,"Other secondary gout, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.411,"Other secondary gout, right shoulder",C2893501,"Other secondary gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.412,"Other secondary gout, left shoulder",C2893502,"Other secondary gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.419,"Other secondary gout, unspecified shoulder",C2893503,"Other secondary gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.42,"Other secondary gout, elbow",C2893504,"Other secondary gout, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.421,"Other secondary gout, right elbow",C2893505,"Other secondary gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.422,"Other secondary gout, left elbow",C2893506,"Other secondary gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.429,"Other secondary gout, unspecified elbow",C2893507,"Other secondary gout, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.43,"Other secondary gout, wrist",C2893508,"Other secondary gout, wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.431,"Other secondary gout, right wrist",C2893509,"Other secondary gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.031,"Idiopathic gout, right wrist",C2889661,"Idiopathic gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.029,"Idiopathic gout, unspecified elbow",C2889660,"Idiopathic gout, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.05,"Idiopathic gout, hip",C2889667,"Idiopathic gout, hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.049,"Idiopathic gout, unspecified hand",C2889666,"Idiopathic gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.052,"Idiopathic gout, left hip",C2889669,"Idiopathic gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.051,"Idiopathic gout, right hip",C2889668,"Idiopathic gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.039,"Idiopathic gout, unspecified wrist",C2889663,"Idiopathic gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.03,"Idiopathic gout, wrist",C2889663,"Idiopathic gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.032,"Idiopathic gout, left wrist",C2889662,"Idiopathic gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.042,"Idiopathic gout, left hand",C2889665,"Idiopathic gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.041,"Idiopathic gout, right hand",C2889664,"Idiopathic gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.17,"Lead-induced gout, ankle and foot",C0837808,"Lead-induced gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.019,"Idiopathic gout, unspecified shoulder",C2889656,"Idiopathic gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.012,"Idiopathic gout, left shoulder",C2889655,"Idiopathic gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.021,"Idiopathic gout, right elbow",C2889658,"Idiopathic gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.02,"Idiopathic gout, elbow",C2889657,"Idiopathic gout, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.011,"Idiopathic gout, right shoulder",C2889654,"Idiopathic gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.01,"Idiopathic gout, shoulder",C2889653,"Idiopathic gout, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.022,"Idiopathic gout, left elbow",C2889659,"Idiopathic gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.00,"Idiopathic gout, unspecified site",C0837800,"Idiopathic gout, site unspecified",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.19,"Lead-induced gout, multiple sites",C0837801,"Lead-induced gout, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.14,"Lead-induced gout, hand",C0837805,"Lead-induced gout, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.112,"Lead-induced gout, left shoulder",C2889681,"Lead-induced gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.27,"Drug-induced gout, ankle and foot",C0837818,"Drug-induced gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.111,"Lead-induced gout, right shoulder",C2889680,"Lead-induced gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.119,"Lead-induced gout, unspecified shoulder",C2889682,"Lead-induced gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.29,"Drug-induced gout, multiple sites",C0837811,Gout of multiple sites caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.10,"Lead-induced gout, unspecified site",C0837810,"Lead-induced gout, site unspecified",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.24,"Drug-induced gout, hand",C0837815,Gout of hand caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.059,"Idiopathic gout, unspecified hip",C2889670,"Idiopathic gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.061,"Idiopathic gout, right knee",C2889672,"Idiopathic gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.06,"Idiopathic gout, knee",C2889671,"Idiopathic gout, knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.08,"Idiopathic gout, vertebrae",C2889678,"Idiopathic gout, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.079,"Idiopathic gout, unspecified ankle and foot",C2889677,"Idiopathic gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.069,"Idiopathic gout, unspecified knee",C2889674,"Idiopathic gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.062,"Idiopathic gout, left knee",C2889673,"Idiopathic gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.072,"Idiopathic gout, left ankle and foot",C2889676,"Idiopathic gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.071,"Idiopathic gout, right ankle and foot",C2889675,"Idiopathic gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1290,"Lead-induced chronic gout, unspecified elbow, without tophus (tophi)",C2894090,"Lead-induced chronic gout, unspecified elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1310,"Lead-induced chronic gout, right wrist, without tophus (tophi)",C2894092,"Lead-induced chronic gout, right wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1291,"Lead-induced chronic gout, unspecified elbow, with tophus (tophi)",C2894091,"Lead-induced chronic gout, unspecified elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1320,"Lead-induced chronic gout, left wrist, without tophus (tophi)",C2894094,"Lead-induced chronic gout, left wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1311,"Lead-induced chronic gout, right wrist, with tophus (tophi)",C2894093,"Lead-induced chronic gout, right wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1390,"Lead-induced chronic gout, unspecified wrist, without tophus (tophi)",C2894096,"Lead-induced chronic gout, unspecified wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1321,"Lead-induced chronic gout, left wrist, with tophus (tophi)",C2894095,"Lead-induced chronic gout, left wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1410,"Lead-induced chronic gout, right hand, without tophus (tophi)",C2894098,"Lead-induced chronic gout, right hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1391,"Lead-induced chronic gout, unspecified wrist, with tophus (tophi)",C2894097,"Lead-induced chronic gout, unspecified wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1411,"Lead-induced chronic gout, right hand, with tophus (tophi)",C2894099,"Lead-induced chronic gout, right hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1111,"Lead-induced chronic gout, right shoulder, with tophus (tophi)",C2894081,"Lead-induced chronic gout, right shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1110,"Lead-induced chronic gout, right shoulder, without tophus (tophi)",C2894080,"Lead-induced chronic gout, right shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1121,"Lead-induced chronic gout, left shoulder, with tophus (tophi)",C2894083,"Lead-induced chronic gout, left shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1120,"Lead-induced chronic gout, left shoulder, without tophus (tophi)",C2894082,"Lead-induced chronic gout, left shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1191,"Lead-induced chronic gout, unspecified shoulder, with tophus (tophi)",C2894085,"Lead-induced chronic gout, unspecified shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1190,"Lead-induced chronic gout, unspecified shoulder, without tophus (tophi)",C2894084,"Lead-induced chronic gout, unspecified shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1211,"Lead-induced chronic gout, right elbow, with tophus (tophi)",C2894087,"Lead-induced chronic gout, right elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1210,"Lead-induced chronic gout, right elbow, without tophus (tophi)",C2894086,"Lead-induced chronic gout, right elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1221,"Lead-induced chronic gout, left elbow, with tophus (tophi)",C2894089,"Lead-induced chronic gout, left elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1220,"Lead-induced chronic gout, left elbow, without tophus (tophi)",C2894088,"Lead-induced chronic gout, left elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.23,"Drug-induced chronic gout, wrist",C3468699,"Drug-induced chronic gout, wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.25,"Drug-induced chronic gout, hip",C3468694,"Drug-induced chronic gout, hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.24,"Drug-induced chronic gout, hand",C3468693,"Drug-induced chronic gout, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.22,"Drug-induced chronic gout, elbow",C3468692,"Drug-induced chronic gout, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.27,"Drug-induced chronic gout, ankle and foot",C3468691,"Drug-induced chronic gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.28,"Drug-induced chronic gout, vertebrae",C3468698,"Drug-induced chronic gout, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.21,"Drug-induced chronic gout, shoulder",C3468697,"Drug-induced chronic gout, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.29,"Drug-induced chronic gout, multiple sites",C3468696,"Drug-induced chronic gout, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.26,"Drug-induced chronic gout, knee",C3468695,"Drug-induced chronic gout, knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2,Drug-induced chronic gout,C3468690,Chronic gout caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0521,"Idiopathic chronic gout, left hip, with tophus (tophi)",C2894059,"Idiopathic chronic gout, left hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.049,"Idiopathic chronic gout, unspecified hand",C2894290,"Idiopathic chronic gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0410,"Idiopathic chronic gout, right hand, without tophus (tophi)",C2894050,"Idiopathic chronic gout, right hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.28X1,"Drug-induced chronic gout, vertebrae, with tophus (tophi)",C2894171,"Drug-induced chronic gout, vertebrae, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.051,"Idiopathic chronic gout, right hip",C2894292,"Idiopathic chronic gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.28X0,"Drug-induced chronic gout, vertebrae, without tophus (tophi)",C2894170,"Drug-induced chronic gout, vertebrae, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.05,"Idiopathic chronic gout, hip",C2894291,"Idiopathic chronic gout, hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0420,"Idiopathic chronic gout, left hand, without tophus (tophi)",C2894052,"Idiopathic chronic gout, left hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.29X1,"Drug-induced chronic gout, multiple sites, with tophus (tophi)",C2894173,"Drug-induced chronic gout, multiple sites, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.059,"Idiopathic chronic gout, unspecified hip",C2894294,"Idiopathic chronic gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0411,"Idiopathic chronic gout, right hand, with tophus (tophi)",C2894051,"Idiopathic chronic gout, right hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.29X0,"Drug-induced chronic gout, multiple sites, without tophus (tophi)",C2894172,Chronic gout of multiple sites without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.052,"Idiopathic chronic gout, left hip",C2894293,"Idiopathic chronic gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0490,"Idiopathic chronic gout, unspecified hand, without tophus (tophi)",C2894054,"Idiopathic chronic gout, unspecified hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.30X1,"Chronic gout due to renal impairment, unspecified site, with tophus (tophi)",C2894175,"Chronic gout due to renal impairment, unspecified site, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.061,"Idiopathic chronic gout, right knee",C2894296,"Idiopathic chronic gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0421,"Idiopathic chronic gout, left hand, with tophus (tophi)",C2894053,"Idiopathic chronic gout, left hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.30X0,"Chronic gout due to renal impairment, unspecified site, without tophus (tophi)",C2894174,"Chronic gout due to renal impairment, unspecified site, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.06,"Idiopathic chronic gout, knee",C2894295,"Idiopathic chronic gout, knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0510,"Idiopathic chronic gout, right hip, without tophus (tophi)",C2894056,"Idiopathic chronic gout, right hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3111,"Chronic gout due to renal impairment, right shoulder, with tophus (tophi)",C2894177,"Chronic gout due to renal impairment, right shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.069,"Idiopathic chronic gout, unspecified knee",C2894298,"Idiopathic chronic gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0491,"Idiopathic chronic gout, unspecified hand, with tophus (tophi)",C2894055,"Idiopathic chronic gout, unspecified hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3110,"Chronic gout due to renal impairment, right shoulder, without tophus (tophi)",C2894176,"Chronic gout due to renal impairment, right shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.062,"Idiopathic chronic gout, left knee",C2894297,"Idiopathic chronic gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0520,"Idiopathic chronic gout, left hip, without tophus (tophi)",C2894058,"Idiopathic chronic gout, left hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3121,"Chronic gout due to renal impairment, left shoulder, with tophus (tophi)",C2894179,"Chronic gout due to renal impairment, left shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0511,"Idiopathic chronic gout, right hip, with tophus (tophi)",C2894057,"Idiopathic chronic gout, right hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3120,"Chronic gout due to renal impairment, left shoulder, without tophus (tophi)",C2894178,"Chronic gout due to renal impairment, left shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.07,"Idiopathic chronic gout, ankle and foot",C2894299,"Idiopathic chronic gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0391,"Idiopathic chronic gout, unspecified wrist, with tophus (tophi)",C2894049,"Idiopathic chronic gout, unspecified wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0390,"Idiopathic chronic gout, unspecified wrist, without tophus (tophi)",C2894048,"Idiopathic chronic gout, unspecified wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2791,"Drug-induced chronic gout, unspecified ankle and foot, with tophus (tophi)",C2894169,"Drug-induced chronic gout, unspecified ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2620,"Drug-induced chronic gout, left knee, without tophus (tophi)",C2894160,"Drug-induced chronic gout, left knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.022,"Idiopathic chronic gout, left elbow",C2894281,"Idiopathic chronic gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.021,"Idiopathic chronic gout, right elbow",C2894280,"Idiopathic chronic gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0221,"Idiopathic chronic gout, left elbow, with tophus (tophi)",C2894041,"Idiopathic chronic gout, left elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2690,"Drug-induced chronic gout, unspecified knee, without tophus (tophi)",C2894162,"Drug-induced chronic gout, unspecified knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.03,"Idiopathic chronic gout, wrist",C2894283,"Idiopathic chronic gout, wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0220,"Idiopathic chronic gout, left elbow, without tophus (tophi)",C2894040,"Idiopathic chronic gout, left elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2621,"Drug-induced chronic gout, left knee, with tophus (tophi)",C2894161,"Drug-induced chronic gout, left knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.029,"Idiopathic chronic gout, unspecified elbow",C2894282,"Idiopathic chronic gout, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0291,"Idiopathic chronic gout, unspecified elbow, with tophus (tophi)",C2894043,"Idiopathic chronic gout, unspecified elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2710,"Drug-induced chronic gout, right ankle and foot, without tophus (tophi)",C2894164,"Drug-induced chronic gout, right ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.032,"Idiopathic chronic gout, left wrist",C2894285,"Idiopathic chronic gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0290,"Idiopathic chronic gout, unspecified elbow, without tophus (tophi)",C2894042,"Idiopathic chronic gout, unspecified elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2691,"Drug-induced chronic gout, unspecified knee, with tophus (tophi)",C2894163,"Drug-induced chronic gout, unspecified knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.031,"Idiopathic chronic gout, right wrist",C2894284,"Idiopathic chronic gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0311,"Idiopathic chronic gout, right wrist, with tophus (tophi)",C2894045,"Idiopathic chronic gout, right wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2720,"Drug-induced chronic gout, left ankle and foot, without tophus (tophi)",C2894166,"Drug-induced chronic gout, left ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.04,"Idiopathic chronic gout, hand",C2894287,"Idiopathic chronic gout, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0310,"Idiopathic chronic gout, right wrist, without tophus (tophi)",C2894044,"Idiopathic chronic gout, right wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2711,"Drug-induced chronic gout, right ankle and foot, with tophus (tophi)",C2894165,"Drug-induced chronic gout, right ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.039,"Idiopathic chronic gout, unspecified wrist",C2894286,"Idiopathic chronic gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0321,"Idiopathic chronic gout, left wrist, with tophus (tophi)",C2894047,"Idiopathic chronic gout, left wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2790,"Drug-induced chronic gout, unspecified ankle and foot, without tophus (tophi)",C2894168,"Drug-induced chronic gout, unspecified ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.042,"Idiopathic chronic gout, left hand",C2894289,"Idiopathic chronic gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0320,"Idiopathic chronic gout, left wrist, without tophus (tophi)",C2894046,"Idiopathic chronic gout, left wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2721,"Drug-induced chronic gout, left ankle and foot, with tophus (tophi)",C2894167,"Drug-induced chronic gout, left ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.041,"Idiopathic chronic gout, right hand",C2894288,"Idiopathic chronic gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0720,"Idiopathic chronic gout, left ankle and foot, without tophus (tophi)",C2894070,"Idiopathic chronic gout, left ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3321,"Chronic gout due to renal impairment, left wrist, with tophus (tophi)",C2894191,"Chronic gout due to renal impairment, left wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3320,"Chronic gout due to renal impairment, left wrist, without tophus (tophi)",C2894190,"Chronic gout due to renal impairment, left wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0790,"Idiopathic chronic gout, unspecified ankle and foot, without tophus (tophi)",C2894072,"Idiopathic chronic gout, unspecified ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3391,"Chronic gout due to renal impairment, unspecified wrist, with tophus (tophi)",C2894193,"Chronic gout due to renal impairment, unspecified wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0721,"Idiopathic chronic gout, left ankle and foot, with tophus (tophi)",C2894071,"Idiopathic chronic gout, left ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3390,"Chronic gout due to renal impairment, unspecified wrist, without tophus (tophi)",C2894192,"Chronic gout due to renal impairment, unspecified wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.08X0,"Idiopathic chronic gout, vertebrae, without tophus (tophi)",C2894074,"Idiopathic chronic gout, vertebrae, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3411,"Chronic gout due to renal impairment, right hand, with tophus (tophi)",C2894195,"Chronic gout due to renal impairment, right hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0791,"Idiopathic chronic gout, unspecified ankle and foot, with tophus (tophi)",C2894073,"Idiopathic chronic gout, unspecified ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3410,"Chronic gout due to renal impairment, right hand, without tophus (tophi)",C2894194,"Chronic gout due to renal impairment, right hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.09X0,"Idiopathic chronic gout, multiple sites, without tophus (tophi)",C2894076,"Idiopathic chronic gout, multiple sites, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3421,"Chronic gout due to renal impairment, left hand, with tophus (tophi)",C2894197,"Chronic gout due to renal impairment, left hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.08X1,"Idiopathic chronic gout, vertebrae, with tophus (tophi)",C2894075,"Idiopathic chronic gout, vertebrae, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3420,"Chronic gout due to renal impairment, left hand, without tophus (tophi)",C2894196,"Chronic gout due to renal impairment, left hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.10X0,"Lead-induced chronic gout, unspecified site, without tophus (tophi)",C2894078,"Lead-induced chronic gout, unspecified site, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3491,"Chronic gout due to renal impairment, unspecified hand, with tophus (tophi)",C2894199,"Chronic gout due to renal impairment, unspecified hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.09X1,"Idiopathic chronic gout, multiple sites, with tophus (tophi)",C2894077,"Idiopathic chronic gout, multiple sites, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3490,"Chronic gout due to renal impairment, unspecified hand, without tophus (tophi)",C2894198,"Chronic gout due to renal impairment, unspecified hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.10X1,"Lead-induced chronic gout, unspecified site, with tophus (tophi)",C2894079,"Lead-induced chronic gout, unspecified site, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3190,"Chronic gout due to renal impairment, unspecified shoulder, without tophus (tophi)",C2894180,"Chronic gout due to renal impairment, unspecified shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0591,"Idiopathic chronic gout, unspecified hip, with tophus (tophi)",C2894061,"Idiopathic chronic gout, unspecified hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3210,"Chronic gout due to renal impairment, right elbow, without tophus (tophi)",C2894182,"Chronic gout due to renal impairment, right elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0590,"Idiopathic chronic gout, unspecified hip, without tophus (tophi)",C2894060,"Idiopathic chronic gout, unspecified hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3191,"Chronic gout due to renal impairment, unspecified shoulder, with tophus (tophi)",C2894181,"Chronic gout due to renal impairment, unspecified shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0611,"Idiopathic chronic gout, right knee, with tophus (tophi)",C2894063,"Idiopathic chronic gout, right knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3220,"Chronic gout due to renal impairment, left elbow, without tophus (tophi)",C2894184,"Chronic gout due to renal impairment, left elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0610,"Idiopathic chronic gout, right knee, without tophus (tophi)",C2894062,"Idiopathic chronic gout, right knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3211,"Chronic gout due to renal impairment, right elbow, with tophus (tophi)",C2894183,"Chronic gout due to renal impairment, right elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0621,"Idiopathic chronic gout, left knee, with tophus (tophi)",C2894065,"Idiopathic chronic gout, left knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3290,"Chronic gout due to renal impairment, unspecified elbow, without tophus (tophi)",C2894186,"Chronic gout due to renal impairment, unspecified elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0620,"Idiopathic chronic gout, left knee, without tophus (tophi)",C2894064,"Idiopathic chronic gout, left knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3221,"Chronic gout due to renal impairment, left elbow, with tophus (tophi)",C2894185,"Chronic gout due to renal impairment, left elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0691,"Idiopathic chronic gout, unspecified knee, with tophus (tophi)",C2894067,"Idiopathic chronic gout, unspecified knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3310,"Chronic gout due to renal impairment, right wrist, without tophus (tophi)",C2894188,"Chronic gout due to renal impairment, right wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0690,"Idiopathic chronic gout, unspecified knee, without tophus (tophi)",C2894066,"Idiopathic chronic gout, unspecified knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3291,"Chronic gout due to renal impairment, unspecified elbow, with tophus (tophi)",C2894187,"Chronic gout due to renal impairment, unspecified elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0711,"Idiopathic chronic gout, right ankle and foot, with tophus (tophi)",C2894069,"Idiopathic chronic gout, right ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0710,"Idiopathic chronic gout, right ankle and foot, without tophus (tophi)",C2894068,"Idiopathic chronic gout, right ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3311,"Chronic gout due to renal impairment, right wrist, with tophus (tophi)",C2894189,"Chronic gout due to renal impairment, right wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2221,"Drug-induced chronic gout, left elbow, with tophus (tophi)",C2894137,"Drug-induced chronic gout, left elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4690,"Other secondary chronic gout, unspecified knee, without tophus (tophi)",C2894258,"Other secondary chronic gout, unspecified knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.339,"Chronic gout due to renal impairment, unspecified wrist",C2894379,"Chronic gout due to renal impairment, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2220,"Drug-induced chronic gout, left elbow, without tophus (tophi)",C2894136,"Drug-induced chronic gout, left elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4621,"Other secondary chronic gout, left knee, with tophus (tophi)",C2894257,"Other secondary chronic gout, left knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.332,"Chronic gout due to renal impairment, left wrist",C2894378,"Chronic gout due to renal impairment, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.33,"Chronic gout due to renal impairment, wrist",C3468709,"Chronic gout due to renal impairment, wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2291,"Drug-induced chronic gout, unspecified elbow, with tophus (tophi)",C2894139,"Drug-induced chronic gout, unspecified elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2290,"Drug-induced chronic gout, unspecified elbow, without tophus (tophi)",C2894138,"Drug-induced chronic gout, unspecified elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4691,"Other secondary chronic gout, unspecified knee, with tophus (tophi)",C2894259,"Other secondary chronic gout, unspecified knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.31,"Chronic gout due to renal impairment, shoulder",C3468707,"Chronic gout due to renal impairment, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.32,"Chronic gout due to renal impairment, elbow",C3468702,"Chronic gout due to renal impairment, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3,Chronic gout due to renal impairment,C3468700,Chronic gout due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4520,"Other secondary chronic gout, left hip, without tophus (tophi)",C2894250,"Other secondary chronic gout, left hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.319,"Chronic gout due to renal impairment, unspecified shoulder",C2894371,"Chronic gout due to renal impairment, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.312,"Chronic gout due to renal impairment, left shoulder",C2894370,"Chronic gout due to renal impairment, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2121,"Drug-induced chronic gout, left shoulder, with tophus (tophi)",C2894131,"Drug-induced chronic gout, left shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4590,"Other secondary chronic gout, unspecified hip, without tophus (tophi)",C2894252,"Other secondary chronic gout, unspecified hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.321,"Chronic gout due to renal impairment, right elbow",C2894373,"Chronic gout due to renal impairment, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2120,"Drug-induced chronic gout, left shoulder, without tophus (tophi)",C2894130,"Drug-induced chronic gout, left shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4521,"Other secondary chronic gout, left hip, with tophus (tophi)",C2894251,"Other secondary chronic gout, left hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2191,"Drug-induced chronic gout, unspecified shoulder, with tophus (tophi)",C2894133,"Drug-induced chronic gout, unspecified shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4610,"Other secondary chronic gout, right knee, without tophus (tophi)",C2894254,"Other secondary chronic gout, right knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.329,"Chronic gout due to renal impairment, unspecified elbow",C2894375,"Chronic gout due to renal impairment, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2190,"Drug-induced chronic gout, unspecified shoulder, without tophus (tophi)",C2894132,"Drug-induced chronic gout, unspecified shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4591,"Other secondary chronic gout, unspecified hip, with tophus (tophi)",C2894253,"Other secondary chronic gout, unspecified hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.322,"Chronic gout due to renal impairment, left elbow",C2894374,"Chronic gout due to renal impairment, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2211,"Drug-induced chronic gout, right elbow, with tophus (tophi)",C2894135,"Drug-induced chronic gout, right elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4620,"Other secondary chronic gout, left knee, without tophus (tophi)",C2894256,"Other secondary chronic gout, left knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.331,"Chronic gout due to renal impairment, right wrist",C2894377,"Chronic gout due to renal impairment, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2210,"Drug-induced chronic gout, right elbow, without tophus (tophi)",C2894134,"Drug-induced chronic gout, right elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4611,"Other secondary chronic gout, right knee, with tophus (tophi)",C2894255,"Other secondary chronic gout, right knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.20X0,"Drug-induced chronic gout, unspecified site, without tophus (tophi)",C2894126,"Drug-induced chronic gout, unspecified site, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4491,"Other secondary chronic gout, unspecified hand, with tophus (tophi)",C2894247,"Other secondary chronic gout, unspecified hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.19X1,"Lead-induced chronic gout, multiple sites, with tophus (tophi)",C2894125,"Lead-induced chronic gout, multiple sites, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4490,"Other secondary chronic gout, unspecified hand, without tophus (tophi)",C2894246,"Other secondary chronic gout, unspecified hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.30,"Chronic gout due to renal impairment, unspecified site",C2894367,"Chronic gout due to renal impairment, unspecified site",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2110,"Drug-induced chronic gout, right shoulder, without tophus (tophi)",C2894128,"Drug-induced chronic gout, right shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4511,"Other secondary chronic gout, right hip, with tophus (tophi)",C2894249,"Other secondary chronic gout, right hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.139,"Lead-induced chronic gout, unspecified wrist",C3468719,"Lead-induced chronic gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.13,"Lead-induced chronic gout, wrist",C3468719,"Lead-induced chronic gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.20X1,"Drug-induced chronic gout, unspecified site, with tophus (tophi)",C2894127,"Drug-induced chronic gout, unspecified site, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4510,"Other secondary chronic gout, right hip, without tophus (tophi)",C2894248,"Other secondary chronic gout, right hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.311,"Chronic gout due to renal impairment, right shoulder",C2894369,"Chronic gout due to renal impairment, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.18,"Lead-induced chronic gout, vertebrae",C3468718,"Lead-induced chronic gout, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2111,"Drug-induced chronic gout, right shoulder, with tophus (tophi)",C2894129,"Drug-induced chronic gout, right shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.14,"Lead-induced chronic gout, hand",C3468713,"Lead-induced chronic gout, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.12,"Lead-induced chronic gout, elbow",C3468712,"Lead-induced chronic gout, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.17,"Lead-induced chronic gout, ankle and foot",C3468711,"Lead-induced chronic gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1,Lead-induced chronic gout,C3468710,Chronic gout caused by lead,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.11,"Lead-induced chronic gout, shoulder",C3468717,"Lead-induced chronic gout, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.19,"Lead-induced chronic gout, multiple sites",C3468716,"Lead-induced chronic gout, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.16,"Lead-induced chronic gout, knee",C3468715,"Lead-induced chronic gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.169,"Lead-induced chronic gout, unspecified knee",C3468715,"Lead-induced chronic gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.15,"Lead-induced chronic gout, hip",C3468714,"Lead-induced chronic gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.159,"Lead-induced chronic gout, unspecified hip",C3468714,"Lead-induced chronic gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1790,"Lead-induced chronic gout, unspecified ankle and foot, without tophus (tophi)",C2894120,"Lead-induced chronic gout, unspecified ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4391,"Other secondary chronic gout, unspecified wrist, with tophus (tophi)",C2894241,"Other secondary chronic gout, unspecified wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.272,"Drug-induced chronic gout, left ankle and foot",C2894362,"Drug-induced chronic gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4390,"Other secondary chronic gout, unspecified wrist, without tophus (tophi)",C2894240,"Other secondary chronic gout, unspecified wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.271,"Drug-induced chronic gout, right ankle and foot",C2894361,"Drug-induced chronic gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.18X0,"Lead-induced chronic gout, vertebrae, without tophus (tophi)",C2894122,"Lead-induced chronic gout, vertebrae, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4411,"Other secondary chronic gout, right hand, with tophus (tophi)",C2894243,"Other secondary chronic gout, right hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1791,"Lead-induced chronic gout, unspecified ankle and foot, with tophus (tophi)",C2894121,"Lead-induced chronic gout, unspecified ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4410,"Other secondary chronic gout, right hand, without tophus (tophi)",C2894242,"Other secondary chronic gout, right hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.279,"Drug-induced chronic gout, unspecified ankle and foot",C2894363,"Drug-induced chronic gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.19X0,"Lead-induced chronic gout, multiple sites, without tophus (tophi)",C2894124,"Lead-induced chronic gout, multiple sites, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4421,"Other secondary chronic gout, left hand, with tophus (tophi)",C2894245,"Other secondary chronic gout, left hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.18X1,"Lead-induced chronic gout, vertebrae, with tophus (tophi)",C2894123,"Lead-induced chronic gout, vertebrae, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4420,"Other secondary chronic gout, left hand, without tophus (tophi)",C2894244,"Other secondary chronic gout, left hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0210,"Idiopathic chronic gout, right elbow, without tophus (tophi)",C2894038,"Idiopathic chronic gout, right elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2611,"Drug-induced chronic gout, right knee, with tophus (tophi)",C2894159,"Drug-induced chronic gout, right knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0191,"Idiopathic chronic gout, unspecified shoulder, with tophus (tophi)",C2894037,"Idiopathic chronic gout, unspecified shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2610,"Drug-induced chronic gout, right knee, without tophus (tophi)",C2894158,"Drug-induced chronic gout, right knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.02,"Idiopathic chronic gout, elbow",C2894279,"Idiopathic chronic gout, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0211,"Idiopathic chronic gout, right elbow, with tophus (tophi)",C2894039,"Idiopathic chronic gout, right elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.9XX0,"Chronic gout, unspecified, without tophus (tophi)",C2894270,"Chronic gout, unspecified, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.369,"Chronic gout due to renal impairment, unspecified knee",C2894391,"Chronic gout due to renal impairment, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.362,"Chronic gout due to renal impairment, left knee",C2894390,"Chronic gout due to renal impairment, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.00X0,"Idiopathic chronic gout, unspecified site, without tophus (tophi)",C2894030,"Idiopathic chronic gout, unspecified site, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2491,"Drug-induced chronic gout, unspecified hand, with tophus (tophi)",C2894151,"Drug-induced chronic gout, unspecified hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.371,"Chronic gout due to renal impairment, right ankle and foot",C2894393,"Chronic gout due to renal impairment, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2490,"Drug-induced chronic gout, unspecified hand, without tophus (tophi)",C2894150,"Drug-induced chronic gout, unspecified hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.9XX1,"Chronic gout, unspecified, with tophus (tophi)",C2894271,"Chronic gout, unspecified, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.37,"Chronic gout due to renal impairment, ankle and foot",C2894392,"Chronic gout due to renal impairment, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0110,"Idiopathic chronic gout, right shoulder, without tophus (tophi)",C2894032,"Idiopathic chronic gout, right shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2511,"Drug-induced chronic gout, right hip, with tophus (tophi)",C2894153,"Drug-induced chronic gout, right hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.00,"Idiopathic chronic gout, unspecified site",C2894274,"Idiopathic chronic gout, unspecified site",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.379,"Chronic gout due to renal impairment, unsp ankle and foot",C2894395,"Chronic gout due to renal impairment, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.00X1,"Idiopathic chronic gout, unspecified site, with tophus (tophi)",C2894031,"Idiopathic chronic gout, unspecified site, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2510,"Drug-induced chronic gout, right hip, without tophus (tophi)",C2894152,"Drug-induced chronic gout, right hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0,Idiopathic chronic gout,C2894273,Idiopathic chronic gout,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.372,"Chronic gout due to renal impairment, left ankle and foot",C2894394,"Chronic gout due to renal impairment, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.1,Lead-induced gout,C0409911,Gout caused by lead,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0120,"Idiopathic chronic gout, left shoulder, without tophus (tophi)",C2894034,"Idiopathic chronic gout, left shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2521,"Drug-induced chronic gout, left hip, with tophus (tophi)",C2894155,"Drug-induced chronic gout, left hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.011,"Idiopathic chronic gout, right shoulder",C2894276,"Idiopathic chronic gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.39,"Chronic gout due to renal impairment, multiple sites",C2894397,"Chronic gout due to renal impairment, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.2,Drug-induced gout,C0409910,Gout secondary to drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.20,"Drug-induced gout, unspecified site",C0409910,Gout secondary to drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0111,"Idiopathic chronic gout, right shoulder, with tophus (tophi)",C2894033,"Idiopathic chronic gout, right shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2520,"Drug-induced chronic gout, left hip, without tophus (tophi)",C2894154,"Drug-induced chronic gout, left hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.01,"Idiopathic chronic gout, shoulder",C2894275,"Idiopathic chronic gout, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.38,"Chronic gout due to renal impairment, vertebrae",C2894396,"Chronic gout due to renal impairment, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0190,"Idiopathic chronic gout, unspecified shoulder, without tophus (tophi)",C2894036,"Idiopathic chronic gout, unspecified shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2591,"Drug-induced chronic gout, unspecified hip, with tophus (tophi)",C2894157,"Drug-induced chronic gout, unspecified hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.019,"Idiopathic chronic gout, unspecified shoulder",C2894278,"Idiopathic chronic gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.40,"Other secondary chronic gout, unspecified site",C2894399,"Other secondary chronic gout, unspecified site",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.0121,"Idiopathic chronic gout, left shoulder, with tophus (tophi)",C2894035,"Idiopathic chronic gout, left shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2590,"Drug-induced chronic gout, unspecified hip, without tophus (tophi)",C2894156,"Drug-induced chronic gout, unspecified hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.012,"Idiopathic chronic gout, left shoulder",C2894277,"Idiopathic chronic gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4,Other secondary chronic gout,C2894398,Other secondary chronic gout,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2420,"Drug-induced chronic gout, left hand, without tophus (tophi)",C2894148,"Drug-induced chronic gout, left hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.49X1,"Other secondary chronic gout, multiple sites, with tophus (tophi)",C2894269,"Other secondary chronic gout, multiple sites, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2411,"Drug-induced chronic gout, right hand, with tophus (tophi)",C2894147,"Drug-induced chronic gout, right hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.49X0,"Other secondary chronic gout, multiple sites, without tophus (tophi)",C2894268,"Other secondary chronic gout, multiple sites, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.361,"Chronic gout due to renal impairment, right knee",C2894389,"Chronic gout due to renal impairment, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2421,"Drug-induced chronic gout, left hand, with tophus (tophi)",C2894149,"Drug-induced chronic gout, left hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.16,"Lead-induced gout, knee",C3468735,"Lead-induced gout, knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.15,"Lead-induced gout, hip",C3468734,"Lead-induced gout, hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.12,"Lead-induced gout, elbow",C3468732,"Lead-induced gout, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.13,"Lead-induced gout, wrist",C3468739,"Lead-induced gout, wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A,Chronic gout,C0268108,Chronic gouty arthritis,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.18,"Lead-induced gout, vertebrae",C3468738,"Lead-induced gout, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.11,"Lead-induced gout, shoulder",C3468737,"Lead-induced gout, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.34,"Chronic gout due to renal impairment, hand",C2894380,"Chronic gout due to renal impairment, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2310,"Drug-induced chronic gout, right wrist, without tophus (tophi)",C2894140,"Drug-induced chronic gout, right wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4711,"Other secondary chronic gout, right ankle and foot, with tophus (tophi)",C2894261,"Other secondary chronic gout, right ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.342,"Chronic gout due to renal impairment, left hand",C2894382,"Chronic gout due to renal impairment, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4710,"Other secondary chronic gout, right ankle and foot, without tophus (tophi)",C2894260,"Other secondary chronic gout, right ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.341,"Chronic gout due to renal impairment, right hand",C2894381,"Chronic gout due to renal impairment, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2320,"Drug-induced chronic gout, left wrist, without tophus (tophi)",C2894142,"Drug-induced chronic gout, left wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4721,"Other secondary chronic gout, left ankle and foot, with tophus (tophi)",C2894263,"Other secondary chronic gout, left ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.35,"Chronic gout due to renal impairment, hip",C2894384,"Chronic gout due to renal impairment, hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2311,"Drug-induced chronic gout, right wrist, with tophus (tophi)",C2894141,"Drug-induced chronic gout, right wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4720,"Other secondary chronic gout, left ankle and foot, without tophus (tophi)",C2894262,"Other secondary chronic gout, left ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.349,"Chronic gout due to renal impairment, unspecified hand",C2894383,"Chronic gout due to renal impairment, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2390,"Drug-induced chronic gout, unspecified wrist, without tophus (tophi)",C2894144,"Drug-induced chronic gout, unspecified wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4791,"Other secondary chronic gout, unspecified ankle and foot, with tophus (tophi)",C2894265,"Other secondary chronic gout, unspecified ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.352,"Chronic gout due to renal impairment, left hip",C2894386,"Chronic gout due to renal impairment, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2321,"Drug-induced chronic gout, left wrist, with tophus (tophi)",C2894143,"Drug-induced chronic gout, left wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4790,"Other secondary chronic gout, unspecified ankle and foot, without tophus (tophi)",C2894264,"Other secondary chronic gout, unspecified ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.351,"Chronic gout due to renal impairment, right hip",C2894385,"Chronic gout due to renal impairment, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2410,"Drug-induced chronic gout, right hand, without tophus (tophi)",C2894146,"Drug-induced chronic gout, right hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.48X1,"Other secondary chronic gout, vertebrae, with tophus (tophi)",C2894267,"Other secondary chronic gout, vertebrae, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.36,"Chronic gout due to renal impairment, knee",C2894388,"Chronic gout due to renal impairment, knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.2391,"Drug-induced chronic gout, unspecified wrist, with tophus (tophi)",C2894145,"Drug-induced chronic gout, unspecified wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.48X0,"Other secondary chronic gout, vertebrae, without tophus (tophi)",C2894266,"Other secondary chronic gout, vertebrae, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.359,"Chronic gout due to renal impairment, unspecified hip",C2894387,"Chronic gout due to renal impairment, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.351,"Gout due to renal impairment, right hip",C2893487,"Gout due to renal impairment, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3720,"Chronic gout due to renal impairment, left ankle and foot, without tophus (tophi)",C2894214,"Chronic gout due to renal impairment, left ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.20,"Drug-induced chronic gout, unspecified site",C2894335,"Drug-induced chronic gout, unspecified site",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.352,"Gout due to renal impairment, left hip",C2893488,"Gout due to renal impairment, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3711,"Chronic gout due to renal impairment, right ankle and foot, with tophus (tophi)",C2894213,"Chronic gout due to renal impairment, right ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.359,"Gout due to renal impairment, unspecified hip",C2893489,"Gout due to renal impairment, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3790,"Chronic gout due to renal impairment, unspecified ankle and foot, without tophus (tophi)",C2894216,"Chronic gout due to renal impairment, unspecified ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.211,"Drug-induced chronic gout, right shoulder",C2894337,"Drug-induced chronic gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3721,"Chronic gout due to renal impairment, left ankle and foot, with tophus (tophi)",C2894215,"Chronic gout due to renal impairment, left ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.38X0,"Chronic gout due to renal impairment, vertebrae, without tophus (tophi)",C2894218,"Chronic gout due to renal impairment, vertebrae, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.219,"Drug-induced chronic gout, unspecified shoulder",C2894339,"Drug-induced chronic gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3791,"Chronic gout due to renal impairment, unspecified ankle and foot, with tophus (tophi)",C2894217,"Chronic gout due to renal impairment, unspecified ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.212,"Drug-induced chronic gout, left shoulder",C2894338,"Drug-induced chronic gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.38X1,"Chronic gout due to renal impairment, vertebrae, with tophus (tophi)",C2894219,"Chronic gout due to renal impairment, vertebrae, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.332,"Gout due to renal impairment, left wrist",C2893480,"Gout due to renal impairment, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.339,"Gout due to renal impairment, unspecified wrist",C2893481,"Gout due to renal impairment, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.34,"Gout due to renal impairment, hand",C2893482,Gout of hand due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.341,"Gout due to renal impairment, right hand",C2893483,"Gout due to renal impairment, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3690,"Chronic gout due to renal impairment, unspecified knee, without tophus (tophi)",C2894210,"Chronic gout due to renal impairment, unspecified knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.179,"Lead-induced chronic gout, unspecified ankle and foot",C2894331,"Lead-induced chronic gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.342,"Gout due to renal impairment, left hand",C2893484,"Gout due to renal impairment, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.172,"Lead-induced chronic gout, left ankle and foot",C2894330,"Lead-induced chronic gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.349,"Gout due to renal impairment, unspecified hand",C2893485,"Gout due to renal impairment, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3710,"Chronic gout due to renal impairment, right ankle and foot, without tophus (tophi)",C2894212,"Chronic gout due to renal impairment, right ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.35,"Gout due to renal impairment, hip",C2893486,Gout of hip due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3691,"Chronic gout due to renal impairment, unspecified knee, with tophus (tophi)",C2894211,"Chronic gout due to renal impairment, unspecified knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.322,"Gout due to renal impairment, left elbow",C2893476,"Gout due to renal impairment, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3521,"Chronic gout due to renal impairment, left hip, with tophus (tophi)",C2894203,"Chronic gout due to renal impairment, left hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.329,"Gout due to renal impairment, unspecified elbow",C2893477,"Gout due to renal impairment, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3520,"Chronic gout due to renal impairment, left hip, without tophus (tophi)",C2894202,"Chronic gout due to renal impairment, left hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.152,"Lead-induced chronic gout, left hip",C2894323,"Lead-induced chronic gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.33,"Gout due to renal impairment, wrist",C2893478,Gout of wrist due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3591,"Chronic gout due to renal impairment, unspecified hip, with tophus (tophi)",C2894205,"Chronic gout due to renal impairment, unspecified hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.162,"Lead-induced chronic gout, left knee",C2894326,"Lead-induced chronic gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.331,"Gout due to renal impairment, right wrist",C2893479,"Gout due to renal impairment, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3590,"Chronic gout due to renal impairment, unspecified hip, without tophus (tophi)",C2894204,"Chronic gout due to renal impairment, unspecified hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.161,"Lead-induced chronic gout, right knee",C2894325,"Lead-induced chronic gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3611,"Chronic gout due to renal impairment, right knee, with tophus (tophi)",C2894207,"Chronic gout due to renal impairment, right knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3610,"Chronic gout due to renal impairment, right knee, without tophus (tophi)",C2894206,"Chronic gout due to renal impairment, right knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3621,"Chronic gout due to renal impairment, left knee, with tophus (tophi)",C2894209,"Chronic gout due to renal impairment, left knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3620,"Chronic gout due to renal impairment, left knee, without tophus (tophi)",C2894208,"Chronic gout due to renal impairment, left knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.171,"Lead-induced chronic gout, right ankle and foot",C2894329,"Lead-induced chronic gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.30,"Gout due to renal impairment, unspecified site",C2893470,"Gout due to renal impairment, unspecified site",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.31,"Gout due to renal impairment, shoulder",C2893471,Gout of shoulder due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.319,"Gout due to renal impairment, unspecified shoulder",C2893471,Gout of shoulder due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.311,"Gout due to renal impairment, right shoulder",C2893472,"Gout due to renal impairment, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.142,"Lead-induced chronic gout, left hand",C2894320,"Lead-induced chronic gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.312,"Gout due to renal impairment, left shoulder",C2893473,"Gout due to renal impairment, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.32,"Gout due to renal impairment, elbow",C2893474,Gout of elbow due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3511,"Chronic gout due to renal impairment, right hip, with tophus (tophi)",C2894201,"Chronic gout due to renal impairment, right hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.151,"Lead-induced chronic gout, right hip",C2894322,"Lead-induced chronic gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.321,"Gout due to renal impairment, right elbow",C2893475,"Gout due to renal impairment, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.3510,"Chronic gout due to renal impairment, right hip, without tophus (tophi)",C2894200,"Chronic gout due to renal impairment, right hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.149,"Lead-induced chronic gout, unspecified hand",C2894321,"Lead-induced chronic gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1691,"Lead-induced chronic gout, unspecified knee, with tophus (tophi)",C2894115,"Lead-induced chronic gout, unspecified knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4310,"Other secondary chronic gout, right wrist, without tophus (tophi)",C2894236,"Other secondary chronic gout, right wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.261,"Drug-induced chronic gout, right knee",C2894357,"Drug-induced chronic gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1690,"Lead-induced chronic gout, unspecified knee, without tophus (tophi)",C2894114,"Lead-induced chronic gout, unspecified knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4291,"Other secondary chronic gout, unspecified elbow, with tophus (tophi)",C2894235,"Other secondary chronic gout, unspecified elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1711,"Lead-induced chronic gout, right ankle and foot, with tophus (tophi)",C2894117,"Lead-induced chronic gout, right ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4320,"Other secondary chronic gout, left wrist, without tophus (tophi)",C2894238,"Other secondary chronic gout, left wrist, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.269,"Drug-induced chronic gout, unspecified knee",C2894359,"Drug-induced chronic gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1710,"Lead-induced chronic gout, right ankle and foot, without tophus (tophi)",C2894116,"Lead-induced chronic gout, right ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4311,"Other secondary chronic gout, right wrist, with tophus (tophi)",C2894237,"Other secondary chronic gout, right wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.262,"Drug-induced chronic gout, left knee",C2894358,"Drug-induced chronic gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1721,"Lead-induced chronic gout, left ankle and foot, with tophus (tophi)",C2894119,"Lead-induced chronic gout, left ankle and foot, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1720,"Lead-induced chronic gout, left ankle and foot, without tophus (tophi)",C2894118,"Lead-induced chronic gout, left ankle and foot, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4321,"Other secondary chronic gout, left wrist, with tophus (tophi)",C2894239,"Other secondary chronic gout, left wrist, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4210,"Other secondary chronic gout, right elbow, without tophus (tophi)",C2894230,"Other secondary chronic gout, right elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.249,"Drug-induced chronic gout, unspecified hand",C2894351,"Drug-induced chronic gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.242,"Drug-induced chronic gout, left hand",C2894350,"Drug-induced chronic gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1611,"Lead-induced chronic gout, right knee, with tophus (tophi)",C2894111,"Lead-induced chronic gout, right knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4220,"Other secondary chronic gout, left elbow, without tophus (tophi)",C2894232,"Other secondary chronic gout, left elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.251,"Drug-induced chronic gout, right hip",C2894353,"Drug-induced chronic gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1610,"Lead-induced chronic gout, right knee, without tophus (tophi)",C2894110,"Lead-induced chronic gout, right knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4211,"Other secondary chronic gout, right elbow, with tophus (tophi)",C2894231,"Other secondary chronic gout, right elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1621,"Lead-induced chronic gout, left knee, with tophus (tophi)",C2894113,"Lead-induced chronic gout, left knee, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4290,"Other secondary chronic gout, unspecified elbow, without tophus (tophi)",C2894234,"Other secondary chronic gout, unspecified elbow, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.259,"Drug-induced chronic gout, unspecified hip",C2894355,"Drug-induced chronic gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1620,"Lead-induced chronic gout, left knee, without tophus (tophi)",C2894112,"Lead-induced chronic gout, left knee, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4221,"Other secondary chronic gout, left elbow, with tophus (tophi)",C2894233,"Other secondary chronic gout, left elbow, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.252,"Drug-induced chronic gout, left hip",C2894354,"Drug-induced chronic gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.38,"Gout due to renal impairment, vertebrae",C2893498,Gout of vertebra due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1510,"Lead-induced chronic gout, right hip, without tophus (tophi)",C2894104,"Lead-induced chronic gout, right hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4111,"Other secondary chronic gout, right shoulder, with tophus (tophi)",C2894225,"Other secondary chronic gout, right shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.232,"Drug-induced chronic gout, left wrist",C2894346,"Drug-induced chronic gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.39,"Gout due to renal impairment, multiple sites",C2893499,Gout of multiple sites due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1491,"Lead-induced chronic gout, unspecified hand, with tophus (tophi)",C2894103,"Lead-induced chronic gout, unspecified hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4110,"Other secondary chronic gout, right shoulder, without tophus (tophi)",C2894224,"Other secondary chronic gout, right shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.231,"Drug-induced chronic gout, right wrist",C2894345,"Drug-induced chronic gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1520,"Lead-induced chronic gout, left hip, without tophus (tophi)",C2894106,"Lead-induced chronic gout, left hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4121,"Other secondary chronic gout, left shoulder, with tophus (tophi)",C2894227,"Other secondary chronic gout, left shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1511,"Lead-induced chronic gout, right hip, with tophus (tophi)",C2894105,"Lead-induced chronic gout, right hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4120,"Other secondary chronic gout, left shoulder, without tophus (tophi)",C2894226,"Other secondary chronic gout, left shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.239,"Drug-induced chronic gout, unspecified wrist",C2894347,"Drug-induced chronic gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1590,"Lead-induced chronic gout, unspecified hip, without tophus (tophi)",C2894108,"Lead-induced chronic gout, unspecified hip, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4191,"Other secondary chronic gout, unspecified shoulder, with tophus (tophi)",C2894229,"Other secondary chronic gout, unspecified shoulder, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1521,"Lead-induced chronic gout, left hip, with tophus (tophi)",C2894107,"Lead-induced chronic gout, left hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.4190,"Other secondary chronic gout, unspecified shoulder, without tophus (tophi)",C2894228,"Other secondary chronic gout, unspecified shoulder, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.241,"Drug-induced chronic gout, right hand",C2894349,"Drug-induced chronic gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1591,"Lead-induced chronic gout, unspecified hip, with tophus (tophi)",C2894109,"Lead-induced chronic gout, unspecified hip, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.36,"Gout due to renal impairment, knee",C2893490,Gout of knee due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.361,"Gout due to renal impairment, right knee",C2893491,"Gout due to renal impairment, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.362,"Gout due to renal impairment, left knee",C2893492,"Gout due to renal impairment, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.369,"Gout due to renal impairment, unspecified knee",C2893493,"Gout due to renal impairment, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.37,"Gout due to renal impairment, ankle and foot",C2893494,"Gout due to renal impairment, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1420,"Lead-induced chronic gout, left hand, without tophus (tophi)",C2894100,"Lead-induced chronic gout, left hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.39X1,"Chronic gout due to renal impairment, multiple sites, with tophus (tophi)",C2894221,"Chronic gout due to renal impairment, multiple sites, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.222,"Drug-induced chronic gout, left elbow",C2894342,"Drug-induced chronic gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.371,"Gout due to renal impairment, right ankle and foot",C2893495,"Gout due to renal impairment, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.39X0,"Chronic gout due to renal impairment, multiple sites, without tophus (tophi)",C2894220,"Chronic gout due to renal impairment, multiple sites, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.221,"Drug-induced chronic gout, right elbow",C2894341,"Drug-induced chronic gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.372,"Gout due to renal impairment, left ankle and foot",C2893496,"Gout due to renal impairment, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1490,"Lead-induced chronic gout, unspecified hand, without tophus (tophi)",C2894102,"Lead-induced chronic gout, unspecified hand, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.40X1,"Other secondary chronic gout, unspecified site, with tophus (tophi)",C2894223,"Other secondary chronic gout, unspecified site, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.379,"Gout due to renal impairment, unspecified ankle and foot",C2893497,"Gout due to renal impairment, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.1421,"Lead-induced chronic gout, left hand, with tophus (tophi)",C2894101,"Lead-induced chronic gout, left hand, with tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.40X0,"Other secondary chronic gout, unspecified site, without tophus (tophi)",C2894222,"Other secondary chronic gout, unspecified site, without tophus (tophi)",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.229,"Drug-induced chronic gout, unspecified elbow",C2894343,"Drug-induced chronic gout, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.44,"Other secondary chronic gout, hand",C2894412,"Other secondary chronic gout, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.21,"Drug-induced gout, shoulder",C2893444,Gout of shoulder caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.439,"Other secondary chronic gout, unspecified wrist",C2894411,"Other secondary chronic gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.211,"Drug-induced gout, right shoulder",C2893445,"Drug-induced gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.442,"Other secondary chronic gout, left hand",C2894414,"Other secondary chronic gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.212,"Drug-induced gout, left shoulder",C2893446,"Drug-induced gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.441,"Other secondary chronic gout, right hand",C2894413,"Other secondary chronic gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.219,"Drug-induced gout, unspecified shoulder",C2893447,"Drug-induced gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.45,"Other secondary chronic gout, hip",C2894416,"Other secondary chronic gout, hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.229,"Drug-induced gout, unspecified elbow",C2893448,Gout of elbow caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.22,"Drug-induced gout, elbow",C2893448,Gout of elbow caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.449,"Other secondary chronic gout, unspecified hand",C2894415,"Other secondary chronic gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.221,"Drug-induced gout, right elbow",C2893449,"Drug-induced gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.452,"Other secondary chronic gout, left hip",C2894418,"Other secondary chronic gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.40,"Other secondary gout, unspecified site",C0477547,Other secondary gout,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.4,Other secondary gout,C0477547,Other secondary gout,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.451,"Other secondary chronic gout, right hip",C2894417,"Other secondary chronic gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.459,"Other secondary chronic gout, unspecified hip",C2894419,"Other secondary chronic gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.09,"Idiopathic gout, multiple sites",C0837791,"Idiopathic gout, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.04,"Idiopathic gout, hand",C0837795,"Idiopathic gout, hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.07,"Idiopathic gout, ankle and foot",C0837798,"Idiopathic gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.171,"Lead-induced gout, right ankle and foot",C2893440,"Lead-induced gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.172,"Lead-induced gout, left ankle and foot",C2893441,"Lead-induced gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.432,"Other secondary chronic gout, left wrist",C2894410,"Other secondary chronic gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.179,"Lead-induced gout, unspecified ankle and foot",C2893442,"Lead-induced gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.411,"Other secondary chronic gout, right shoulder",C2894401,"Other secondary chronic gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.151,"Lead-induced gout, right hip",C2893433,"Lead-induced gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.41,"Other secondary chronic gout, shoulder",C2894400,"Other secondary chronic gout, shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.152,"Lead-induced gout, left hip",C2893434,"Lead-induced gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.419,"Other secondary chronic gout, unspecified shoulder",C2894403,"Other secondary chronic gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.159,"Lead-induced gout, unspecified hip",C2893435,"Lead-induced gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.412,"Other secondary chronic gout, left shoulder",C2894402,"Other secondary chronic gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.421,"Other secondary chronic gout, right elbow",C2894405,"Other secondary chronic gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.161,"Lead-induced gout, right knee",C2893437,"Lead-induced gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.42,"Other secondary chronic gout, elbow",C2894404,"Other secondary chronic gout, elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.162,"Lead-induced gout, left knee",C2893438,"Lead-induced gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.429,"Other secondary chronic gout, unspecified elbow",C2894407,"Other secondary chronic gout, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.169,"Lead-induced gout, unspecified knee",C2893439,"Lead-induced gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.422,"Other secondary chronic gout, left elbow",C2894406,"Other secondary chronic gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.431,"Other secondary chronic gout, right wrist",C2894409,"Other secondary chronic gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.43,"Other secondary chronic gout, wrist",C2894408,"Other secondary chronic gout, wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.142,"Lead-induced gout, left hand",C2893430,"Lead-induced gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.149,"Lead-induced gout, unspecified hand",C2893431,"Lead-induced gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.271,"Drug-induced gout, right ankle and foot",C2893465,"Drug-induced gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.122,"Lead-induced chronic gout, left elbow",C2894313,"Lead-induced chronic gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.272,"Drug-induced gout, left ankle and foot",C2893466,"Drug-induced gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.121,"Lead-induced chronic gout, right elbow",C2894312,"Lead-induced chronic gout, right elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.279,"Drug-induced gout, unspecified ankle and foot",C2893467,"Drug-induced gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.131,"Lead-induced chronic gout, right wrist",C2894315,"Lead-induced chronic gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.28,"Drug-induced gout, vertebrae",C2893468,Gout of vertebra caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.129,"Lead-induced chronic gout, unspecified elbow",C2894314,"Lead-induced chronic gout, unspecified elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.3,Gout due to renal impairment,C2893469,Gout due to renal impairment,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.132,"Lead-induced chronic gout, left wrist",C2894316,"Lead-induced chronic gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.141,"Lead-induced chronic gout, right hand",C2894319,"Lead-induced chronic gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.252,"Drug-induced gout, left hip",C2893460,"Drug-induced gout, left hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.259,"Drug-induced gout, unspecified hip",C2893461,"Drug-induced gout, unspecified hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.9,"Chronic gout, unspecified",C2894430,"Chronic gout, unspecified",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.261,"Drug-induced gout, right knee",C2893462,"Drug-induced gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.262,"Drug-induced gout, left knee",C2893463,"Drug-induced gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.269,"Drug-induced gout, unspecified knee",C2893464,Gout of knee caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.26,"Drug-induced gout, knee",C2893464,Gout of knee caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.119,"Lead-induced chronic gout, unspecified shoulder",C2894310,"Lead-induced chronic gout, unspecified shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.239,"Drug-induced gout, unspecified wrist",C2893454,"Drug-induced gout, unspecified wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.079,"Idiopathic chronic gout, unspecified ankle and foot",C2894302,"Idiopathic chronic gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.469,"Other secondary chronic gout, unspecified knee",C2894423,"Other secondary chronic gout, unspecified knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.241,"Drug-induced gout, right hand",C2893455,"Drug-induced gout, right hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.072,"Idiopathic chronic gout, left ankle and foot",C2894301,"Idiopathic chronic gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.462,"Other secondary chronic gout, left knee",C2894422,"Other secondary chronic gout, left knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.242,"Drug-induced gout, left hand",C2893456,"Drug-induced gout, left hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.09,"Idiopathic chronic gout, multiple sites",C2894304,"Idiopathic chronic gout, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.471,"Other secondary chronic gout, right ankle and foot",C2894425,"Other secondary chronic gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.249,"Drug-induced gout, unspecified hand",C2893457,"Drug-induced gout, unspecified hand",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.08,"Idiopathic chronic gout, vertebrae",C2894303,"Idiopathic chronic gout, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.47,"Other secondary chronic gout, ankle and foot",C2894424,"Other secondary chronic gout, ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.25,"Drug-induced gout, hip",C2893458,Gout of hip caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.10,"Lead-induced chronic gout, unspecified site",C2894306,"Lead-induced chronic gout, unspecified site",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.479,"Other secondary chronic gout, unspecified ankle and foot",C2894427,"Other secondary chronic gout, unspecified ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.251,"Drug-induced gout, right hip",C2893459,"Drug-induced gout, right hip",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.472,"Other secondary chronic gout, left ankle and foot",C2894426,"Other secondary chronic gout, left ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.111,"Lead-induced chronic gout, right shoulder",C2894308,"Lead-induced chronic gout, right shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.49,"Other secondary chronic gout, multiple sites",C2894429,"Other secondary chronic gout, multiple sites",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.48,"Other secondary chronic gout, vertebrae",C2894428,"Other secondary chronic gout, vertebrae",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.9,"Gout, unspecified",C0018099,Gout,narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.112,"Lead-induced chronic gout, left shoulder",C2894309,"Lead-induced chronic gout, left shoulder",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.222,"Drug-induced gout, left elbow",C2893450,"Drug-induced gout, left elbow",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.23,"Drug-induced gout, wrist",C2893451,Gout of wrist caused by drug,narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.231,"Drug-induced gout, right wrist",C2893452,"Drug-induced gout, right wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.071,"Idiopathic chronic gout, right ankle and foot",C2894300,"Idiopathic chronic gout, right ankle and foot",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.461,"Other secondary chronic gout, right knee",C2894421,"Other secondary chronic gout, right knee",narrow,,E,GOUT,COV
+Gout,ICD10CM,M10.232,"Drug-induced gout, left wrist",C2893453,"Drug-induced gout, left wrist",narrow,,E,GOUT,COV
+Gout,ICD10CM,M1A.46,"Other secondary chronic gout, knee",C2894420,"Other secondary chronic gout, knee",narrow,,E,GOUT,COV
+Gout,ICD9CM,274.01,Acute gouty arthropathy,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,ICD9CM,274.11,Uric acid nephrolithiasis,C0403719,Uric acid urolithiasis,narrow,,E,GOUT,COV
+Gout,ICD9CM,712.20,"Chondrocalcinosis, due to pyrophosphate crystals, site unspecified",C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,ICD9CM,712.2,Chondrocalcinosis due to pyrophosphate crystals,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,ICD9CM,712.21,"Chondrocalcinosis, due to pyrophosphate crystals, shoulder region",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.22,"Chondrocalcinosis, due to pyrophosphate crystals, upper arm",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.23,"Chondrocalcinosis, due to pyrophosphate crystals, forearm",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.24,"Chondrocalcinosis, due to pyrophosphate crystals, hand",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.25,"Chondrocalcinosis, due to pyrophosphate crystals, pelvic region and thigh",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.26,"Chondrocalcinosis, due to pyrophosphate crystals, lower leg",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.27,"Chondrocalcinosis, due to pyrophosphate crystals, ankle and foot",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.28,"Chondrocalcinosis, due to pyrophosphate crystals, other specified sites",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.29,"Chondrocalcinosis, due to pyrophosphate crystals, multiple sites",-,-,exclude,Desc: code 712.2,E,GOUT,COV
+Gout,ICD9CM,712.3,"Chondrocalcinosis, cause unspecified",C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,ICD9CM,712.30,"Chondrocalcinosis, unspecified, site unspecified",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.31,"Chondrocalcinosis, unspecified, shoulder region",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.32,"Chondrocalcinosis, unspecified, upper arm",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.33,"Chondrocalcinosis, unspecified, forearm",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.34,"Chondrocalcinosis, unspecified, hand",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.35,"Chondrocalcinosis, unspecified, pelvic region and thigh",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.36,"Chondrocalcinosis, unspecified, lower leg",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.37,"Chondrocalcinosis, unspecified, ankle and foot",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.38,"Chondrocalcinosis, unspecified, other specified sites",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,712.39,"Chondrocalcinosis, unspecified, multiple sites",-,-,exclude,Desc: code 712.3,E,GOUT,COV
+Gout,ICD9CM,274.1,Gouty nephropathy,C0391820,Gouty nephropathy,narrow,,E,GOUT,COV
+Gout,ICD9CM,274.10,"Gouty nephropathy, unspecified",C0391820,Gouty nephropathy,narrow,,E,GOUT,COV
+Gout,ICD9CM,274.81,Gouty tophi of ear,C0154258,Gouty tophus of pinna,narrow,,E,GOUT,COV
+Gout,ICD9CM,274.82,"Gouty tophi of other sites, except ear",C0154259,"Gouty tophi of other sites, except ear",narrow,,E,GOUT,COV
+Gout,ICD9CM,274.19,Other gouty nephropathy,C0154256,Other gouty nephropathy,narrow,,E,GOUT,COV
+Gout,ICD9CM,274.89,Gout with other specified manifestations,C0154257,Gout with other specified manifestations,narrow,,E,GOUT,COV
+Gout,ICD9CM,274.8,Gout with other specified manifestations,C0154257,Gout with other specified manifestations,narrow,,E,GOUT,COV
+Gout,ICD9CM,274.02,Chronic gouty arthropathy without mention of tophus (tophi),C2712886,Chronic gouty arthropathy without mention of tophus (tophi),narrow,,E,GOUT,COV
+Gout,ICD9CM,274.03,Chronic gouty arthropathy with tophus (tophi),C2712899,Chronic gouty arthropathy with tophus (tophi),narrow,,E,GOUT,COV
+Gout,ICD9CM,274.0,Gouty arthropathy,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,ICD9CM,274.00,"Gouty arthropathy, unspecified",C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,ICD9CM,274.9,"Gout, unspecified",C0018099,Gout,narrow,,E,GOUT,COV
+Gout,ICD9CM,274,Gout,C0018099,Gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,24595009,Primary gout,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,770924008,Acute gout,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,36009009,Acute gouty arthritis,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190833007,Primary gout,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190831009,Renal stone - uric acid,C0403719,Uric acid urolithiasis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,197793002,Renal stone - uric acid,C0403719,Uric acid urolithiasis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,267441009,Uric acid urolithiasis,C0403719,Uric acid urolithiasis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,271779006,Uric acid calculus of urinary bladder,-,-,narrow,Desc: code 267441009,E,GOUT,COV
+Gout,SNOMEDCT_US,274401005,Uric acid renal calculus,-,-,narrow,Desc: code 267441009,E,GOUT,COV
+Gout,SNOMEDCT_US,16410004,Uric acid nephrolithiasis,C0403719,Uric acid urolithiasis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16006631000119109,Bilateral gouty tophus of hands,C4545209,Bilateral gouty tophus of hands,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304341000119104,Chronic tophaceous gout of wrist due to renal impairment,C4040249,Chronic tophaceous gout of wrist due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,942231000124109,Chronic tophaceous gout of left wrist due to renal impairment,-,-,narrow,Desc: code 304341000119104,E,GOUT,COV
+Gout,SNOMEDCT_US,281362006,Gouty tophus of bursa,C0559249,Gouty tophus of bursa,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306561000119100,Chronic gout of vertebra without tophus caused by drug,C4040000,Chronic gout of vertebra without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306161000119108,Chronic gout of elbow without tophus caused by drug,C4040242,Chronic gout of elbow without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,281363001,Gouty tophus of tendon,C0559250,Gouty tophus of tendon,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,281364007,Gouty tophus of olecranon bursa,C0559251,Gouty tophus of olecranon bursa,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,281365008,Gouty tophus of prepatellar bursa,C0559252,Gouty tophus of prepatellar bursa,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,309741000119104,Primary chronic gout without tophus of knee,C4039149,Primary chronic gout without tophus of knee,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16075931000119103,Tophus of right foot co-occurrent and due to gout,C4545105,Tophus of right foot co-occurrent and due to gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16076051000119104,Tophus of left elbow co-occurrent and due to gout,C4545104,Tophus of left elbow co-occurrent and due to gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16005991000119109,Bilateral gouty tophus of elbows,C4545107,Bilateral gouty tophus of elbows,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16076011000119100,Bilateral gouty tophus of feet,C4545106,Bilateral gouty tophus of feet,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16010751000119107,Bilateral gouty arthritis of great toes,C4545101,Bilateral gouty arthritis of great toes,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310081000119100,Primary chronic gout without tophus of vertebra,C4041116,Primary chronic gout without tophus of vertebra,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16015951000119101,Bilateral gouty arthritis of feet,C4545100,Bilateral gouty arthritis of feet,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16068491000119107,Bilateral gouty arthritis of knees,C4545102,Bilateral gouty arthritis of knees,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,138723007,H/O: gout,C0455492,H/O: gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,161451004,H/O: gout,C0455492,H/O: gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306541000119104,Chronic gout of shoulder without tophus caused by drug,C4040390,Chronic gout of shoulder without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16040031000119108,Bilateral chronic tophaceous gout of elbows,C4706643,Bilateral chronic tophaceous gout of elbows,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201660009,Chondrocalcinosis NOS,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,268142006,Chondrocalcinosis,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,60782007,Calcium pyrophosphate deposition disease,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,156881000,Chondrocalcinosis,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,201648008,"Chondrocalcinosis due to pyrophosphate crystals, NOS",C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,239832006,Calcium pyrophosphate deposition disease,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,1162808000,Familial calcium pyrophosphate dihydrate crystal deposition disease,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,1348281002,Calcium pyrophosphate arthritis and periarthritis,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,201639003,Chondrocalcinosis of shoulder region caused by pyrophosphate crystals,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,201642009,Chondrocalcinosis of joint of hand caused by pyrophosphate crystals,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,201643004,Chondrocalcinosis of pelvic region and thigh caused by pyrophosphate crystals,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,201645006,Chondrocalcinosis of ankle and/or foot joint caused by pyrophosphate crystals,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,201646007,Chondrocalcinosis of multiple sites caused by pyrophosphate crystals,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,239833001,Chondrocalcinosis of knee joint caused by pyrophosphate crystals,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,239837000,Pyrophosphate tophus,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,703627005,Asymptomatic calcium pyrophosphate deposition disease,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,713869000,Congenital calcium pyrophosphate dihydrate crystal deposition disease,-,-,exclude,Desc: code 239832006,E,GOUT,COV
+Gout,SNOMEDCT_US,239838005,Chondrocalcinosis,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,1074061000119108,Chondrocalcinosis of right shoulder,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074071000119102,Chondrocalcinosis of left shoulder,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074081000119104,Chondrocalcinosis of right elbow,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074091000119101,Chondrocalcinosis of left elbow,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074101000119106,Chondrocalcinosis of joint of right wrist,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074111000119109,Chondrocalcinosis of joint of left wrist,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074121000119102,Chondrocalcinosis of right hand,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074131000119104,Chondrocalcinosis of left hand,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074141000119108,Chondrocalcinosis of right hip,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074151000119105,Chondrocalcinosis of left hip,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074161000119107,Chondrocalcinosis of joint of right knee,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074171000119101,Chondrocalcinosis of joint of left knee,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074181000119103,Chondrocalcinosis of right ankle,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074191000119100,Chondrocalcinosis of right foot,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074201000119102,Chondrocalcinosis of left ankle,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,1074211000119104,Chondrocalcinosis of left foot,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,120401000119101,Chondrocalcinosis of hand due to disorder of calcium metabolism,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,122691000119106,Chondrocalcinosis of hip joint due to disorder of calcium metabolism,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,137791000119100,Chondrocalcinosis of elbow due to disorder of calcium metabolism,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,15705201000119109,Bilateral chondrocalcinosis of hands,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,15705241000119106,Bilateral chondrocalcinosis of shoulders,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,15705281000119101,Chondrocalcinosis of bilateral knee joints,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,15705321000119106,Chondrocalcinosis of joint of bilateral elbows,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,15705361000119101,Chondrocalcinosis of bilateral hips,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,16003231000119101,Dicalcium phosphate chondrocalcinosis of left shoulder,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,16003311000119103,Dicalcium phosphate chondrocalcinosis of right shoulder,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,16008271000119106,Bilateral chondrocalcinosis of wrists,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,16016151000119105,Chondrocalcinosis of bilateral feet,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,16016191000119100,Bilateral chondrocalcinosis of ankles,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,201625003,Chondrocalcinosis caused by dicalcium phosphate crystals,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,201627006,Chondrocalcinosis of shoulder region caused by dicalcium phosphate crystals,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,201630004,Chondrocalcinosis of joint of hand caused by dicalcium phosphate crystals,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,201631000,Chondrocalcinosis of pelvic region and thigh caused by dicalcium phosphate crystals,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,201633002,Chondrocalcinosis of ankle and foot joint caused by dicalcium phosphate crystals,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,201634008,Chondrocalcinosis of multiple sites caused by dicalcium phosphate crystals,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,202747007,Calcification of cervical disc,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,202751009,Calcification of thoracic disc,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,202755000,Calcification of lumbar disc,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,239839002,Idiopathic chondrocalcinosis,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,239840000,Familial chondrocalcinosis,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,239841001,Secondary chondrocalcinosis,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,240211000,Intervertebral disk calcification,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,307371000119102,Familial calcium pyrophosphate deposition of left knee,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,307391000119101,Familial calcium pyrophosphate deposition of left wrist,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,307451000119100,Familial calcium pyrophosphate deposition of right knee,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,307471000119109,Familial calcium pyrophosphate deposition of right wrist,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,442241000124102,Secondary chondrocalcinosis of multiple sites,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,442884002,Chondrocalcinosis of joint of hand,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,442925003,Chondrocalcinosis of wrist joint,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,442928001,Chondrocalcinosis of shoulder region,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,442941002,Chondrocalcinosis of joint of ankle AND/OR foot,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,442942009,Chondrocalcinosis of knee joint,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,443001001,Chondrocalcinosis of elbow joint,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,443002008,Chondrocalcinosis of hip joint,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,445496008,Chondrocalcinosis of joint of pelvis,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,699702003,Calcification of laryngeal cartilage,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,724208006,Keutel syndrome,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,766821006,"Spondyloepimetaphyseal dysplasia, short limb, abnormal calcification syndrome",-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,86787000,Chondrocalcinosis caused by calcium hydroxyapatite crystals,-,-,exclude,Desc: code 239838005,E,GOUT,COV
+Gout,SNOMEDCT_US,201624004,Chondrocalcinosis,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,201649000,"Chondrocalcinosis, unspecified",C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,201650000,"Chondrocalcinosis unspecified, of unspecified site",C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,201637001,Chondrocalcinosis due to pyrophosphate crystals,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,16040071000119106,Bilateral chronic tophaceous gout of hands,C4706642,Bilateral chronic tophaceous gout of hands,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1073971000119100,Gouty bursitis of left olecranon,C4545236,Gouty bursitis of left olecranon,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16021031000119103,Gouty bursitis of bilateral olecranon,-,-,narrow,Desc: code 1073971000119100,E,GOUT,COV
+Gout,SNOMEDCT_US,1073961000119106,Gouty bursitis of right olecranon,C4545235,Gouty bursitis of right olecranon,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190842000,Gouty tophus of hand,C0410151,Gouty tophus of hand,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306181000119104,Chronic gout of hand without tophus caused by drug,C4040398,Chronic gout of hand without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,309901000119103,Primary chronic gout without tophus of multiple sites,C4039330,Primary chronic gout without tophus of multiple sites,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,309661000119108,Primary chronic gout without tophus of ankle and/or foot,C4041415,Primary chronic gout without tophus of ankle and/or foot,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,160308005,FH: Gout,C0221613,FH: Gout,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,137710003,FH: Gout,C0221613,FH: Gout,exclude,,E,GOUT,COV
+Gout,SNOMEDCT_US,473224005,Gout medication review,C3266222,Gout medication review,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1681000124104,Gout medication review,C3266222,Gout medication review,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,309721000119105,Primary chronic gout without tophus of hip,C4039460,Primary chronic gout without tophus of hip,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306571000119106,Chronic tophaceous gout caused by drug,C4041549,Chronic tophaceous gout caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306551000119102,Chronic tophaceous gout of vertebra caused by drug,C4041300,Chronic tophaceous gout of vertebra caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306591000119107,Chronic tophaceous gout of wrist caused by drug,C4040571,Chronic tophaceous gout of wrist caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304311000119103,Chronic gout of vertebra without tophus due to renal impairment,C4040693,Chronic gout of vertebra without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1075001000119108,Chronic tophaceous gout of right foot,C4751554,Chronic tophaceous gout of right foot,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1075021000119104,Chronic tophaceous gout of left foot,C4751553,Chronic tophaceous gout of left foot,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170738003,Gout drug side effect,C0421244,Gout drug side effect,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147971003,Gout drug side effects,C0421244,Gout drug side effect,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1074011000119105,Gouty arthritis of right great toe,C4509770,Gouty arthritis of right great toe,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170735000,Date gout treatment started,C0421241,Date gout treatment started,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147968006,Date gout treatment started,C0421241,Date gout treatment started,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,428839004,Gouty arthritis of toe,C1998152,Gouty arthritis of toe,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170737008,Gout associated problem,C0421243,Gout associated problem,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147970002,Gout associated problems,C0421243,Gout associated problem,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170736004,Date of last gout attack,C0421242,Date of last gout attack,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147969003,Date of last gout attack,C0421242,Date of last gout attack,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304301000119101,Chronic tophaceous gout of vertebra due to renal impairment,C4039483,Chronic tophaceous gout of vertebra due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1074031000119100,Gouty arthritis of left great toe,C4509768,Gouty arthritis of left great toe,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1074001000119107,Gouty arthritis of right foot,C4509769,Gouty arthritis of right foot,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,309681000119104,Primary chronic gout without tophus of elbow,C4040236,Primary chronic gout without tophus of elbow,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,673811000119107,Gout caused by alcohol,C6009712,Gout caused by alcohol,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16076171000119109,Gouty tophus of left foot,C4545271,Gouty tophus of left foot,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,243859006,Gout monitoring status,C0421239,Gout monitoring status,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170734001,Pre-treatment uric acid level,-,-,narrow,Desc: code 243859006,E,GOUT,COV
+Gout,SNOMEDCT_US,16076131000119106,Gouty tophus of right elbow,C4545270,Gouty tophus of right elbow,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,419163002,Anti-gout agent,C0018100,Gout Suppressants,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,330060000,Antigout agent,C0018100,Gout Suppressants,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153363005,Acute lead-induced gout,C5547322,Acute lead-induced gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153373007,Monoarticular chronic primary gouty arthritis,C5547330,Monoarticular chronic primary gouty arthritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303891000119104,Chronic gout of ankle without tophus due to renal impairment,C4039422,Chronic gout of ankle without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153375000,Monoarticular acute primary gout,C5547332,Monoarticular acute primary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153376004,Monoarticular chronic gout caused by lead,C5547333,Monoarticular chronic gout caused by lead,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303931000119107,Chronic gout of hand without tophus due to renal impairment,C4040649,Chronic gout of hand without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153378003,Monoarticular acute gout caused by lead,C5547334,Monoarticular acute gout caused by lead,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304321000119105,Chronic tophaceous gout due to renal impairment,C4040538,Chronic tophaceous gout due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16006551000119104,Gouty tophus of right hand,C4545178,Gouty tophus of right hand,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310121000119103,Primary chronic gout without tophus of wrist,C4040776,Primary chronic gout without tophus of wrist,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16006591000119109,Gouty tophus of left hand,C4545177,Gouty tophus of left hand,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,699681002,Gouty arthritis of temporomandibular joint,C3697115,Gouty arthritis of temporomandibular joint,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306151000119106,Chronic tophaceous gout of elbow caused by drug,C4039318,Chronic tophaceous gout of elbow caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310101000119107,Primary chronic gout without tophus,C4040307,Primary chronic gout without tophus,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1332544009,Gouty arthritis of left radiocarpal joint,C5924000,Gouty arthritis of left radiocarpal joint,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304291000119102,Chronic gout of shoulder without tophus due to renal impairment,C4040422,Chronic gout of shoulder without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306731000119104,Gout of multiple sites caused by drug,C0837811,Gout of multiple sites caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306631000119107,Gout of hand caused by drug,C0837815,Gout of hand caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1332545005,Gouty arthritis of right radiocarpal joint,C5924001,Gouty arthritis of right radiocarpal joint,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1332546006,Gouty arthritis of radiocarpal joint,C5924002,Gouty arthritis of radiocarpal joint,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310061000119109,Primary chronic gout without tophus of shoulder,C4039444,Primary chronic gout without tophus of shoulder,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306601000119100,Chronic gout of wrist without tophus caused by drug,C4039688,Chronic gout of wrist without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,148405001,Gout screening,C0740215,Gout screen,possible,,E,GOUT,COV
+Gout,SNOMEDCT_US,171190009,Gout screening,C0740215,Gout screen,possible,,E,GOUT,COV
+Gout,SNOMEDCT_US,310301000119105,Gouty arthritis of right knee,C4751538,Gouty arthritis of right knee,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310221000119107,Gouty arthritis of left knee,C4751537,Gouty arthritis of left knee,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310281000119106,Gouty arthritis of right hand,C4751534,Gouty arthritis of right hand,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310201000119103,Gouty arthritis of left hand,C4751533,Gouty arthritis of left hand,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310261000119102,Gouty arthritis of right ankle,C4751532,Gouty arthritis of right ankle,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310181000119104,Gouty arthritis of left ankle,C4751531,Gouty arthritis of left ankle,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,710734008,Secondary chronic gout without tophus,C4038880,Secondary chronic gout without tophus,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304131000119106,Chronic gout of multiple sites without tophus due to renal impairment,C4038882,Chronic gout of multiple sites without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306531000119108,Chronic tophaceous gout of shoulder caused by drug,C4038643,Chronic tophaceous gout of shoulder caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16015911000119102,Bilateral gouty arthritis of ankles,C4545097,Bilateral gouty arthritis of ankles,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1074021000119103,Gouty arthritis of left foot,C4545096,Gouty arthritis of left foot,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190830005,Gouty nephropathy unspecified,C0391820,Gouty nephropathy,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190829000,Chronic gouty nephropathy,C0391820,Gouty nephropathy,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,236455003,Saturnine nephropathy,-,-,narrow,Desc: code 190829000,E,GOUT,COV
+Gout,SNOMEDCT_US,190832002,Gouty nephropathy NOS,C0391820,Gouty nephropathy,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303881000119102,Chronic tophaceous gout of ankle due to renal impairment,C4040742,Chronic tophaceous gout of ankle due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306211000119100,Chronic tophaceous gout of knee caused by drug,C4038666,Chronic tophaceous gout of knee caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,14763005,Gouty tophus of pinna,C0154258,Gouty tophus of pinna,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190839006,Gouty tophi of other sites,C0154259,"Gouty tophi of other sites, except ear",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190837008,Other specified gouty manifestation,C0154257,Gout with other specified manifestations,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190843005,Other specified gouty manifestation NOS,C0154257,Gout with other specified manifestations,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,283839008,Intercritical gout,C1281373,Intercritical gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,284680007,Interval gout,C1281373,Intercritical gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,81875004,Intercritical gout,C1281373,Intercritical gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303901000119100,Chronic tophaceous gout of elbow due to renal impairment,C4039647,Chronic tophaceous gout of elbow due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153419002,Chronic gout caused by drug,C3468690,Chronic gout caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,15933861000119105,Gouty tophus of left ear,C4759505,Gouty tophus of left ear,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303921000119109,Chronic tophaceous gout of hand due to renal impairment,C4039931,Chronic tophaceous gout of hand due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306381000119102,Chronic gout of multiple sites without tophus caused by drug,C2894172,Chronic gout of multiple sites without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,15933901000119104,Gouty tophus of bilateral ears,C4759503,Gouty tophus of bilateral ears,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,15933941000119102,Gouty tophus of right ear,C4759504,Gouty tophus of right ear,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304351000119102,Chronic gout of wrist without tophus due to renal impairment,C4038977,Chronic gout of wrist without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306141000119109,Chronic gout of ankle and/or foot without tophus caused by drug,C4038862,Chronic gout of ankle and/or foot without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304281000119100,Chronic tophaceous gout of shoulder due to renal impairment,C4038629,Chronic tophaceous gout of shoulder due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170732002,Follow-up gout assessment,C0419875,Follow-up gout assessment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147964008,Follow-up gout assessment,C0419875,Follow-up gout assessment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147963002,Initial gout assessment,C0419874,Initial gout assessment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170731009,Initial gout assessment,C0419874,Initial gout assessment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147974006,Gout monitoring NOS,C0419873,Gout monitoring,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147962007,Gout monitoring,C0419873,Gout monitoring,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170741007,Gout monitoring NOS,C0419873,Gout monitoring,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170730005,Gout monitoring,C0419873,Gout monitoring,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170740008,Date gout treatment stopped,C0419877,Date gout treatment stopped,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147973000,Date gout treatment stopped,C0419877,Date gout treatment stopped,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,268596003,Date gout treatment changed,C0419876,Gout treatment changed,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170739006,Gout treatment changed,C0419876,Gout treatment changed,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303971000119105,Chronic gout of knee without tophus due to renal impairment,C4040825,Chronic gout of knee without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,402469004,Gouty tophus,C0221248,Tophus,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,240042004,Tophus,C0221248,Tophus,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,239852007,Cholesterol tophus,-,-,narrow,Desc: code 240042004,E,GOUT,COV
+Gout,SNOMEDCT_US,3875003,Tophus,C0221248,Tophus,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1163015003,Sodium urate tophus,-,-,narrow,Desc: code 3875003,E,GOUT,COV
+Gout,SNOMEDCT_US,267501002,Podagra,C0221248,Tophus,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306581000119109,Chronic gout without tophus caused by drug,C4039726,Chronic gout without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16005951000119104,Gouty tophus of bilateral olecranon bursae,C4759533,Gouty tophus of bilateral olecranon bursae,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16068531000119107,Gouty arthritis of bilateral elbows,C5921242,Gouty arthritis of bilateral elbows,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16007111000119109,Gouty arthritis of bilateral hands,C5921243,Gouty arthritis of bilateral hands,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,239843003,Secondary gout,C0409908,Secondary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1148911004,Gouty arthropathy due to double heterozygous sickling disorder,-,-,narrow,Desc: code 239843003,E,GOUT,COV
+Gout,SNOMEDCT_US,1148918005,Gouty arthropathy due to sickle-cell trait,-,-,narrow,Desc: code 239843003,E,GOUT,COV
+Gout,SNOMEDCT_US,1332522004,Gouty arthritis of wrist,C5923966,Gouty arthritis of wrist,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201663006,Gouty arthritis of the shoulder region,C0409907,Gouty arthritis of the shoulder region,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,239844009,Gout secondary to renal impairment,C0409909,Gout secondary to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190836004,Gout secondary to renal impairment,C0409909,Gout secondary to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153420008,Chronic gout caused by lead,C3468710,Chronic gout caused by lead,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201666003,Gouty arthritis of the hand,C0409904,Gouty arthritis of the hand,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201667007,Gouty arthritis of the pelvic region and thigh,C0409903,Gouty arthritis of the pelvic region and thigh,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,16068571000119105,Gouty arthritis of bilateral wrist joints,C5923964,Gouty arthritis of bilateral wrist joints,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201670006,Gouty arthritis of multiple sites,C0409900,Gouty arthritis of multiple sites,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201669005,Gouty arthritis of the ankle and/or foot,C0409901,Gouty arthritis of the ankle and/or foot,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,68655008,Partial HGPRT deficiency,C0268117,"Gout, HPRT-Related",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,238007004,Partial hypoxanthine-guanine phosphoribosyltransferase deficiency,C0268117,"Gout, HPRT-Related",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,28428009,Visceral gout,C0268115,Visceral gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,75961005,"Gout with other manifestation, NEC",C0268114,"Gout with other manifestation, NEC",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153364004,Acute drug-induced gout,C5547547,Acute drug-induced gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,46785007,Familial juvenile gout,C0268113,Familial juvenile gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,236497009,Familial gout with renal failure,C0268113,Familial juvenile gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153331004,Polyarticular acute primary gout,C5547306,Polyarticular acute primary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190841007,Gouty neuritis,C0268112,Gouty neuritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,9386003,Gouty neuritis,C0268112,Gouty neuritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153332006,Polyarticular chronic gout caused by lead,C5547307,Polyarticular chronic gout caused by lead,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190840008,Gouty iritis,C0268111,Gouty iritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,43193009,Gouty iritis,C0268111,Gouty iritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,27277001,Gouty tophus of heart,C0268110,Gouty tophus of heart,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190838003,Gouty tophi of heart,C0268110,Gouty tophus of heart,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,195026009,Gouty tophi of heart,C0268110,Gouty tophus of heart,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153334007,Polyarticular acute gout caused by lead,C5547309,Polyarticular acute gout caused by lead,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306371000119100,Chronic tophaceous gout of multiple sites caused by drug,C4038821,Chronic tophaceous gout of multiple sites caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,239846006,Gout caused by lead,C0409911,Gout caused by lead,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190834001,Gout secondary to lead,C0409911,Gout caused by lead,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190835000,Gout secondary to drug,C0409910,Gout secondary to drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,239845005,Gout secondary to drug,C0409910,Gout secondary to drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303961000119104,Chronic tophaceous gout of knee due to renal impairment,C4038827,Chronic tophaceous gout of knee due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,239848007,Gouty bursitis,C0409913,Gouty bursitis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1073941000119107,Gouty bursitis of right shoulder,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,1073951000119109,Gouty bursitis of left shoulder,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,1073981000119102,Gouty bursitis of right knee,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,1073991000119104,Gouty bursitis of left knee,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,1332357002,Gouty bursitis of knee,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,16021071000119100,Gouty bursitis of bilateral shoulders,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,16021111000119107,Gouty bursitis of bilateral knees,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,673951000119100,Gouty bursitis of shoulder,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,673961000119103,Gouty bursitis of olecranon,-,-,narrow,Desc: code 239848007,E,GOUT,COV
+Gout,SNOMEDCT_US,239847002,Gout secondary to enzyme defect,C0409912,Gout secondary to enzyme defect,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,402470003,Gouty tophus of digit,C1304247,Gouty tophus of digit,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,67148009,Podagra,C0221168,Arthritis of great toe due to gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,73877009,Chronic tophaceous gout,C0268109,Chronic tophaceous gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,68451005,Chronic gouty arthritis,C0268108,Chronic gouty arthritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,292671009,Drug for the treatment of gout adverse reaction,C0569832,Drug for the treatment of gout adverse reaction,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1153351000,Polyarticular chronic primary gouty arthritis,C5547316,Polyarticular chronic primary gouty arthritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306201000119103,Chronic gout of hip without tophus caused by drug,C4039800,Chronic gout of hip without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,719680009,Gouty tophus of toe,C4304849,Gouty tophus of toe,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1348358002,Gouty arthritis of elbow,C5968605,Gouty arthritis of elbow,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,1348360000,Gouty arthritis of knee,C5968606,Gouty arthritis of knee,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303911000119102,Chronic gout of elbow without tophus due to renal impairment,C4039091,Chronic gout of elbow without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304261000119109,Chronic tophaceous gout of right wrist due to renal impairment,C4081987,Chronic tophaceous gout of right wrist due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306191000119101,Chronic tophaceous gout of hip caused by drug,C4040087,Chronic tophaceous gout of hip caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,308801000119100,Gout of hand due to renal impairment,C2893482,Gout of hand due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,308811000119102,Gout of hip due to renal impairment,C2893486,Gout of hip due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,298961000119102,Gout of wrist due to renal impairment,C2893478,Gout of wrist due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,298941000119101,Gout of shoulder due to renal impairment,C2893471,Gout of shoulder due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,308791000119101,Gout of elbow due to renal impairment,C2893474,Gout of elbow due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,298951000119104,Gout of vertebra due to renal impairment,C2893498,Gout of vertebra due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,308901000119105,Gout of multiple sites due to renal impairment,C2893499,Gout of multiple sites due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,308821000119109,Gout of knee due to renal impairment,C2893490,Gout of knee due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,309701000119101,Primary chronic gout without tophus of hand,C4038918,Primary chronic gout without tophus of hand,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,203742008,[X]Gouty arthropathy due to enzyme defects and other inherited disorders classified elsewhere,C0477551,Gouty arthropathy due to enzyme defects and other inherited disorders,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306811000119101,Gout of shoulder caused by drug,C2893444,Gout of shoulder caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306621000119109,Gout of elbow caused by drug,C2893448,Gout of elbow caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,203737000,[X]Other secondary gout,C0477547,Other secondary gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306611000119102,Gout of ankle and/or foot caused by drug,C4039296,Gout of ankle and/or foot caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,721285007,Chronic primary gouty arthritis,C4303432,Chronic primary gouty arthritis,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304121000119108,Chronic tophaceous gout of multiple sites due to renal impairment,C4040165,Chronic tophaceous gout of multiple sites due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306131000119100,Chronic tophaceous gout of ankle and/or foot caused by drug,C4041010,Chronic tophaceous gout of ankle and/or foot caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,304331000119108,Chronic gout without tophus due to renal impairment,C4040160,Chronic gout without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,2738006,Chronic gouty nephropathy,C0268769,Chronic gouty nephropathy,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,154747000,Chronic urate nephropathy,C0268769,Chronic gouty nephropathy,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303941000119103,Chronic tophaceous gout of hip due to renal impairment,C4041387,Chronic tophaceous gout of hip due to renal impairment,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306171000119102,Chronic tophaceous gout of hand caused by drug,C4041023,Chronic tophaceous gout of hand caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,710733002,Chronic gout without tophus,C4040052,Chronic gout without tophus,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310271000119108,Arthritis of right elbow due to gout,C4751159,Arthritis of right elbow due to gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306821000119108,Gout of vertebra caused by drug,C2893468,Gout of vertebra caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310321000119101,Arthritis of right wrist due to gout,C4751162,Arthritis of right wrist due to gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310241000119101,Arthritis of left wrist due to gout,C4751161,Arthritis of left wrist due to gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,310191000119101,Arthritis of left elbow due to gout,C4751160,Arthritis of left elbow due to gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,147966005,Joints gout affected,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190828008,Gouty arthropathy,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201661008,Gouty arthritis,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,154745008,Gouty arthritis,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,154746009,Gouty arthropathy,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,170733007,Joints gout affected,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,48440001,Articular gout,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,239842008,Monosodium urate arthritis and periarthritis,-,-,narrow,Desc: code 48440001,E,GOUT,COV
+Gout,SNOMEDCT_US,201672003,Gouty arthritis NOS,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190827003,Gouty arthritis,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,201662001,Gouty arthritis of unspecified site,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306221000119107,Chronic gout of knee without tophus caused by drug,C4040189,Chronic gout of knee without tophus caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306651000119101,Gout of knee caused by drug,C2893464,Gout of knee caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,427011000124108,Gout education,C3266521,Gout education,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306641000119103,Gout of hip caused by drug,C2893458,Gout of hip caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,90560007,Gout,C0018099,Gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,190844004,Gout NOS,C0018099,Gout,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,306831000119106,Gout of wrist caused by drug,C2893451,Gout of wrist caused by drug,narrow,,E,GOUT,COV
+Gout,SNOMEDCT_US,303951000119101,Chronic gout of hip without tophus due to renal impairment,C4041042,Chronic gout of hip without tophus due to renal impairment,narrow,,E,GOUT,COV
+Gout,MDR,10018628,Gout acute,C0149896,Primary gout,narrow,,E,GOUT,COV
+Gout,MDR,10088490,Refractory gout,C5780316,Refractory gout,narrow,,E,GOUT,COV
+Gout,MDR,10046503,Uric acid nephrolithiasis,C0403719,Uric acid urolithiasis,narrow,,E,GOUT,COV
+Gout,MDR,10008720,"Chondrocalcinosis, due to pyrophosphate crystals, involving unspecified site",C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,MDR,10008689,Chondrocalcinosis NOS,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,MDR,10008688,Chondrocalcinosis due to pyrophosphate crystals,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,MDR,10087753,Articular chondrocalcinosis,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,MDR,10061761,Chondrocalcinosis,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,MDR,10008691,"Chondrocalcinosis, cause unspecified",C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,MDR,10008690,Chondrocalcinosis pyrophosphate,C0553730,Calcium pyrophosphate deposition disease,exclude,,E,GOUT,COV
+Gout,MDR,10018637,"Gouty nephropathy, unspecified",C0391820,Gouty nephropathy,narrow,,E,GOUT,COV
+Gout,MDR,10018636,Gouty nephropathy,C0391820,Gouty nephropathy,narrow,,E,GOUT,COV
+Gout,MDR,10018639,Gouty tophi of ear,C0154258,Gouty tophus of pinna,narrow,,E,GOUT,COV
+Gout,MDR,10018640,Gouty tophi of other sites,C0154259,"Gouty tophi of other sites, except ear",narrow,,E,GOUT,COV
+Gout,MDR,10032094,Other gouty nephropathy,C0154256,Other gouty nephropathy,narrow,,E,GOUT,COV
+Gout,MDR,10018631,Gout with other specified manifestation,C0154257,Gout with other specified manifestations,narrow,,E,GOUT,COV
+Gout,MDR,10018632,Gout with other specified manifestations,C0154257,Gout with other specified manifestations,narrow,,E,GOUT,COV
+Gout,MDR,10018641,Gouty tophus,C0221248,Tophus,narrow,,E,GOUT,COV
+Gout,MDR,10018638,Gouty tophi,C0221248,Tophus,narrow,,E,GOUT,COV
+Gout,MDR,10038964,Retrocedent gout,C0860054,Retrocedent gout,narrow,,E,GOUT,COV
+Gout,MDR,10039832,Secondary gout,C0409908,Secondary gout,narrow,,E,GOUT,COV
+Gout,MDR,10057588,Kelley-Seegmiller syndrome,C0268117,"Gout, HPRT-Related",narrow,,E,GOUT,COV
+Gout,MDR,10057583,Partial hypoxanthine-guanine phosphoribosyl transferase deficiency,C0268117,"Gout, HPRT-Related",narrow,,E,GOUT,COV
+Gout,MDR,10035772,Podagra,C0221168,Arthritis of great toe due to gout,narrow,,E,GOUT,COV
+Gout,MDR,10070518,Gout attack,C2712871,Gout attack,narrow,,E,GOUT,COV
+Gout,MDR,10018634,Gouty arthritis,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,MDR,10003257,Arthritis gouty,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,MDR,10018635,Gouty arthropathy,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,MDR,10003435,Articular gout,C0003868,"Arthritis, Gouty",narrow,,E,GOUT,COV
+Gout,MDR,10018633,"Gout, unspecified",C0018099,Gout,narrow,,E,GOUT,COV
+Gout,MDR,10018627,Gout,C0018099,Gout,narrow,,E,GOUT,COV
+Gout,MDR,10064900,Gout flare,C1619733,Gout flare,narrow,,E,GOUT,COV
+Gout,ICPC,T92,Gout,C0018099,Gout,narrow,,E,GOUT,COV

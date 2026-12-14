@@ -58,6 +58,7 @@ for (const [provider, dtype] of [['minilm', 'int8'], ['minilm', 'fp32'], ['opena
     expect(body.edf.preferred_name).toBe('Migraine');
     if (route.request().url().endsWith('/embed')) { expect(body.dimensions).toBe(dimensions); embeddingCalls++; return route.fulfill({ headers, body: JSON.stringify({ vector: Array.from({ length: dimensions }, (_, i) => i === 0 ? 1 : 0), model: 'text-embedding-3-large', dimensions }) }); }
     const review = route.request().url().endsWith('/review');
+    expect(body.model_choice).toBe('latest');
     if (review) reviewCalls++; else classificationCalls++;
     if (!review && classificationCalls === 2) return route.fulfill({ status: 502, headers, body: JSON.stringify({ detail: 'Temporary model failure; retry to continue.' }) });
     const decisions = body.candidates.map(row => ({ ...row, label: review ? 'Narrow' : 'Exclude', confidence: review ? .9 : .2, explanation: review ? 'Explicit event diagnosis.' : 'Insufficient detail.' }));
@@ -97,6 +98,10 @@ for (const [provider, dtype] of [['minilm', 'int8'], ['minilm', 'fp32'], ['opena
   }))).toEqual({ removed: true, kept: true });
   expect(embeddingCalls).toBe(provider === 'openai' ? 2 : 0);
   await expect(page.locator('#retrieval-table tbody tr').first().locator('td').last()).toHaveText(provider === 'openai' ? '0.350' : '0.500');
+  await expect(page.locator('#classification-model option')).toHaveCount(2);
+  await expect(page.locator('#review-model option')).toHaveCount(2);
+  await page.locator('#classification-model').selectOption('latest');
+  await page.locator('#review-model').selectOption('latest');
   await page.locator('#sparse-batches').fill('1');
   await page.locator('#run-classification').click();
   await expect(page.locator('#notice')).toContainText('Temporary model failure');
@@ -121,6 +126,15 @@ for (const [provider, dtype] of [['minilm', 'int8'], ['minilm', 'fp32'], ['opena
   expect(download.suggestedFilename()).toBe('codelist-decisions.csv');
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(1440);
   await page.screenshot({ path: '/tmp/semantic-harmonization-browser.png', fullPage: true });
+  await page.locator('#review-model').selectOption('paper');
+  await expect(page.locator('#review-table tbody tr')).toHaveCount(0);
+  await expect(page.locator('#classification-table tbody tr')).toHaveCount(60);
+  await expect(page.locator('#metrics strong')).toHaveCount(0);
+  await page.locator('#classification-model').selectOption('paper');
+  await expect(page.locator('#classification-table tbody tr')).toHaveCount(0);
+  await expect(page.locator('#retrieval-results')).toBeVisible();
+  await expect(page.locator('#run-classification')).toBeEnabled();
+  await expect(page.locator('#run-review')).toBeDisabled();
   await page.locator('#edf-yaml').fill('preferred_name: Another event');
   await expect(page.locator('#run-classification')).toBeDisabled();
   await expect(page.locator('#retrieval-results')).toBeHidden();

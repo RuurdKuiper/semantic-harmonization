@@ -1,0 +1,28 @@
+name: Guillain-Barré Syndrome
+preferred_name: Guillain-Barré Syndrome
+definition: Acute immune-mediated polyneuropathy characterized by rapidly progressive weakness.
+synonyms:
+- Guillain-Barré syndrome (GBS)
+- Acute inflammatory demyelinating polyneuropathy (AIDP)
+- Miller Fisher syndrome
+- Acute motor sensory axonal neuropathy (AMSAN)
+- Acute motor axonal neuropathy (AMAN)
+- Facial diplegia with paresthesia
+candidate_anchor_codes:
+- 'ICD-10-CM: G61.0 — Guillain-Barré syndrome'
+narrow_decision_rules:
+- 'INCLUDE Guillain-Barré syndrome and the listed target variants: acute inflammatory demyelinating
+  polyneuropathy (AIDP), Miller Fisher syndrome, acute motor sensory axonal neuropathy (AMSAN), acute
+  motor axonal neuropathy (AMAN), and facial diplegia with paresthesia.'
+possible_decision_rules: []
+exclude_decision_rules:
+- EXCLUDE chronic inflammatory demyelinating polyneuropathy.
+- EXCLUDE history of Guillain-Barré syndrome.
+- EXCLUDE sequelae of Guillain-Barré syndrome.
+references:
+- 'Sejvar JJ, Kohl KS, Gidudu J, Amato A, Bakshi N, Baxter R, et al. Guillain-Barré syndrome and
+  Fisher syndrome: case definitions and guidelines for collection, analysis, and presentation of
+  immunization safety data. Vaccine. 2011;29(3):599-612. doi:10.1016/j.vaccine.2010.06.003.'
+- 'U.S. Food and Drug Administration. Coding trend analyses: Guillain-Barré syndrome [Internet].
+  Silver Spring (MD): U.S. Food and Drug Administration; 2019 Apr 3 [cited 2026 Aug 19]. Available
+  from: Sentinel Initiative – Coding Trend Analyses: Guillain-Barré Syndrome.'

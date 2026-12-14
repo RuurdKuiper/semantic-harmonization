@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1840" height="1030" viewBox="0 0 1840 1030">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="context-stroke"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="700" fill="#176F73" text-anchor="start">A</text>
+<text x="85" y="55" font-family="DejaVu Sans,Arial,sans-serif" font-size="32" font-weight="700" fill="#203341" text-anchor="start">Codelist construction with Jev-guided concept expansion</text>
+<text x="40" y="98" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="400" fill="#526572" text-anchor="start">Proposed experimental workflow · parallel ranking and iterative CodeMapper retrieval</text>
+<rect x="40" y="190" width="230" height="200" rx="14" fill="#EDF4F9" stroke="#255E86" stroke-width="2"/>
+<g transform="translate(60,213) scale(1.0625)" stroke="#255E86" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 2h13l7 7v21H6z M19 2v8h7 M11 15h10 M11 20h10 M11 25h6"/>
+</g>
+<text x="60" y="288" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#255E86" text-anchor="start">Inputs</text>
+<text x="60" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Reviewed EDF</text>
+<text x="60" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Terminology corpus</text>
+<rect x="315" y="190" width="210" height="200" rx="14" fill="#EAF5F4" stroke="#176F73" stroke-width="2"/>
+<g transform="translate(335,213) scale(1.0625)" stroke="#176F73" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="2" y="3" width="7" height="26" rx="2"/><rect x="13" y="3" width="7" height="26" rx="2"/><rect x="24" y="3" width="7" height="26" rx="2"/><path d="M5 10h1 M5 20h1 M16 14h1 M16 24h1 M27 8h1 M27 18h1"/>
+</g>
+<text x="335" y="288" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#176F73" text-anchor="start">Embed</text>
+<text x="335" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">MiniLM/OpenAI</text>
+<text x="335" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">vectors</text>
+<rect x="570" y="190" width="230" height="200" rx="14" fill="#EAF5F4" stroke="#176F73" stroke-width="2"/>
+<g transform="translate(590,213) scale(1.0625)" stroke="#176F73" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 6h19 M10 15h14 M10 24h9 M3 4v22 M0 23l3 3 3-3"/>
+</g>
+<text x="590" y="288" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#176F73" text-anchor="start">Rank</text>
+<text x="590" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">BM25 + cosine</text>
+<text x="590" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">All codes ranked</text>
+<rect x="1010" y="190" width="230" height="240" rx="14" fill="#EAF5F4" stroke="#176F73" stroke-width="2"/>
+<g transform="translate(1030,213) scale(1.0625)" stroke="#176F73" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 6l3 3 5-6 M15 6h14 M3 16l3 3 5-6 M15 16h14 M3 25l5 5 M8 25l-5 5 M15 27h14"/>
+</g>
+<text x="1030" y="288" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#176F73" text-anchor="start">Classify</text>
+<text x="1030" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Jev</text>
+<text x="1030" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Narrow / Exclude</text>
+<text x="1030" y="390" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Each code once</text>
+<rect x="1285" y="190" width="240" height="200" rx="14" fill="#EAF5F4" stroke="#176F73" stroke-width="2"/>
+<g transform="translate(1305,213) scale(1.0625)" stroke="#176F73" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="13" cy="13" r="9"/><path d="M20 20l9 9 M9 13l3 3 6-7"/>
+</g>
+<text x="1305" y="288" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#176F73" text-anchor="start">Review</text>
+<text x="1305" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Uncertain decisions</text>
+<text x="1305" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">GPT review</text>
+<rect x="1570" y="190" width="230" height="200" rx="14" fill="#EEF6EF" stroke="#28654A" stroke-width="2"/>
+<g transform="translate(1590,213) scale(1.0625)" stroke="#28654A" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<rect x="4" y="2" width="24" height="28" rx="3"/><path d="M9 9l2 2 3-4 M17 9h6 M9 18l2 2 3-4 M17 18h6 M9 26h14"/>
+</g>
+<text x="1590" y="288" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#28654A" text-anchor="start">Codelists</text>
+<text x="1590" y="328" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Labels + rationale</text>
+<text x="1590" y="359" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">For expert review</text>
+<path d="M270 290 L307 290" fill="none" stroke="#176F73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M525 290 L562 290" fill="none" stroke="#176F73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M800 290 L1002 290" fill="none" stroke="#176F73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1240 290 L1277 290" fill="none" stroke="#176F73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M1525 290 L1562 290" fill="none" stroke="#176F73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M155 190 V139 H685 V182" fill="none" stroke="#176F73" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="420" y="129" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#526572" text-anchor="middle">Text for BM25</text>
+<text x="901" y="264" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="600" fill="#176F73" text-anchor="middle">Ranked prefix</text>
+<text x="685" y="428" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#526572" text-anchor="middle">Adaptive stopping</text>
+<text x="685" y="460" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#526572" text-anchor="middle">+ chosen candidate ceiling</text>
+<text x="1405" y="428" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#526572" text-anchor="middle">Selected low-confidence decisions</text>
+<text x="1405" y="460" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="400" fill="#526572" text-anchor="middle">Same review settings as usual</text>
+<text x="315" y="505" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="700" fill="#255E86" text-anchor="start">CODEMAPPER RETRIEVAL + JEV-GUIDED EXPANSION</text>
+<rect x="315" y="550" width="300" height="200" rx="14" fill="#EDF4F9" stroke="#255E86" stroke-width="2"/>
+<g transform="translate(335,573) scale(1.0625)" stroke="#255E86" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 2h13l7 7v21H6z M19 2v8h7 M11 15h10 M11 20h10 M11 25h6"/>
+</g>
+<text x="335" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#255E86" text-anchor="start">Identify concepts</text>
+<text x="335" y="688" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">From EDF text</text>
+<text x="335" y="719" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">UMLS-based matching</text>
+<rect x="660" y="550" width="300" height="200" rx="14" fill="#EDF4F9" stroke="#255E86" stroke-width="2"/>
+<g transform="translate(680,573) scale(1.0625)" stroke="#255E86" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M12 20l-3 3a5 5 0 01-7-7l7-7a5 5 0 017 0 M20 12l3-3a5 5 0 017 7l-7 7a5 5 0 01-7 0 M10 22l12-12"/>
+</g>
+<text x="680" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#255E86" text-anchor="start">Expand + get codes</text>
+<text x="680" y="688" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Explore related concepts</text>
+<text x="680" y="719" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Collect terminology codes</text>
+<rect x="1040" y="550" width="350" height="200" rx="14" fill="#EDF4F9" stroke="#255E86" stroke-width="2"/>
+<g transform="translate(1060,573) scale(1.0625)" stroke="#255E86" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 6l3 3 5-6 M15 6h14 M3 16l3 3 5-6 M15 16h14 M3 25l5 5 M8 25l-5 5 M15 27h14"/>
+</g>
+<text x="1060" y="648" font-family="DejaVu Sans,Arial,sans-serif" font-size="27" font-weight="700" fill="#255E86" text-anchor="start">Guide next expansion</text>
+<text x="1060" y="688" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Jev assesses new concepts</text>
+<text x="1060" y="719" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#203341" text-anchor="start">Select next-round seeds</text>
+<path d="M155 390 V650 H307" fill="none" stroke="#255E86" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M615 650 L652 650" fill="none" stroke="#255E86" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M960 650 L1032 650" fill="none" stroke="#255E86" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<path d="M985 650 V370 H1002" fill="none" stroke="#255E86" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<circle cx="985" cy="650" r="4" fill="#255E86" stroke="#255E86" stroke-width="2"/>
+<text x="1435" y="590" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="700" fill="#255E86" text-anchor="start">ALL valid retrieved codes</text>
+<text x="1435" y="628" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="400" fill="#255E86" text-anchor="start">From every round;</text>
+<text x="1435" y="662" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="400" fill="#255E86" text-anchor="start">always sent to code-level Jev</text>
+<path d="M1435 560 V525 H985" fill="none" stroke="#255E86" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1010" y="466" font-family="DejaVu Sans,Arial,sans-serif" font-size="21" font-weight="600" fill="#255E86" text-anchor="start">Codes to classify</text>
+<path d="M1215 750 V845 H810 V758" fill="none" stroke="#255E86" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<text x="1015" y="884" font-family="DejaVu Sans,Arial,sans-serif" font-size="23" font-weight="600" fill="#255E86" text-anchor="middle">Jev-selected concepts seed the next round</text>
+<text x="1015" y="920" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#526572" text-anchor="middle">Stop when no new concepts remain or the chosen round limit is reached</text>
+<path d="M40 945 H1800" fill="none" stroke="#C9D3DA" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40" y="978" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#526572" text-anchor="start">Jev expansion decisions guide further search; code-level Jev decides Narrow / Exclude against the EDF.</text>
+<text x="40" y="1012" font-family="DejaVu Sans,Arial,sans-serif" font-size="22" font-weight="400" fill="#526572" text-anchor="start">Merge both routes, keep codes present in the selected terminology releases, and classify each unique code once.</text>
+</svg>

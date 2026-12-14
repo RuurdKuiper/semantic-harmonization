@@ -1,0 +1,705 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Depressive disorder,ICD10CM,F91.9,"Conduct disorder, unspecified",C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F91,Conduct disorders,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F13.94,"Sedative, hypnotic, or anxiolytic-induced depressive disorder, without use disorder",C4237400,"Sedative, hypnotic, or anxiolytic-induced depressive disorder, without use disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F16.24,"Phencyclidine use disorder, severe, with phencyclidine-induced depressive disorder",C4268268,"Other hallucinogen use disorder, severe, with other hallucinogen-induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F16.14,"Phencyclidine use disorder, mild, with phencyclidine induced depressive disorder",C4268262,"Other hallucinogen use disorder, mild, with other hallucinogen induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F18.24,"Inhalant use disorder, severe, with inhalant induced depressive disorder",C4268278,"Inhalant use disorder, moderate, with inhalant induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.9,"Major depressive disorder, single episode, unspecified",C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32,single episode of major depression,C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F18.14,"Inhalant use disorder, mild, with inhalant induced depressive disorder",C4268275,"Inhalant use disorder, mild, with inhalant induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.76,"Bipolar disorder, in full remission, most recent episode depressed",C2874904,"Bipolar disorder, in full remission, most recent episode depressed",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.75,"Bipolar disorder, in partial remission, most recent episode depressed",C2874903,"Bipolar disorder, in partial remission, most recent episode depressed",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F25.1,"Schizoaffective disorder, depressive type",C1405641,"psychosis; schizoaffective, depressive type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F19.14,"Other (or unknown) substance use disorder, mild, with other (or unknown) substance-induced depressive disorder",C4268285,"Other (or unknown) substance use disorder, mild, with other (or unknown) substance-induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.3,"Major depressive disorder, single episode, severe with psychotic features",C2874913,Single episode of major depression with psychotic symptoms,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F34.1,Depressive neurosis,C1387804,"anxiety; depression, persistent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F19.24,"Other (or unknown) substance use disorder, severe, with other (or unknown) substance induced depressive disorder",C4268292,"Other (or unknown) substance use disorder, severe, with other (or unknown) substance induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F02.C3,"Major neurocognitive disorder in other diseases classified elsewhere, severe, with mood disturbance such as depression, apathy, or anhedonia",C5676431,"Major neurocognitive disorder in other diseases classified elsewhere, severe, with mood disturbance such as depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F02.A3,"Major neurocognitive disorder in other diseases classified elsewhere, mild, with mood disturbance such as depression, apathy, or anhedonia",C5676407,"Major neurocognitive disorder in other diseases classified elsewhere, mild, with mood disturbance such as depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F02.B3,"Major neurocognitive disorder in other diseases classified elsewhere, moderate, with mood disturbance such as depression, apathy, or anhedonia",C5676419,"Major neurocognitive disorder in other diseases classified elsewhere, moderate, with mood disturbance such as depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F41.8,Mixed anxiety and depressive disorder,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F03,Senile dementia depressed or paranoid type,C0859643,"senile; dementia, depressed or paranoid type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F15.94,"Amphetamine or other stimulant-induced depressive disorder, without use disorder",C4236968,"Amphetamine or other stimulant-induced depressive disorder, without use disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.89,Atypical depression,C0338808,Post-schizophrenic depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33,"Major depressive disorder, recurrent",C4290116,recurrent episodes of seasonal depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F11.94,"Opioid induced depressive disorder, without use disorder",C4237245,"Opioid induced depressive disorder, without use disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.5,"Bipolar I disorder, current or most recent episode depressed, with psychotic features",C4237000,"Bipolar I disorder, current or most recent episode depressed, with psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F16.94,"Phencyclidine induced depressive disorder, without use disorder",C4237369,"Phencyclidine induced depressive disorder, without use disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.42,"Major depressive disorder, recurrent, in full remission",C3665667,Recurrent major depression in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F53.0,Postpartum depression,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F10.14,"Alcohol use disorder, mild, with alcohol-induced depressive disorder",C4268203,"Alcohol use disorder, mild, with alcohol-induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F10.24,"Alcohol use disorder, severe, with alcohol-induced depressive disorder",C4268205,"Alcohol use disorder, moderate, with alcohol-induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F01.C3,"Major neurocognitive disorder due to vascular disease, severe, with mood disturbance such as depression, apathy, or anhedonia",C5676383,"Major neurocognitive disorder due to vascular disease, severe, with mood disturbance such as depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F39,Unspecified mood [affective] disorder,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F11.14,"Opioid use disorder, mild, with opioid-induced depressive disorder",C4268215,"Opioid use disorder, mild, with opioid-induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F11.24,"Opioid use disorder, moderate, with opioid induced depressive disorder",C4268216,"Opioid use disorder, moderate, with opioid induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F02.83,"Major neurocognitive disorder in other diseases classified elsewhere unspecified severity, with mood disturbance such as with depression, apathy, or anhedonia",C5676395,"Major neurocognitive disorder in other diseases classified elsewhere unspecified severity, with mood disturbance such as with depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.3,"Major depressive disorder, recurrent, severe with psychotic symptoms",C1395188,"depression; endogenous, with psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31,Bipolar disorder,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.9,"Bipolar disorder, unspecified",C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F18.94,Inhalant induced depressive disorder,C4237567,Inhalant induced depressive disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F14.24,"Cocaine use disorder, severe, with cocaine-induced depressive disorder",C4268236,"Cocaine use disorder, moderate, with cocaine-induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F01.B3,"Major neurocognitive disorder due to vascular disease, moderate, with mood disturbance such as depression, apathy, or anhedonia",C5676371,"Major neurocognitive disorder due to vascular disease, moderate, with mood disturbance such as depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F14.14,"Cocaine use disorder, mild, with cocaine-induced depressive disorder",C4268233,"Cocaine use disorder, mild, with cocaine-induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F15.14,"Amphetamine or other stimulant use disorder, mild, with amphetamine or other stimulant induced depressive disorder",C4268246,"Amphetamine or other stimulant use disorder, mild, with amphetamine or other stimulant induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F01.53,"Major neurocognitive disorder due to vascular disease, unspecified severity, with mood disturbance such as depression, apathy, or anhedonia",C5676347,"Major neurocognitive disorder due to vascular disease, unspecified severity, with mood disturbance such as depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F01.A3,"Major neurocognitive disorder due to vascular disease, mild, with mood disturbance such as depression, apathy, or anhedonia",C5676359,"Major neurocognitive disorder due to vascular disease, mild, with mood disturbance such as depression, apathy, or anhedonia",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F15.24,"Amphetamine or other stimulant use disorder, severe, with amphetamine or other stimulant-induced depressive disorder",C4268253,"Amphetamine or other stimulant use disorder, moderate, with amphetamine or other stimulant induced depressive disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F14.94,"Cocaine induced depressive disorder, without use disorder",C4237075,"Cocaine induced depressive disorder, without use disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F43.23,Adjustment disorder with mixed anxiety and depressed mood,C0154588,Adjustment disorder with mixed anxiety and depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.8,Other depressive episodes,C0349216,Other depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F06.32,"Depressive disorder due to known physiological condition, with major depressive-like episode",C2874357,Mood disorder due to known physiological condition with major depressive-like episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F06.31,"Depressive disorder due to known physiological condition, with depressive features",C2874356,Mood disorder due to known physiological condition with depressive features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.9,Monopolar depression NOS,C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.5,"Major depressive disorder, single episode, in full remission",C0154408,"Major depressive disorder, single episode in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.2,"Major depressive disorder, single episode, severe without psychotic features",C0154405,"Severe major depression, single episode, without psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.0,"Major depressive disorder, single episode, mild",C0154403,"Mild major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.1,"Major depressive disorder, single episode, moderate",C0154404,"Moderate major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F34.9,"Persistent mood [affective] disorder, unspecified",C0349224,"Persistent mood [affective] disorder, unspecified",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F34,Persistent mood [affective] disorders,C0349224,"Persistent mood [affective] disorder, unspecified",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.31,"Bipolar disorder, current episode depressed, mild",C2874883,"Bipolar disorder, current episode depressed, mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.3,"Bipolar disord, current episode depress, mild or mod severt",C2874882,"Bipolar disorder, current episode depressed, mild or moderate severity, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.30,"Bipolar disorder, current episode depressed, mild or moderate severity, unspecified",C2874882,"Bipolar disorder, current episode depressed, mild or moderate severity, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.4,"Bipolar disorder, current episode depressed, severe, without psychotic features",C2874885,"Bipolar disorder, current episode depressed, severe, without psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F31.32,"Bipolar disorder, current episode depressed, moderate",C2874884,"Bipolar disorder, current episode depressed, moderate",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.8,Other recurrent depressive disorders,C0349221,Other recurrent depressive disorders,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F19.94,"Other (or unknown) substance-induced depressive disorder, without use disorder",C4237270,"Other (or unknown) substance-induced depressive disorder, without use disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.4,"Major depressive disorder, single episode, in partial remission",C0236763,"Major depression single episode, in partial remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.41,"Major depressive disorder, recurrent, in partial remission",C0236764,Recurrent major depression in partial remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.2,"Major depressive disorder, recurrent severe without psychotic features",C0154412,Severe recurrent major depression without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.0,"Major depressive disorder, recurrent, mild",C0154410,Mild recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.1,"Major depressive disorder, recurrent, moderate",C0154411,Moderate recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F32.A,Depression NOS,C5539140,"Depression, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F10.94,"Alcohol induced depressive disorder, without use disorder",C4236940,"Alcohol induced depressive disorder, without use disorder",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F06.34,"Depressive disorder due to known physiological condition, with mixed features",C4509030,"Depressive disorder due to known physiological condition, with mixed features",possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F33.40,"Major depressive disorder, recurrent, in remission, unspecified",C2874933,"Major depressive disorder, recurrent, in remission, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F43.21,Adjustment disorder with depressed mood,C0001539,Adjustment disorder with depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,O76,Depressed fetal heart rate tones complicating labor and delivery,C2909411,Depressed fetal heart rate tones complicating labor and delivery,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD10CM,F34.81,Disruptive mood dysregulation disorder,C4065471,Disruptive mood dysregulation disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,312.9,Unspecified disturbance of conduct,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.20,"Major depressive affective disorder, single episode, unspecified",C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.2,"Major depressive disorder, single episode",C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,290.2,Senile dementia with delusional or depressive features,C0859643,"senile; dementia, depressed or paranoid type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,311,"Depressive disorder, not elsewhere classified",C0868892,"Depressive disorder, NEC in ICD9CM",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.36,"Major depressive affective disorder, recurrent episode, in full remission",C3665667,Recurrent major depression in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.31,"Major depressive affective disorder, recurrent episode, mild",C3665435,"Recurrent major depressive episodes, mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.80,"Bipolar disorder, unspecified",C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,301.12,Chronic depressive personality disorder,C3665457,Chronic depressive personality disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,298.0,Depressive type psychosis,C3665340,Depressive type psychosis,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.35,"Major depressive affective disorder, recurrent episode, in partial or unspecified remission",C0338893,"Major depressive affective disorder, recurrent episode, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.82,Atypical depressive disorder,C0154437,Atypical depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,309.28,Adjustment disorder with mixed anxiety and depressed mood,C0154588,Adjustment disorder with mixed anxiety and depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,309.1,Prolonged depressive reaction,C0154583,Prolonged depressive adjustment reaction,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,761,Fetus or newborn affected by maternal complications of pregnancy,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,761.9,Unspecified maternal complication of pregnancy affecting fetus or newborn,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.30,"Major depressive affective disorder, recurrent episode, unspecified",C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.3,"Major depressive disorder, recurrent episode",C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.26,"Major depressive affective disorder, single episode, in full remission",C0154408,"Major depressive disorder, single episode in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.23,"Major depressive affective disorder, single episode, severe, without mention of psychotic behavior",C0154405,"Severe major depression, single episode, without psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.24,"Major depressive affective disorder, single episode, severe, specified as with psychotic behavior",C0154406,"Severe major depression, single episode, with psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.21,"Major depressive affective disorder, single episode, mild",C0154403,"Mild major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.22,"Major depressive affective disorder, single episode, moderate",C0154404,"Moderate major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.5,"Bipolar I disorder, most recent episode (or current) depressed",C1456305,"Bipolar I disorder, most recent episode (or current) depressed",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.90,Unspecified episodic mood disorder,C1456434,Episodic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296,Episodic mood disorders,C1456434,Episodic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.56,"Bipolar I disorder, most recent episode (or current) depressed, in full remission",C0154429,"Bipolar affective disorder, depressed, in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.51,"Bipolar I disorder, most recent episode (or current) depressed, mild",C0154424,"Bipolar I disorder, most recent episode (or current) depressed, mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.54,"Bipolar I disorder, most recent episode (or current) depressed, severe, specified as with psychotic behavior",C0154427,"Bipolar I disorder, most recent episode (or current) depressed, severe, specified as with psychotic behavior",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.55,"Bipolar I disorder, most recent episode (or current) depressed, in partial or unspecified remission",C0154428,"Bipolar I disorder, most recent episode (or current) depressed, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.52,"Bipolar I disorder, most recent episode (or current) depressed, moderate",C0154425,"Bipolar I disorder, most recent episode (or current) depressed, moderate",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.53,"Bipolar I disorder, most recent episode (or current) depressed, severe, without mention of psychotic behavior",C0154426,"Bipolar I disorder, most recent episode (or current) depressed, severe, without mention of psychotic behavior",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.33,"Major depressive affective disorder, recurrent episode, severe, without mention of psychotic behavior",C0154412,Severe recurrent major depression without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.34,"Major depressive affective disorder, recurrent episode, severe, specified as with psychotic behavior",C0154413,"Recurrent depressive disorder, current episode severe with psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.32,"Major depressive affective disorder, recurrent episode, moderate",C0154411,Moderate recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,290.43,"Vascular dementia, with depressed mood",C0236653,Multi-infarct dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.50,"Bipolar I disorder, most recent episode (or current) depressed, unspecified",C0236773,Depressed bipolar I disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,300.4,Dysthymic disorder,C0013415,Dysthymic Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,309.0,Adjustment disorder with depressed mood,C0001539,Adjustment disorder with depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,290.13,Presenile dementia with depressive features,C0338629,Presenile dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,290.21,Senile dementia with depressive features,C0338631,Senile dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,ICD9CM,296.25,"Major depressive affective disorder, single episode, in partial or unspecified remission",C0338886,"Major depressive affective disorder, single episode, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,430909002,Conduct disorder,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154945001,Disturbance of conduct NOS,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192104004,Unspecified disturbance of conduct,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268782006,Disturbance of conduct NOS,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268785008,Disturbance of conduct NOS,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192106002,Disturbance of conduct NOS,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192597006,[X]Conduct disorders,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192603009,"[X]Conduct disorder, unspecified",C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192370003,[X]Severe depressive episode with psychotic symptoms,C0494400,Severe depressive episode with psychotic symptoms,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268704005,[X]Severe depressive episode with psychotic symptoms,C0494400,Severe depressive episode with psychotic symptoms,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,698569004,Postnatal depression not discussed,C3698050,Postnatal depression not discussed,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16238221000119109,Depressive disorder caused by methamphetamine,C5229433,Depressive disorder caused by methamphetamine,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16265061000119105,Recurrent major depressive disorder co-occurrent with anxiety in full remission,C4706788,Recurrent major depressive disorder co-occurrent with anxiety in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,142001000119106,Alzheimer's disease with depressed mood,C3698286,Alzheimer's disease with depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192366006,Single major depressive episode,C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191600009,"Single major depressive episode, unspecified",C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191607007,Single major depressive episode NOS,C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191599006,Endogenous depression,C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,36923009,"Major depression, single episode",C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268620009,Single major depressive episode,C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,261000119107,Severe depressed bipolar I disorder,C3472683,Severe depressed bipolar I disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,251000119105,"Severe major depression, single episode",C3472681,"Severe major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,413973005,Depression interim review,C1531669,Depression interim review,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,1234780005,Mood disorder with mixed manic and depressive symptoms caused by ethanol,C4510320,Mood disorder with mixed manic and depressive symptoms caused by ethanol,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,723930006,Alcohol-induced mood disorder with mixed manic and depressive symptoms,C4510320,Mood disorder with mixed manic and depressive symptoms caused by ethanol,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,413972000,Depression annual review,C1531668,Depression annual review,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,865932000,Mood Disorder Questionnaire,C4284651,Mood Disorder Questionnaire,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,450714000,Severe major depression,C3472470,Severe major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,416619008,Depression anxiety stress scales anxiety score,C1563067,Depression anxiety stress scales anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,473126001,Suspected depressive disorder,C3532620,Suspected depressive disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,1234782002,Mood disorder with depressive symptoms caused by ethanol,C4510322,Mood disorder with depressive symptoms caused by ethanol,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,723928009,Alcohol-induced mood disorder with depressive symptoms,C4510322,Mood disorder with depressive symptoms caused by ethanol,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,9525001,Shoulder depression test,C0231606,Shoulder depression test,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,288751000119101,"Reactive depressive psychosis, single episode",C2874916,"Reactive depressive psychosis, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,160331005,FH: Manic-depressive state,C0455384,FH: Manic-depressive state,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,446053003,Beck depression inventory score,C2960571,Beck depression inventory score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,413974004,Depression medication review,C1531670,Depression medication review,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,160329001,FH: Depression,C0455383,FH: Depression,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,137731000,FH: Depression,C0455383,FH: Depression,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,700143000,No history of depression,C3839214,No history of depression,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,35489007,Depressive disorder,C1269683,Major Depressive Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,370143000,Major depressive disorder,C1269683,Major Depressive Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,446765009,Assessment using Beck depression inventory,C2960240,Assessment using Beck depression inventory,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718636001,Minimal depression,C4305327,Minimal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,62951006,"Major depression, melancholic type",C1282644,"Major depression, melancholic type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,320751009,"Major depression, melancholic type",C1282644,"Major depression, melancholic type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,415044007,Patient given advice about management of depression,C1532102,Patient given advice about management of depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154964007,Mixed anxiety and depressive disorder,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,231504006,Mixed anxiety and depressive disorder,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192402009,[X]Mixed anxiety and depressive disorder,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191707004,Mixed anxiety and depressive disorder,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762330008,Mood disorder with mixed depressive and manic symptoms caused by stimulant,C4546119,Mood disorder with mixed depressive and manic symptoms caused by stimulant,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762329003,Mood disorder with depressive symptoms caused by stimulant,C4546118,Mood disorder with depressive symptoms caused by stimulant,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192078003,Depressive disorder NEC,C0012706,Depressive disorder NEC in SNOMED CT,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762321000,Mood disorder with depressive symptoms caused by opioid,C4546112,Mood disorder with depressive symptoms caused by opioid,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,319768000,Recurrent major depressive disorder with melancholic features,C0701819,Recurrent major depressive disorder with melancholic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192080009,Chronic depression,C0581391,Chronic depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,719593009,Moderately severe depression,C4304583,Moderately severe depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,719592004,Moderately severe major depression,C4304584,Moderately severe major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192079006,Postviral depression,C0581390,Postviral depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762339009,Mood disorder with depressive symptoms caused by volatile inhalant,C4546128,Mood disorder with depressive symptoms caused by volatile inhalant,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762340006,Mood disorder with mixed depressive and manic symptoms caused by volatile inhalant,C4546129,Mood disorder with mixed depressive and manic symptoms caused by volatile inhalant,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762337006,Mood disorder with mixed depressive and manic symptoms caused by hallucinogen,C4546126,Mood disorder with mixed depressive and manic symptoms caused by hallucinogen,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762336002,Mood disorder with depressive symptoms caused by hallucinogen,C4546125,Mood disorder with depressive symptoms caused by hallucinogen,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,237349002,Mild postnatal depression,C0342069,Mild postnatal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,274948002,Endogenous depression - recurrent,C0553816,Endogenous depression - recurrent,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191608002,Recurrent major depressive episode,C0553816,Endogenous depression - recurrent,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718655001,RCADS (Revised Children's Anxiety and Depression Scale) Major Depressive Disorder score,C4305301,RCADS (Revised Children's Anxiety and Depression Scale) Major Depressive Disorder score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718656000,RCADS (Revised Children's Anxiety and Depression Scale) generalized anxiety score,C4305300,RCADS (Revised Children's Anxiety and Depression Scale) generalized anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,231485007,Post-schizophrenic depression,C0338808,Post-schizophrenic depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192323004,Post-schizophrenic depression,C0338808,Post-schizophrenic depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718366000,Beck Depression Inventory II score,C4273555,Beck Depression Inventory II score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,247802007,Depression worse later in day,C0424137,Depression worse later in day,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,247801000,Depression worse in morning,C0424136,Depression worse in morning,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,425402008,Geriatric depression score,C1960638,Geriatric depression score (observable entity),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,429124005,History of mood disorder,C1996950,History of mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,78667006,Depressive neurosis,C0282126,"Depression, Neurotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762342003,Ecstasy type drug-induced mood disorder with depressive symptoms,C4546131,Mood disorder with depressive symptoms caused by ecstasy type drug,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762343008,Ecstasy type drug-induced mood disorder with mixed symptoms,C4546132,Mood disorder with mixed depressive and manic symptoms caused by ecstasy type drug,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724683007,Mood disorder with mixed depressive and manic symptoms caused by hypnotic,C4511838,Mood disorder with mixed depressive and manic symptoms caused by hypnotic,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762346000,Mood disorder with mixed depressive and manic symptoms caused by dissociative drug,C4546135,Mood disorder with mixed depressive and manic symptoms caused by dissociative drug,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762345001,Mood disorder with depressive symptoms caused by dissociative drug,C4546134,Mood disorder with depressive symptoms caused by dissociative drug,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724682002,Mood disorder with mixed depressive and manic symptoms caused by sedative,C4511839,Mood disorder with mixed depressive and manic symptoms caused by sedative,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,23645006,Organic mood disorder,C0029232,Organic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192191004,Organic mood disorder,C0029232,Organic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16265301000119106,Recurrent major depressive disorder in partial remission co-occurrent with anxiety,C4706815,Recurrent major depressive disorder in partial remission co-occurrent with anxiety,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,83458005,Agitated depression,C0235136,Agitated depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154872008,Agitated depression,C0235136,Agitated depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268750008,Agitated depression,C0235136,Agitated depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191681006,Agitated depression,C0235136,Agitated depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,838529004,Mood disorder with mixed depressive and manic symptoms caused by amphetamine and/or amphetamine derivative,C5395197,Mood disorder with mixed depressive and manic symptoms caused by amphetamine and/or amphetamine derivative,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,838530009,Mood disorder with depressive symptoms caused by amphetamine and/or amphetamine derivative,C5395198,Mood disorder with depressive symptoms caused by amphetamine and/or amphetamine derivative,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,449413009,Decline in Edinburgh postnatal depression scale score at 8 months,C3164592,Decline in Edinburgh postnatal depression scale score at 8 months,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762512002,Mood disorder with depressive symptoms caused by synthetic cathinone,C4546266,Mood disorder with depressive symptoms caused by synthetic cathinone,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,75837004,Mood disorder with depressive features due to general medical condition,C0520618,Mood disorder with depressive features due to general medical condition,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,46244001,Recurrent major depression in full remission,C3665667,Recurrent major depression in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191615005,"Recurrent major depressive episodes, in full remission",C3665667,Recurrent major depression in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762514001,Mood disorder with mixed depressive and manic symptoms caused by synthetic cathinone,C4546268,Mood disorder with mixed depressive and manic symptoms caused by synthetic cathinone,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,77486005,Mood disorder with major depressive-like episode due to general medical condition,C0520619,Mood disorder with major depressive-like episode due to general medical condition,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,413296003,Depression requiring intervention,C1446366,Depression requiring intervention,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,247689003,Depressive hypochondriacal delusion,C0424034,Depressive hypochondriacal delusion,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,247687001,Depressive delusion of poverty,C0424032,Depressive delusion of poverty,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,147016002,Postnatal depressive disorder,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192475007,[X]Postnatal depression NOS,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268753005,Reactive depression,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191740008,Neurotic depression reactive type,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154889000,Reactive depression,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,58703003,Postpartum depression,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,247686005,Depressive delusion of catastrophe,C0424031,Depressive delusion of catastrophe,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273524006,Hospital anxiety and depression scale,C3539657,Hospital Anxiety and Depression Scale Questionnaire,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,390129000,Hospital anxiety and depression scale,C3539657,Hospital Anxiety and Depression Scale Questionnaire,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,389398004,Hospital anxiety and depression scale,C3539657,Hospital Anxiety and Depression Scale Questionnaire,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191610000,"Recurrent major depressive episodes, mild",C3665435,"Recurrent major depressive episodes, mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,413169006,On depression register,C1446277,On depression register,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,413170007,Removed from depression register,C1446278,Removed from depression register,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718668009,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version Panic Disorder subscale score,C4305595,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version Panic Disorder subscale score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718669001,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version separation anxiety score,C4305594,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version separation anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192605002,Depressive conduct disorder,C0339017,Depressive conduct disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,231542000,Depressive conduct disorder,C0339017,Depressive conduct disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192391006,[X] Affective psychosis NOS,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,46206005,Mood disorder,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192348001,Mood disorder,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,74421008,Affective disorder,C0525045,Mood Disorders,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268713007,[X]Unspecified mood affective disorder,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,148422004,Depression screening,C0740218,Depression screen,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,171207006,Depression screening,C0740218,Depression screen,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,428201000124103,Counseling for depression,C3494638,Counseling for depression,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,286711000000107,Counseling for depression,C3494638,Counseling for depression,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,450752004,Whooley depression screen,C3472507,Whooley depression screen,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,30687003,"Bipolar II disorder, most recent episode major depressive with postpartum onset",C0520661,"Bipolar II disorder, most recent episode major depressive with postpartum onset",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,43568002,"Bipolar II disorder, most recent episode major depressive with atypical features",C0520660,"Bipolar II disorder, most recent episode major depressive with atypical features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,67002003,"Severe bipolar II disorder, most recent episode major depressive, in partial remission",C0520663,"Severe bipolar II disorder, most recent episode major depressive, in partial remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,35722002,"Severe bipolar II disorder, most recent episode major depressive, in remission",C0520662,"Severe bipolar II disorder, most recent episode major depressive, in remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,84788008,Postmenopausal depression,C0520665,Menopausal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,12969000,"Severe bipolar II disorder, most recent episode major depressive, in full remission",C0520664,"Severe bipolar II disorder, most recent episode major depressive, in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,69392006,"Major depressive disorder, single episode with catatonic features",C0520667,"Major depressive disorder, single episode with catatonic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,720451004,Minimal recurrent major depression,C4304084,Minimal recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718662005,RCADS (Revised Children's Anxiety and Depression Scale) total anxiety and depression score,C4305295,RCADS (Revised Children's Anxiety and Depression Scale) total anxiety and depression score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,20250007,"Severe major depression, single episode, with psychotic features, mood-incongruent",C0270468,"Severe major depression, single episode, with psychotic features, mood-incongruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,14183003,"Chronic major depressive disorder, single episode",C0520666,"Chronic major depressive disorder, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,42925002,"Major depressive disorder, single episode with atypical features",C0520669,"Major depressive disorder, single episode with atypical features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,720453001,Moderately severe major depression single episode,C4304082,Moderately severe major depression single episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191627008,"Bipolar affective disorder, current episode depression",C0005587,"Depression, Bipolar",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,63778009,"Major depressive disorder, single episode with melancholic features",C0520668,"Major depressive disorder, single episode with melancholic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192378005,"[X]Recurrent depressive disorder, current episode severe with psychotic symptoms",C1395188,"depression; endogenous, with psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,720452006,Moderately severe recurrent major depression,C4304083,Moderately severe recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192365005,"[X]Bipolar affective disorder, unspecified",C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191646009,Unspecified bipolar affective disorder,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192355004,Bipolar disorder,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154871001,Bipolar affective disorder,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191647000,"Unspecified bipolar affective disorder, unspecified",C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,13746004,Bipolar disorder,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191654006,"Unspecified bipolar affective disorder, NOS",C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268749008,Bipolar affective disorder,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,720455008,Minimal major depression,C4304080,Minimal major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718667004,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version Obsessive Compulsive Disorder subscale score,C4305291,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version Obsessive Compulsive Disorder subscale score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,442057004,Chronic depressive personality disorder,C3665457,Chronic depressive personality disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,720454007,Minimal major depression single episode,C4304081,Minimal major depression single episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718665007,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version Major Depressive Disorder subscale score,C4305290,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version Major Depressive Disorder subscale score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,42594001,Organic mood disorder of depressed type,C0270340,Organic mood disorder of depressed type,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,42810003,Major depression in remission,C0270461,Major depression in remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,60099002,"Severe major depression with psychotic features, mood-incongruent",C0270460,"Severe major depression with psychotic features, mood-incongruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,63412003,Major depression in full remission,C0270463,Major depression in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,30605009,Major depression in partial remission,C0270462,Major depression in partial remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718658004,RCADS (Revised Children's Anxiety and Depression Scale) Panic Disorder subscale score,C4305299,RCADS (Revised Children's Anxiety and Depression Scale) Panic Disorder subscale score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718659007,RCADS (Revised Children's Anxiety and Depression Scale) separation anxiety score,C4305298,RCADS (Revised Children's Anxiety and Depression Scale) separation anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,77911002,"Severe major depression, single episode, with psychotic features, mood-congruent",C0270467,"Severe major depression, single episode, with psychotic features, mood-congruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718660002,RCADS (Revised Children's Anxiety and Depression Scale) social phobia score,C4305297,RCADS (Revised Children's Anxiety and Depression Scale) social phobia score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718661003,RCADS (Revised Children's Anxiety and Depression Scale) total anxiety score,C4305296,RCADS (Revised Children's Anxiety and Depression Scale) total anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,206773000,[D]Postoperative depression,C0362037,Postoperative depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,82218004,Postoperative depression,C0362037,Postoperative depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,19527009,Single episode of major depression in full remission,C0270470,Single episode of major depression in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16295005,"Bipolar II disorder, most recent episode major depressive",C0520650,"Bipolar II disorder, most recent episode major depressive",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,35846004,"Moderate bipolar II disorder, most recent episode major depressive",C0520652,"Moderate bipolar II disorder, most recent episode major depressive",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,71294008,"Mild bipolar II disorder, most recent episode major depressive",C0520651,"Mild bipolar II disorder, most recent episode major depressive",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,81319007,"Severe bipolar II disorder, most recent episode major depressive without psychotic features",C0520654,"Severe bipolar II disorder, most recent episode major depressive without psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,1196001,"Chronic bipolar II disorder, most recent episode major depressive",C0520653,"Chronic bipolar II disorder, most recent episode major depressive",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,19300006,"Severe bipolar II disorder, most recent episode major depressive with psychotic features, mood-congruent",C0520656,"Severe bipolar II disorder, most recent episode major depressive with psychotic features, mood-congruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,30520009,"Severe bipolar II disorder, most recent episode major depressive with psychotic features",C0520655,"Severe bipolar II disorder, most recent episode major depressive with psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,22407005,"Bipolar II disorder, most recent episode major depressive with catatonic features",C0520658,"Bipolar II disorder, most recent episode major depressive with catatonic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,20960007,"Severe bipolar II disorder, most recent episode major depressive with psychotic features, mood-incongruent",C0520657,"Severe bipolar II disorder, most recent episode major depressive with psychotic features, mood-incongruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,34315001,"Bipolar II disorder, most recent episode major depressive with melancholic features",C0520659,"Bipolar II disorder, most recent episode major depressive with melancholic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718666008,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version generalized anxiety score,C4305289,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version generalized anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,15193003,"Severe recurrent major depression with psychotic features, mood-incongruent",C0270476,"Severe recurrent major depression with psychotic features, mood-incongruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718670000,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version social phobia score,C4305288,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version social phobia score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,33078009,"Severe recurrent major depression with psychotic features, mood-congruent",C0270475,"Severe recurrent major depression with psychotic features, mood-congruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718738005,RCADS - Revised Children's Anxiety and Depression Scale,C4305166,RCADS - Revised Children's Anxiety and Depression Scale,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718671001,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version total anxiety score,C4305287,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version total anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718672008,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version total anxiety and depression score,C4305286,RCADS (Revised Children's Anxiety and Depression Scale) Parent Version total anxiety and depression score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192379002,"[X]Recurrent depressive disorder, currently in remission",C0270477,Recurrent major depression in remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,68019004,Recurrent major depression in remission,C0270477,Recurrent major depression in remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,247776002,Depressive preoccupation,C0424115,Depressive preoccupation,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,19694002,Late onset dysthymia,C0270481,Late onset dysthymia,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,2506003,Early onset dysthymia,C0270480,Early onset dysthymia,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,51637008,"Chronic bipolar I disorder, most recent episode depressed",C0520641,"Chronic bipolar I disorder, most recent episode depressed",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,26203008,"Severe depressed bipolar I disorder with psychotic features, mood-incongruent",C0520643,"Severe depressed bipolar I disorder with psychotic features, mood-incongruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,54761006,"Severe depressed bipolar I disorder with psychotic features, mood-congruent",C0520642,"Severe depressed bipolar I disorder with psychotic features, mood-congruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,75752004,"Bipolar I disorder, most recent episode depressed with melancholic features",C0520645,"Bipolar I disorder, most recent episode depressed with melancholic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,21900002,"Bipolar I disorder, most recent episode depressed with catatonic features",C0520644,"Bipolar I disorder, most recent episode depressed with catatonic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,87203005,"Bipolar I disorder, most recent episode depressed with postpartum onset",C0520647,"Bipolar I disorder, most recent episode depressed with postpartum onset",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,29929003,"Bipolar I disorder, most recent episode depressed with atypical features",C0520646,"Bipolar I disorder, most recent episode depressed with atypical features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,53607008,Depressed bipolar I disorder in remission,C0520648,Depressed bipolar I disorder in remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,38451003,Primary dysthymia early onset,C0270483,Primary dysthymia early onset,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,83176005,Primary dysthymia,C0270482,Primary dysthymia,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,85080004,Secondary dysthymia,C0270485,Secondary dysthymia,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,67711008,Primary dysthymia late onset,C0270484,Primary dysthymia late onset,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,36170009,Secondary dysthymia late onset,C0270487,Secondary dysthymia late onset,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,3109008,Secondary dysthymia early onset,C0270486,Secondary dysthymia early onset,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,726772006,Major depression with psychotic features,C4518519,Major depression with psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16264901000119109,Recurrent moderate major depressive disorder co-occurrent with anxiety,C4706726,Recurrent moderate major depressive disorder co-occurrent with anxiety,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16264621000119109,Recurrent mild major depressive disorder co-occurrent with anxiety,C4706725,Recurrent mild major depressive disorder co-occurrent with anxiety,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,710061000,Management of depressed mood with postpartum onset,C3165341,Management of depressed mood with postpartum onset,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718657009,RCADS (Revised Children's Anxiety and Depression Scale) Obsessive Compulsive Disorder subscale score,C4305261,RCADS (Revised Children's Anxiety and Depression Scale) Obsessive Compulsive Disorder subscale score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,112011000119102,Negative screening for depression on PHQ-9 (Patient Health Questionnaire 9),C3531727,Negative screening for depression on PHQ-9 (Patient Health Questionnaire 9),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,112001000119100,Positive screening for depression on PHQ-9 (Patient Health Questionnaire 9),C3531726,Positive screening for depression on PHQ-9 (Patient Health Questionnaire 9),narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16264821000119108,Recurrent severe major depressive disorder co-occurrent with anxiety,C4706727,Recurrent severe major depressive disorder co-occurrent with anxiety,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,84760002,"Schizoaffective disorder, depressive type",C0270497,"Schizoaffective disorder, depressive type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,231492002,"Schizoaffective disorder, depressive type",C0270497,"Schizoaffective disorder, depressive type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192342000,"Schizoaffective disorder, depressive type",C0270497,"Schizoaffective disorder, depressive type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,231499006,Endogenous depression first episode,C0338895,Endogenous depression first episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,58329000,Organic mood disorder of manic type,C0338652,Organic mood disorder of manic type,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191665001,Masked depression,C0338897,Masked depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,231500002,Masked depression,C0338897,Masked depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,737434004,Major depressive disorder clinical management plan,C4303911,Major depressive disorder clinical management plan,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,720696003,Major depressive disorder clinical management plan,C4303911,Major depressive disorder clinical management plan,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,767631007,"Bipolar disorder, most recent episode depression",C4708155,"Bipolar disorder, most recent episode depression",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154967000,Severe depression,C0588008,Severe depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,310497006,Severe depression,C0588008,Severe depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,767636002,"Bipolar I disorder, most recent episode depression",C4708159,"Bipolar I disorder, most recent episode depression",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191611001,"Recurrent major depressive episodes, moderate",C0338890,"Recurrent major depressive episodes, moderate",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191614009,"Recurrent major depressive episodes, in partial or unspecified remission",C0338893,"Major depressive affective disorder, recurrent episode, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191613003,"Recurrent major depressive episodes, severe, with psychosis",C0338892,"Recurrent major depressive episodes, severe, with psychosis",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154965008,Mild depression,C0588006,Mild depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,390717003,Mild depression,C0588006,Mild depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,310495003,Mild depression,C0588006,Mild depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154966009,Moderate depression,C0588007,Moderate depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154919005,Moderate depression,C0588007,Moderate depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,310496002,Moderate depression,C0588007,Moderate depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273940003,Zung self-rating depression scale,C0451593,Zung self-rating depression scale,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,712823008,Acute depression,C1386135,Acute depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,1153570009,Treatment resistant depression,C2063866,"Depressive Disorder, Treatment-Resistant",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191466007,Arteriosclerotic dementia with depression,C0154318,Arteriosclerotic dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,277538003,Atypical depressive disorder,C0154437,Atypical depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191659001,Atypical depressive disorder,C0154437,Atypical depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192371004,[X]Atypical depression,C0154437,Atypical depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,715252007,Depression screening using PHQ-9 (Patient Health Questionnaire 9) score,C4275234,Depression screening using Patient Health Questionnaire Nine Item score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,416954004,Depression anxiety stress scales depression score,C1562641,Depression anxiety stress scales depression score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,445991008,Assessment using hospital anxiety and depression scale,C2959919,Assessment using hospital anxiety and depression scale,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,782501005,Adjustment disorder with mixed anxiety and depressed mood,C0154588,Adjustment disorder with mixed anxiety and depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192049004,Prolonged depressive adjustment reaction,C0154583,Prolonged depressive adjustment reaction,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,58051000087107,Management of depressed mood,C5968784,Management of depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273403004,Depression self rating scale,C0451108,Depression self rating scale,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273402009,Depression anxiety scale,C0451107,Depression anxiety scale,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,94631000119100,Depressive disorder in mother complicating pregnancy,C4074822,Depressive disorder in mother complicating pregnancy,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,25922000,"Major depressive disorder, single episode with postpartum onset",C0520670,"Major depressive disorder, single episode with postpartum onset",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,206063006,Fetus or neonate affected by maternal complication of pregnancy NOS,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,68983007,Complication of pregnancy affecting fetus OR newborn,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,206035009,Fetal or neonatal effect of maternal complication of pregnancy,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,39809009,Recurrent major depressive disorder with catatonic features,C0520672,Recurrent major depressive disorder with catatonic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154970001,Recurrent depression,C0221480,Recurrent depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191616006,Recurrent depression,C0221480,Recurrent depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,2618002,Chronic recurrent major depressive disorder,C0520671,Chronic recurrent major depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,71336009,Recurrent major depressive disorder with postpartum onset,C0520674,Recurrent major depressive disorder with postpartum onset,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,38694004,Recurrent major depressive disorder with atypical features,C0520673,Recurrent major depressive disorder with atypical features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,48589009,Minor depressive disorder,C0520675,Minor depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,73867007,Severe major depression with psychotic features,C0270458,Severe major depression with psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192358002,"[X]Bipolar affective disorder, current episode mild or moderate depression",C0349212,"Bipolar affective disorder, current episode mild or moderate depression",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,75084000,Severe major depression without psychotic features,C0270457,Severe major depression without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192359005,"[X]Bipolar affective disorder, current episode severe depression without psychotic symptoms",C0349213,"Bipolar affective disorder, current episode severe depression without psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,416767005,Depression anxiety stress scales stress score,C1562542,Depression anxiety stress scales stress score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,716763004,Assessment using RCADS (Revised Children's Anxiety and Depression Scale),C4274289,Assessment using RCADS (Revised Children's Anxiety and Depression Scale),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,33736005,"Severe major depression with psychotic features, mood-congruent",C0270459,"Severe major depression with psychotic features, mood-congruent",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268705006,[X]Other depressive episodes,C0349216,Other depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192372006,[X] Depression NOS,C0349217,"Depressive episode, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268706007,"[X]Depressive episode, unspecified",C0349217,"Depressive episode, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,871840004,Depressive episode,C0349217,"Depressive episode, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192381000,"[X]Recurrent depressive disorder, unspecified",C0349218,Recurrent depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192374007,[X]SAD - Seasonal affective disorder,C0349218,Recurrent depressive disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268707003,[X]Recurrent depressive disorder,C0349218,Recurrent depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268710005,"[X]Recurrent depressive disorder, unspecified",C0349218,Recurrent depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192375008,"[X]Recurrent depressive disorder, current episode mild",C0349219,"Recurrent depressive disorder, current episode mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273929006,WHO depression scale,C0451582,WHO depression scale,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,832007,Moderate major depression,C0270456,Moderate major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,87512008,Mild major depression,C0270455,Mild major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191617002,Recurrent major depressive episode NOS,C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268621008,Recurrent major depressive episodes,C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,66344007,Recurrent major depression,C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191609005,"Recurrent major depressive episodes, unspecified",C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,393064007,Postnatal depression counselling,C1273385,Postnatal depression counseling,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,395072006,Postnatal depression counseling,C1273385,Postnatal depression counseling,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,394020006,Postnatal depression counselling,C1273385,Postnatal depression counseling,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191606003,"Single major depressive episode, in full remission",C0154408,"Major depressive disorder, single episode in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,698696007,Adjustment disorder with depressed mood in remission,C3697682,Adjustment disorder with depressed mood in remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,76441001,"Severe major depression, single episode, without psychotic features",C0154405,"Severe major depression, single episode, without psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,761880008,HAM-D (Hamilton Rating Scale for Depression) score,C4545802,HAM-D (Hamilton Rating Scale for Depression) score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,430852001,"Severe major depression, single episode, with psychotic features",C0154406,"Severe major depression, single episode, with psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191601008,"Single major depressive episode, mild",C0154403,"Mild major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,79298009,"Mild major depression, single episode",C0154403,"Mild major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,15639000,"Moderate major depression, single episode",C0154404,"Moderate major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191602001,"Single major depressive episode, moderate",C0154404,"Moderate major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192382007,[X]Persistent mood affective disorders,C0349224,"Persistent mood [affective] disorder, unspecified",possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192386005,"[X]Persistent mood affective disorder, unspecified",C0349224,"Persistent mood [affective] disorder, unspecified",possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724757005,Depressive symptoms due to primary psychotic disorder,C5223778,Depressive symptoms due to primary psychotic disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192380004,[X]Other recurrent depressive disorders,C0349221,Other recurrent depressive disorders,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,11047971000119109,Neonatal effect of maternal postpartum depression,C4302615,Neonatal effect of maternal postpartum depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273503001,Hamilton rating scale for depression,C0451203,Hamilton rating scale for depression,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,94921000119107,Episodic mood disorder,C1456434,Episodic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268714001,[X]Other specified anxiety disorders,C0349234,Other specified anxiety disorders,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192404005,[X]Other specified anxiety disorders,C0349234,Other specified anxiety disorders,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,26852004,"Primary degenerative dementia of the Alzheimer type, senile onset, with depression",C0236648,"Primary degenerative dementia of the Alzheimer type, senile onset, with depression",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268756002,Depressive personality,C0302874,Depressive personality disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,255339005,Depression - motion,C0460137,Depression - motion,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,1099001000119103,History of dysthymia,C4543640,History of dysthymia,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,70747007,"Major depression single episode, in partial remission",C0236763,"Major depression single episode, in partial remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,33135002,Recurrent major depression in partial remission,C0236764,Recurrent major depression in partial remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,281000119103,Severe recurrent major depression,C2118796,Severe recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,394924000,Symptoms of depression,C0086132,Depressive Symptoms,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,393676006,Symptoms of depression,C0086132,Depressive Symptoms,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,392721003,Symptoms of depression,C0086132,Depressive Symptoms,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,401319005,HAD scale: anxiety score,C1303270,HAD scale: anxiety score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,870191006,Follow up for depression,C5396627,Follow up for depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,720834000,Depression screening declined,C4303801,Depression screening declined,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,49512000,Depressed bipolar I disorder in partial remission,C0236778,Depressed bipolar I disorder in partial remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,247803002,Seasonal affective disorder,C0085159,Seasonal Affective Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154876006,Seasonal affective disorder,C0085159,Seasonal Affective Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154969002,Seasonal affective disorder,C0085159,Seasonal Affective Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191655007,Seasonal affective disorder,C0085159,Seasonal Affective Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,22121000,Depressed bipolar I disorder in full remission,C0236779,Depressed bipolar I disorder in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,401174001,Depression management program,C1303151,Depression management program,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,401320004,HAD scale: depression score,C1303271,HAD scale: depression score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192377000,"[X]Major depression, recurrent without psychotic symptoms",C0154412,Severe recurrent major depression without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,36474008,Severe recurrent major depression without psychotic features,C0154412,Severe recurrent major depression without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268708008,"[X]Recurrent depressive disorder, current episode severe without psychotic symptoms",C0154412,Severe recurrent major depression without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268709000,"[X]Recurrent depressive disorder, current episode severe with psychotic symptoms",C0154413,"Recurrent depressive disorder, current episode severe with psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,28475009,Severe recurrent major depression with psychotic features,C0154413,"Recurrent depressive disorder, current episode severe with psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,40379007,Mild recurrent major depression,C0154410,Mild recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,18818009,Moderate recurrent major depression,C0154411,Moderate recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192376009,"[X]Recurrent depressive disorder, current episode moderate",C0154411,Moderate recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,2571000175108,Edinburgh postnatal depression scale screening offered,C4039804,Edinburgh postnatal depression scale screening offered,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,14070001,Multi-infarct dementia with depression,C0236653,Multi-infarct dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,74686005,Mild depressed bipolar I disorder,C0236774,Mild depressed bipolar I disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,66631006,Moderate depressed bipolar I disorder,C0236775,Moderate depressed bipolar I disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,61403008,Severe depressed bipolar I disorder without psychotic features,C0236776,Severe depressed bipolar I disorder without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,59617007,Severe depressed bipolar I disorder with psychotic features,C0236777,Severe depressed bipolar I disorder with psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,9167000,Moderate mood disorder,C0270412,Moderate mood disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,49468007,Depressed bipolar I disorder,C0236773,Depressed bipolar I disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,310462009,"[X] Manic-depressive psychosis, depressed type without psychotic symptoms",C0556018,"psychosis; manic-depressive, depressed type (without psychotic symptoms)",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,765176007,Psychosis and severe depression co-occurrent and due to bipolar affective disorder,C4707348,Psychosis and severe depression co-occurrent and due to bipolar affective disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,310465006,[X] Single episode agitated depression without psychotic symptoms,C0556016,[X] Single episode agitated depression without psychotic symptoms,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192369004,[X]Severe depressive episode without psychotic symptoms,C0556016,[X] Single episode agitated depression without psychotic symptoms,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,10811161000119107,Major depressive disorder in mother complicating pregnancy,C3839814,Major depressive disorder in mother complicating pregnancy,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191580002,Depressive psychoses,C0743072,"Depression, psychotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191457008,Senile dementia with depressive or paranoid features,C0394993,Senile dementia with depressive or paranoid features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191460001,Senile dementia with depressive or paranoid features NOS,C0394993,Senile dementia with depressive or paranoid features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154848003,Senile dementia with depressive or paranoid features,C0394993,Senile dementia with depressive or paranoid features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,718316006,Brief Assessment Schedule Depression Cards score,C4273584,Brief Assessment Schedule Depression Cards score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,237350002,Severe postnatal depression,C0342071,Severe postnatal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,10835871000119104,Depressive disorder in mother complicating childbirth,C3838728,Depressive disorder in mother complicating childbirth,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,137797004,FH: depression puerp.,C0455435,FH: Puerperal depression,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,160403000,FH: Puerperal depression,C0455435,FH: Puerperal depression,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,267118009,FH: depression puerp.,C0455435,FH: Puerperal depression,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,137798009,FH: Puerperal depression,C0455435,FH: Puerperal depression,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,10211000132109,Perinatal depression,C4284586,Perinatal depression in mother,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192389003,[X] Recurrent brief depressive episodes,C0349712,Recurrent brief depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,40568001,Recurrent brief depressive disorder,C0349712,Recurrent brief depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,763265004,MADRS (Montgomery-Asberg Depression Rating Scale) score,C4706358,MADRS (Montgomery-Asberg Depression Rating Scale) score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,138411000,Manic-depression association member,C0424950,Manic-depression association member,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,161104007,Manic-depression association member,C0424950,Manic-depression association member,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,762322007,Mood disorder with mixed depressive and manic symptoms caused by opioid,C4545984,Mood disorder with mixed depressive and manic symptoms caused by opioid,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191495003,Depressive disorder caused by drug,C0338715,Drug-induced depressive state,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,268702009,[X]Severe depressive episode without psychotic symptoms,C0494399,Severe depressive episode without psychotic symptoms,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192368007,[X]Moderate depressive episode,C0494398,Moderate depressive episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,450320001,Edinburgh postnatal depression scale score,C3472185,Edinburgh postnatal depression scale score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,450319007,Assessment using Edinburgh postnatal depression scale,C3472184,Assessment using Edinburgh postnatal depression scale,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,719131000,Neurological Disorders Depression Inventory in Epilepsy,C4304939,Neurological Disorders Depression Inventory in Epilepsy,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,444949001,Geriatric depression scale 4 item score,C2919249,Geriatric depression scale 4 item score,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,104851000119103,Postpartum major depression in remission,C4544421,Postpartum major depression in remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273481004,Geriatric depression scale,C0451184,Geriatric depression scale (assessment scale),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,390130005,Geriatric depression scale,C0451184,Geriatric depression scale (assessment scale),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,389399007,Geriatric depression scale,C0451184,Geriatric depression scale (assessment scale),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192367002,[X]Mild depressive episode,C0494397,Mild depressive episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,788120007,Antenatal depression,C5229470,Antenatal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192046006,Brief depressive adjustment reaction,C0001548,Brief depressive adjustment reaction,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16238181000119101,Depressive disorder caused by amphetamine,C5192385,Depressive disorder caused by amphetamine,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192384008,Dysthymia,C0013415,Dysthymic Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16266831000119100,Moderate major depressive disorder co-occurrent with anxiety single episode,C4511584,Moderate major depressive disorder co-occurrent with anxiety single episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724692005,Mood disorder with mixed depressive and manic symptoms caused by cocaine,C4511341,Mood disorder with mixed depressive and manic symptoms caused by cocaine,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16265951000119109,Mild major depressive disorder co-occurrent with anxiety single episode,C4511585,Mild major depressive disorder co-occurrent with anxiety single episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191629006,"Bipolar affective disorder, currently depressed, mild",C0338866,"Bipolar affective disorder, currently depressed, mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,400998002,H/O: manic depressive disorder,C1276009,H/O: manic depressive disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724690002,Mood disorder with depressive symptoms caused by cocaine,C4511340,Mood disorder with depressive symptoms caused by cocaine,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,16266991000119108,Severe major depressive disorder co-occurrent with anxiety single episode,C4511582,Severe major depressive disorder co-occurrent with anxiety single episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191630001,"Bipolar affective disorder, currently depressed, moderate",C0338867,"Bipolar affective disorder, currently depressed, moderate",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,57194009,Adjustment disorder with depressed mood,C0001539,Adjustment disorder with depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,304718000,"Child depression scale, second research edition",C0582619,"Child depression scale, second research edition",possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191632009,"Bipolar affective disorder, currently depressed, severe, with psychosis",C0338869,"Bipolar affective disorder, currently depressed, severe, with psychosis",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,192361001,"Bipolar affective disorder, currently depressed, severe, with psychosis",C0338869,"Bipolar affective disorder, currently depressed, severe, with psychosis",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191455000,Presenile dementia with depression,C0338629,Presenile dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,1153575004,Persistent depressive disorder,C4087263,Persistent depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191459006,Senile dementia with depression,C0338631,Senile dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191618007,"Bipolar affective disorder, current episode manic",C0338873,"Bipolar affective disorder, current episode manic",exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724677009,Mood disorder with depressive symptoms caused by hypnotic,C4511331,Mood disorder with depressive symptoms caused by hypnotic,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,10811121000119102,Major depressive disorder in mother complicating childbirth,C3838981,Major depressive disorder in mother complicating childbirth,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,231498003,Endogenous depression,C0011573,Endogenous depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,300706003,Endogenous depression,C0011573,Endogenous depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154873003,Endogenous depression,C0011573,Endogenous depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724678004,Mood disorder with depressive symptoms caused by anxiolytic,C4511333,Mood disorder with depressive symptoms caused by anxiolytic,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724676000,Mood disorder with depressive symptoms caused by sedative,C4511332,Mood disorder with depressive symptoms caused by sedative,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,1260298008,Postmenopausal depression,C5779700,Postmenopausal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,307537002,Depression NOS,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,154963001,Depression NOS,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,41006004,Depression,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191634005,"Bipolar affective disorder, currently depressed, in full remission",C0338871,"Bipolar affective disorder, currently depressed, in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,386782008,Disturbance in affect,C1291710,Disturbance in affect (finding),exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,416383008,Disturbance in affect,C1291710,Disturbance in affect (finding),exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,87414006,Reactive depression (situational),C0011579,Reactive depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,724684001,Mood disorder with mixed depressive and manic symptoms caused by anxiolytic,C4511338,Mood disorder with mixed depressive and manic symptoms caused by anxiolytic,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191605004,"Single major depressive episode, in partial or unspecified remission",C0338886,"Major depressive affective disorder, single episode, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191604000,"Single major depressive episode, severe, with psychosis",C0338885,"Single major depressive episode, severe, with psychosis",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,304862002,Depressive position relationship,C0582752,Depressive position relationship,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,191676002,Reactive depressive psychosis,C0011580,"Depression, Reactive, Psychotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,21061000119107,Mood disorder of depressed type,C0011581,Depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,161469008,H/O: depression,C0455503,H/O: depression,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,138740003,H/O: depression,C0455503,H/O: depression,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,429424001,History of depression,C0455503,H/O: depression,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,698957003,Depressive disorder in remission,C3697979,Depressive disorder in remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,723912004,Secondary mood disorder,C4510117,Secondary mood disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273441006,Edinburgh postnatal depression scale,C0451144,Edinburgh postnatal depression scale (assessment scale),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,142607006,Edinburgh postnatal depression scale,C0451144,Edinburgh postnatal depression scale (assessment scale),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,165208009,Edinburgh postnatal depression scale,C0451144,Edinburgh postnatal depression scale (assessment scale),possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,273306008,Beck depression inventory,C0451022,Beck depression inventory,possible,,Ment,DEPRESSION,COV
+Depressive disorder,SNOMEDCT_US,715924009,Disruptive mood dysregulation disorder,C4065471,Disruptive mood dysregulation disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10045849,Unspecified disturbance of conduct,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10064478,Conduct disorder,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10064279,Conduct behaviour disorder,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10064288,Conduct behavior disorder,C0149654,Conduct Disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026787,"Manic-depressive psychosis, circular type, mixed",C0859654,"Manic-depressive psychosis, circular type, mixed",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026784,"Manic-depressive psychosis, circular type but currently depressed",C0859653,"Manic-depressive psychosis, circular type but currently depressed",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025463,"Major depressive disorder, single episode",C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025470,"Major depressive disorder, single episode, unspecified degree",C0024517,"Major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10057840,Major depression,C1269683,Major Depressive Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025453,Major depressive disorder NOS,C1269683,Major Depressive Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10081270,Major depressive disorder,C1269683,Major Depressive Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025471,Major depressive illness,C1269683,Major Depressive Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10089364,Organic depression,C5849437,Organic depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10053708,Major depressive disorder with melancholic features,C1282644,"Major depression, melancholic type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012398,Depression worsened,C0541869,Depression worsened,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10042457,Suicidal depression,C0221745,Depression suicidal,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012397,Depression suicidal,C0221745,Depression suicidal,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10002858,Anxiety depression,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10002873,Anxious depression,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10002872,Anxiety/depression,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10027741,Mixed anxiety & depressive,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10080836,Mixed anxiety and depressive disorder,C0338908,Mixed anxiety and depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10039973,"Senile dementia, depressed or paranoid type",C0859643,"senile; dementia, depressed or paranoid type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10039971,Senile dementia with delusional or depressive features,C0859643,"senile; dementia, depressed or paranoid type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10066555,Chronic depression,C0581391,Chronic depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012407,Depressive stupor,C0859997,Depressive stupor,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10029342,Neurotic depression,C0282126,"Depression, Neurotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012388,Depression neurotic,C0282126,"Depression, Neurotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012400,"Depressive disorder, not elsewhere classified",C0868893,"Depressive disorder, NEC in MedDRA",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10031081,Organic mood syndrome,C0029232,Organic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10031080,Organic mood disorder,C0029232,Organic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10031072,Organic affective syndrome,C0029232,Organic mood disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001496,Agitated depression,C0235136,Agitated depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012380,Depression agitated,C0235136,Agitated depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025455,"Major depressive disorder, recurrent episode, in full remission",C3665667,Recurrent major depression in full remission,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10036235,Postnatal blues,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10056393,Postpartum depression,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012394,Depression puerperal,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10037289,Puerperal depression,C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10036271,Postnatal depression (excl psychosis),C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012391,Depression postpartum (excl psychosis),C0221074,"Depression, Postpartum",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10066933,Anxiodepressive syndrome,C1868899,Anxiodepressive syndrome,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025457,"Major depressive disorder, recurrent episode, mild degree",C3665435,"Recurrent major depressive episodes, mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10027945,Mood disorder NOS,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001443,Affective disorder,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10079614,Mood disorder,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001444,Affective disorder NOS,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001445,Affective disorders NOS,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001437,Affecive disorder NOS,C0525045,Mood Disorders,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10045543,Unipolar depression,C0041696,Unipolar Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10045544,Unipolar depressive illness,C0041696,Unipolar Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10067371,Menopausal depression,C0520665,Menopausal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004936,Bipolar depression,C0005587,"Depression, Bipolar",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004911,"Bipolar affective disorder, depressed",C0005587,"Depression, Bipolar",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026758,Manic depressive reaction,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004938,Bipolar disorders,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026757,Manic depressive psychosis,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026756,Manic depressive illness,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026755,Manic depressive,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004908,Bipolar affective disorder,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026754,Manic depression,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10037954,Reaction manic-depressive,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10057667,Bipolar disorder,C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004935,"Bipolar affective disorder, unspecified",C0005586,Bipolar Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10037240,Psychosis manic-depressive,C0005586,Bipolar Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10008856,Chronic depressive personality disorder,C3665457,Chronic depressive personality disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10036279,Postoperative depression,C0362037,Postoperative depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012390,Depression postoperative,C0362037,Postoperative depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012408,Depressive type psychosis,C3665340,Depressive type psychosis,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10068890,Schizoaffective disorder depressive type,C0270497,"Schizoaffective disorder, depressive type",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025456,"Major depressive disorder, recurrent episode, in partial or unspecified remission",C0338893,"Major depressive affective disorder, recurrent episode, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10066530,Acute depression,C1386135,Acute depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10088521,Treatment resistant depression,C2063866,"Depressive Disorder, Treatment-Resistant",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10003220,Arteriosclerotic dementia with depressive features,C0154318,Arteriosclerotic dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10003748,Atypical depressive disorder,C0154437,Atypical depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001299,Adjustment disorder with mixed anxiety and depressed mood,C0154588,Adjustment disorder with mixed anxiety and depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10071324,Postictal depression,C3203510,Postictal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001311,Adjustment reaction with prolonged depressive reaction,C0154583,Prolonged depressive adjustment reaction,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10083288,Clinical depression,C2362914,Clinical depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10063033,Depressive delusion,C0679470,Depressive delusion,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10046005,Unspecified maternal complication of pregnancy affecting fetus or newborn,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10016542,Fetus or newborn affected by maternal complicatons of pregnancy,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10016541,Fetus or newborn affected by maternal complications of pregnancy,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10060455,Foetus or newborn affected by maternal complications of pregnancy,C0158816,Fetus or newborn affected by maternal complications of pregnancy,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10008855,Chronic depressive mood,C0856960,Chronic depressive mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012402,Depressive episode,C0349217,"Depressive episode, unspecified",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10066589,Recurrent depressive disorder,C0349218,Recurrent depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025454,"Major depressive disorder, recurrent episode",C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025462,"Major depressive disorder, recurrent episode, unspecified degree",C0154409,Recurrent major depressive episodes,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012296,"Dementia of the Alzheimer's type, with depressed mood",C0854734,"Dementia of the Alzheimer's type, with depressed mood",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025464,"Major depressive disorder, single episode in full remission",C0154408,"Major depressive disorder, single episode in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012375,Depressed mood disorders and disturbances,C0851582,Depressed mood disorders and disturbances,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025469,"Major depressive disorder, single episode, severe degree, without mention of psychotic behavior",C0154405,"Severe major depression, single episode, without psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025468,"Major depressive disorder, single episode, severe degree, specified as with psychotic behavior",C0154406,"Severe major depression, single episode, with psychotic features",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025466,"Major depressive disorder, single episode, mild degree",C0154403,"Mild major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025467,"Major depressive disorder, single episode, moderate degree",C0154404,"Moderate major depression, single episode",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10091429,Hamilton depression rating scale,C0451203,Hamilton rating scale for depression,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10086807,Depressive syndrome,C0086133,Depressive Syndrome,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004912,"Bipolar affective disorder, depressed, in full remission",C0154429,"Bipolar affective disorder, depressed, in full remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10067465,Major depressive disorder aggravated,C1963888,Major depressive disorder aggravated,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004914,"Bipolar affective disorder, depressed, mild degree",C0154424,"Bipolar I disorder, most recent episode (or current) depressed, mild",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004916,"Bipolar affective disorder, depressed, severe degree, specified as with psychotic behavior",C0154427,"Bipolar I disorder, most recent episode (or current) depressed, severe, specified as with psychotic behavior",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004913,"Bipolar affective disorder, depressed, in partial or unspecified remission",C0154428,"Bipolar I disorder, most recent episode (or current) depressed, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004915,"Bipolar affective disorder, depressed, moderate degree",C0154425,"Bipolar I disorder, most recent episode (or current) depressed, moderate",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004917,"Bipolar affective disorder, depressed, severe degree, without mention of psychotic behavior",C0154426,"Bipolar I disorder, most recent episode (or current) depressed, severe, without mention of psychotic behavior",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012405,Depressive personality disorder,C0302874,Depressive personality disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10054089,Depressive symptom,C0086132,Depressive Symptoms,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10039775,Seasonal affective disorder,C0085159,Seasonal Affective Disorder,possible,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10064243,Seasonal depression,C0085159,Seasonal Affective Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025461,"Major depressive disorder, recurrent episode, severe degree, without mention of psychotic behavior",C0154412,Severe recurrent major depression without psychotic features,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025459,"Major depressive disorder, recurrent episode, severe degree, specified as with psychotic behavior",C0154413,"Recurrent depressive disorder, current episode severe with psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025460,"Major depressive disorder, recurrent episode, severe degree, specified as with psychotic behaviour",C0154413,"Recurrent depressive disorder, current episode severe with psychotic symptoms",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025458,"Major depressive disorder, recurrent episode, moderate degree",C0154411,Moderate recurrent major depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10047058,"Vascular dementia, with depressed mood",C0236653,Multi-infarct dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10004918,"Bipolar affective disorder, depressed, unspecified degree",C0236773,Depressed bipolar I disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10026790,"Manic-depressive psychosis, depressed type",C0236773,Depressed bipolar I disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10065032,Mixed manic depressive episode,C1608433,Mixed manic depressive episode,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10037237,Psychosis depressive,C0743072,"Depression, psychotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012393,Depression psychotic,C0743072,"Depression, psychotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10037250,Psychotic depression,C0743072,"Depression, psychotic",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10078366,Perinatal depression,C4284586,Perinatal depression in mother,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10013763,Drug-induced organic affective syndrome,C0338715,Drug-induced depressive state,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001305,Adjustment reaction with brief depressive reaction,C0001548,Brief depressive adjustment reaction,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10013982,Dysthymic disorder,C0013415,Dysthymic Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10013981,Dysthymia,C0013415,Dysthymic Disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10066531,Depressive symptom aggravated,C1735633,Depressive symptom aggravated,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001297,Adjustment disorder with depressed mood,C0001539,Adjustment disorder with depressed mood,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10036634,Presenile dementia with depressive features,C0338629,Presenile dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10077804,Persistent depressive disorder,C4087263,Persistent depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10039972,Senile dementia with depressive features,C0338631,Senile dementia with depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10014719,Endogenous depression,C0011573,Endogenous depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012384,Depression endogenous,C0011573,Endogenous depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10036269,Postmenopausal depression,C5779700,Postmenopausal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012389,Depression postmenopausal,C5779700,Postmenopausal depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012378,Depression,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012377,Depressed state,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012387,Depression NOS,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012386,Depression mental,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012392,Depression psychic,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10049709,Depressive state,C0011570,Mental Depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10001439,Affect altered,C1291710,Disturbance in affect (finding),exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10054199,Affect alteration,C1291710,Disturbance in affect (finding),exclude,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10037998,Reactive depression,C0011579,Reactive depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012395,Depression reactive,C0011579,Reactive depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012406,Depressive reaction,C0011579,Reactive depression,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10025465,"Major depressive disorder, single episode, in partial or unspecified remission",C0338886,"Major depressive affective disorder, single episode, in partial or unspecified remission",narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012404,Depressive neurosis,C0011581,Depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012403,Depressive illness,C0011581,Depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012401,Depressive disorders,C0011581,Depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10012399,Depressive disorder,C0011581,Depressive disorder,narrow,,Ment,DEPRESSION,COV
+Depressive disorder,MDR,10077802,Disruptive mood dysregulation disorder,C4065471,Disruptive mood dysregulation disorder,exclude,,Ment,DEPRESSION,COV
+Depressive disorder,ICPC,P76,Depressive disorder,C0011581,Depressive disorder,narrow,,Ment,DEPRESSION,COV

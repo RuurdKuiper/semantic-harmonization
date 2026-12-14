@@ -105,8 +105,20 @@ Anonymous paid endpoints have an in-process per-client limit of 60 requests per
 minute and a shared daily limit of 10,000 requests, configurable using
 `PIPELINE_MODEL_REQUESTS_PER_MINUTE` and `PIPELINE_DAILY_MODEL_REQUESTS`.
 Counters reset when the Space restarts; they are not a billing quota. The browser
-retries short rate-limit waits automatically. Provider/model choice for
-classification and review stays on the server.
+retries short rate-limit waits automatically. Each model step offers exactly two choices: Paper configuration and Latest.
+The classification paper option refers to the early validation runs.
+The API accepts only `model_choice: "paper" | "latest"`; arbitrary model IDs and
+providers cannot be supplied by visitors. Classification maps these to Jev
+`jev-1.13.0` (inferred early validation version) and
+`jev-1.14.0` respectively. Both review choices currently use `gpt-6-luna` with
+medium reasoning: there is no newer Luna release as of 25 November 2026.
+Sources: [TypeSafe models](https://docs.typesafe.ai/models) and
+[OpenAI Luna](https://developers.openai.com/api/docs/models/gpt-6-luna).
+These are the latest versions checked on that date; update the allowlist and
+labels after verifying future releases. Paper configuration is selected by default.
+Older clients that omit `model_choice` retain server environment configuration.
+Changing the classification choice clears all decisions; changing review clears
+only reviewed results and metrics. Exports record the choice and requested model ID.
 
 For a separate local API, install `backend/requirements.txt`, configure the
 variables in `backend/.env.example`, then run:
@@ -177,3 +189,35 @@ disease recall at 10,000 fell from 0.7968 to 0.7376. The compact representation
 was selected for the online app's practical download size after reviewing this
 trade-off; the study retains full-size vectors. The comparison is reproducible
 with `scripts/evaluate_openai_compaction.py`; it does not modify study outputs.
+
+
+## Historical Jev version audit (25 November 2026)
+
+The paper does not have one verifiably fixed Jev release. Saved configurations
+and decision checkpoints record `jev-latest`, and `src/llm/classify.py` consumes
+the returned answers without retaining the provider response's resolved model ID.
+The following versions are inferred from execution dates and the official
+[release history](https://docs.typesafe.ai/changelog), not recovered response IDs:
+
+- The pilot manifest (`results/experiments/codemapper_edfs/manifest.json`) records
+  execution on 7 October 2026, 13:09–13:45 UTC.
+- Early validation completion is recorded as 8 October 2026, 09:29:53 UTC in
+  `results/experiments/pipeline_design/20261008_cap10000/status.jev-openai_decisions.json`.
+  These runs precede Jev 1.14's 14 October release, indicating **Jev 1.13.0**.
+- The proprietary benchmark status records completion on 22 October 2026,
+  14:12:51 UTC (`status.benchmark.proprietary.json` in that same directory).
+- The embedding extension completed on 22 October 2026, 17:55:22 UTC, according to
+  `results/experiments/embedding_comparison/20261022/status.json`. Its `run.log`
+  explicitly records reuse of all seven saved MiniLM cases, then new Jev calls
+  for the OpenAI rankings. `embedding_comparison.py::reuse_baseline` confirms
+  that reuse did not repeat model calls. OpenAI Jev decision file modification
+  times are also on 22 October. These later calls indicate **Jev 1.14.0**.
+- `manuscript/jamia_open/study_manuscript_finalized.json` includes hashes for
+  both the original study and the embedding extension; the later results are
+  part of the manuscript, not just a separate browser deployment check.
+
+Thus the early paper validation selector pins the date-inferred 1.13.0 model;
+latest stable pins 1.14.0, also the date-inferred model for later paper runs.
+Neither date inference proves the historical alias routing. Provider-side request
+logs would be needed for definitive per-request identification. No historical
+results or frozen study configuration were changed by adding these selectors.

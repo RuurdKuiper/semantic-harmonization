@@ -1,0 +1,1138 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Bell's palsy,ICD10CM,A39.82,Meningococcal retrobulbar neuritis,C2887081,Meningococcal retrobulbar neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.6,Injury of 8th cranial nerve,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.5,Injury of facial nerve,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.3,Injury of trigeminal nerve,C0161406,Trigeminal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.2,Injury of trochlear nerve,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G46.3,Claude syndrome,C0271391,Millard-Gubler syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.22,Hereditary optic atrophy,C0917796,"Optic Atrophy, Hereditary, Leber",exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.0,Facial palsy,C0376175,Bell Palsy,narrow,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.21,Primary optic atrophy,C0155291,Primary optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,B02.3,Zoster ocular disease,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,B02.30,"Zoster ocular disease, unspecified",C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.9,Unspecified optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46,Optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,R29,Other symptoms and signs involving the nervous and musculoskeletal systems,C0495685,Other symptoms and signs involving the nervous and musculoskeletal systems,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,R29.8,Other symptoms and signs involving the nervous and musculoskeletal systems,C0495685,Other symptoms and signs involving the nervous and musculoskeletal systems,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.81,Injury of olfactory [1st ] nerve,C0273487,Olfactory Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.89,Injury of vagus [10th] nerve,C0273486,Vagus Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,D43.3,Neoplasm of uncertain behavior of cranial nerves,C0346544,Neoplasm of uncertain behavior of cranial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.1,Papilledema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.10,Unspecified papilledema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.0,Optic papillitis,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,D86.82,Multiple cranial nerve palsies in sarcoidosis,C0451646,Multiple cranial nerve palsies in sarcoidosis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.2,Optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.20,Unspecified optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,A69.22,Cranial neuritis,C0235024,Cranial neuritis,possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,R29.818,Other symptoms and signs involving the nervous system,C2830329,Other symptoms and signs involving the nervous system,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,R29.81,Other symptoms and signs involving the nervous system,C2830329,Other symptoms and signs involving the nervous system,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H49.1,Fourth [trochlear] nerve palsy,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G12.22,Progressive bulbar palsy,C0030442,Progressive bulbar palsy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G52.3,Disorders of hypoglossal nerve,C0152181,Hypoglossal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G50,Disorders of trigeminal nerve,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G50.9,"Disorder of trigeminal nerve, unspecified",C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,B02.33,Herpes zoster keratoconjunctivitis,C0153027,Herpes zoster keratoconjunctivitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,B02.22,Postherpetic trigeminal neuralgia,C0153024,Post-herpetic trigeminal neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G52.2,Disorders of vagus nerve,C0152179,Vagus Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.23,Glaucomatous optic atrophy,C0271342,Glaucomatous atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.1,Retrobulbar neuritis,C0085582,Retrobulbar Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.8,Other disorders of facial nerve,C0029616,Other disorders of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H90.5,Neural hearing loss NOS,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51,Facial nerve disorders,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.9,"Disorder of facial nerve, unspecified",C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.3,Toxic optic neuropathy,C0155303,Toxic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.2,Nutritional optic neuropathy,C0155302,Nutritional optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.01,Ischemic optic neuropathy,C0155305,"Optic Neuropathy, Ischemic",exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,B02.21,Postherpetic geniculate ganglionitis,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.1,Geniculate ganglionitis,C0017407,Geniculate Ganglionitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,B01.81,Varicella keratitis,C1275687,Herpes zoster keratitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.02,"Optic papillitis, left eye",C2013314,Optic papillitis of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.03,"Optic papillitis, bilateral",C2013313,Bilateral optic papillitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G50.0,Trigeminal neuralgia,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.01,"Optic papillitis, right eye",C2013315,Optic papillitis of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.2,Melkersson's syndrome,C0025235,Melkersson-Rosenthal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,Q87.0,Moebius syndrome,C0221060,Mobius Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H30.9,Neuroretinitis NOS,C0154874,Neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.4,Facial myokymia,C0270871,Facial Myokymia,possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.1,Injury of oculomotor nerve,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G36.0,Neuromyelitis optica [Devic],C0027873,Neuromyelitis Optica,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G52.7,Disorders of multiple cranial nerves,C0270886,Polyneuritis cranialis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H93.3,Disorders of acoustic nerve,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H93.3X,Disorders of acoustic nerve,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G52.1,Disorders of glossopharyngeal nerve,C0751941,Glossopharyngeal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.14,Foster-Kennedy syndrome,C0152112,Foster-Kennedy Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G52.0,Disorders of olfactory nerve,C0751937,Olfactory Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,L74.52,Frey's syndrome,C0162473,Auriculotemporal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G61.0,Miller Fisher Syndrome,C0393799,Miller Fisher Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G70.9,"Myoneural disorder, unspecified",C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.019,Injury of optic nerve NOS,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,S04.01,Injury of optic nerve,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,C72.3,Malignant neoplasm of optic nerve,C0346323,Malignant tumor of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,A52.15,Late syphilitic retrobulbar neuritis,C2893354,Retrobulbar neuritis due to late syphilis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,Q85.02,"Neurofibromatosis, type 2",C0027832,Neurofibromatosis 2,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,D33.3,Benign neoplasm of cranial nerves,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,C72.4,Malignant neoplasm of acoustic nerve,C0346331,Malignant neoplasm of acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.31,"Clonic hemifacial spasm, right",C4554210,"Clonic hemifacial spasm, right",possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.32,"Clonic hemifacial spasm, left",C4554211,"Clonic hemifacial spasm, left",possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,Q07.8,Jaw-winking syndrome,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.33,"Clonic hemifacial spasm, bilateral",C4554212,"Clonic hemifacial spasm, bilateral",possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G51.39,"Clonic hemifacial spasm, unspecified",C4554213,"Clonic hemifacial spasm, unspecified",possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G52.9,"Cranial nerve disorder, unspecified",C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.03,Optic nerve hypoplasia,C0338502,Optic Nerve Hypoplasia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.039,"Optic nerve hypoplasia, unspecified eye",C0338502,Optic Nerve Hypoplasia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.12,"Retrobulbar neuritis, left eye",C2881212,Retrobulbar optic neuritis of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H46.11,"Retrobulbar neuritis, right eye",C2881211,Retrobulbar optic neuritis of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.011,"Ischemic optic neuropathy, right eye",C2881214,Ischemic optic neuropathy of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.012,"Ischemic optic neuropathy, left eye",C2881215,Ischemic optic neuropathy of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,H47.213,"Primary optic atrophy, bilateral",C2881230,Bilateral primary optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,Q14.2,Coloboma of optic disc,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,ICD10CM,R29.810,Facial weakness,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,ICD10CM,G12.1,Progressive bulbar palsy of childhood [Fazio-Londe],C0015708,Fazio-Londe Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,036.81,Meningococcal optic neuritis,C0152962,Meningococcal optic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,951.5,Injury to acoustic nerve,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,951.4,Injury to facial nerve,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,ICD9CM,951.2,Injury to trigeminal nerve,C0161406,Trigeminal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,951.1,Injury to trochlear nerve,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,335.23,Pseudobulbar palsy,C0033790,Pseudobulbar Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,951.7,Injury to hypoglossal nerve,C0161411,Hypoglossal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,351.0,Bell's palsy,C0376175,Bell Palsy,narrow,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.15,Partial optic atrophy,C0155295,Partial optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.13,Optic atrophy associated with retinal dystrophies,C0155293,Optic atrophy associated with retinal dystrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.12,Postinflammatory optic atrophy,C0155292,Postinflammatory optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.11,Primary optic atrophy,C0155291,Primary optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,053.2,Herpes zoster with ophthalmic complications,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.3,Optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.30,"Optic neuritis, unspecified",C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.00,"Papilledema, unspecified",C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.0,Papilledema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.31,Optic papillitis,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.10,"Optic atrophy, unspecified",C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.1,Optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.16,Hereditary optic atrophy,C0029125,"Optic Atrophies, Hereditary",exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,378.52,"Third or oculomotor nerve palsy, total",C0271371,Total Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,378.51,"Third or oculomotor nerve palsy, partial",C0271370,Partial Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,378.53,Fourth or trochlear nerve palsy,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,335.22,Progressive bulbar palsy,C0030442,Progressive bulbar palsy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,352.5,Disorders of hypoglossal [12th] nerve,C0152181,Hypoglossal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,350,Trigeminal nerve disorders,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,350.9,"Trigeminal nerve disorder, unspecified",C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,053.21,Herpes zoster keratoconjunctivitis,C0153027,Herpes zoster keratoconjunctivitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,053.12,Postherpetic trigeminal neuralgia,C0153024,Post-herpetic trigeminal neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,352.3,Disorders of pneumogastric [10th] nerve,C0152179,Vagus Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,053.22,Herpes zoster iridocyclitis,C0153028,Herpes zoster iridocyclitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,094.85,Syphilitic retrobulbar neuritis,C0153172,Syphilitic retrobulbar neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,094.86,Syphilitic acoustic neuritis,C0153173,Syphilitic acoustic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,094.84,Syphilitic optic atrophy,C0153171,Syphilitic optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,367.52,Total or complete internal ophthalmoplegia,C0152197,Total internal ophthalmoplegia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.14,Glaucomatous atrophy [cupping] of optic disc,C0271342,Glaucomatous atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,351.8,Other facial nerve disorders,C0029616,Other disorders of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,351.9,"Facial nerve disorder, unspecified",C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,ICD9CM,351,Facial nerve disorders,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.34,Toxic optic neuropathy,C0155303,Toxic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.33,Nutritional optic neuropathy,C0155302,Nutritional optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.41,Ischemic optic neuropathy,C0155305,"Optic Neuropathy, Ischemic",exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.24,Pseudopapilledema,C0155300,Pseudopapilledema,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,053.11,Geniculate herpes zoster,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,351.1,Geniculate ganglionitis,C0017407,Geniculate Ganglionitis,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,350.1,Trigeminal neuralgia,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,951.0,Injury to oculomotor nerve,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,341.0,Neuromyelitis optica,C0027873,Neuromyelitis Optica,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,388.5,Disorders of acoustic nerve,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.04,Foster-Kennedy syndrome,C0152112,Foster-Kennedy Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,352.0,Disorders of olfactory (1st) nerve,C0751937,Olfactory Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,358,Myoneural disorders,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,358.9,"Myoneural disorders, unspecified",C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,950.0,Optic nerve injury,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,237.72,"Neurofibromatosis, type 2 [acoustic neurofibromatosis]",C0027832,Neurofibromatosis 2,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,225.1,Benign neoplasm of cranial nerves,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,352.6,Multiple cranial nerve palsies,C0154733,Multiple cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,374.43,Abnormal innervation syndrome of eyelid,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,352.9,Unspecified disorder of cranial nerves,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,ICD9CM,377.43,Optic nerve hypoplasia,C0338502,Optic Nerve Hypoplasia,exclude,,N,BELLP,AESI
+Bell's palsy,ICD9CM,438.83,"Other late effects of cerebrovascular disease, facial weakness",C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,ICD9CM,781.94,Facial weakness,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,719517009,Autosomal dominant optic atrophy and cataract,C1833809,"OPTIC ATROPHY AND CATARACT, AUTOSOMAL DOMINANT",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,388980004,Third cranial nerve weakness,C1455809,Third cranial nerve weakness,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,12900003,Third cranial nerve weakness,C1455809,Third cranial nerve weakness,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1089801000119108,Meningococcal retrobulbar neuritis,C2887081,Meningococcal retrobulbar neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,414063002,Duane syndrome with vertical deviation,C1532656,Duane syndrome with vertical deviation,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1156823006,Autosomal recessive bilateral optic atrophy,C5548372,Autosomal recessive bilateral optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16057991000119109,Disorder of left trigeminal nerve,C4543027,Disorder of left trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16054471000119105,Bilateral congenital hypoplasia of optic nerves,C4543021,Bilateral congenital hypoplasia of optic nerves,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16054391000119102,Congenital hypoplasia of right optic nerve,C4543022,Congenital hypoplasia of right optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16054431000119107,Congenital hypoplasia of left optic nerve,C4543023,Congenital hypoplasia of left optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,212149009,"Open injury, accessory nerve",C0434212,"Open injury, accessory nerve",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,423753005,Reflex blepharospasm,C1827250,Reflex blepharospasm,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,240473007,Mandibular herpes zoster infection,C0343565,Mandibular herpes zoster infection,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,240472002,Maxillary herpes zoster infection,C0343564,Maxillary herpes zoster infection,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16058031000119107,Disorder of right trigeminal nerve,C4543036,Disorder of right trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16057431000119103,Disorder of right facial nerve,C4543038,Disorder of right facial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1197357008,"Colobomatous optic disc, macular atrophy, chorioretinopathy syndrome",C4225424,"Colobomatous optic disc, macular atrophy, chorioretinopathy syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,262957008,Contusion of cranial nerve,C0434207,Contusion of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,262958003,Partial division of cranial nerve,C0434208,Partial division of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,262960001,Traction injury of cranial nerve,C0434209,Traction injury of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,424435009,Herpes zoster pseudodendrites,C1827361,Herpes zoster pseudodendrites,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,860808008,Idiopathic non-arteritic ischemic optic neuropathy,C5395909,Idiopathic non-arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93930008,Primary malignant neoplasm of olfactory nerve,C2703068,Primary malignant neoplasm of olfactory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,721200000,Early-onset X-linked optic atrophy,C1839576,Early-onset X-linked optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,128203003,Hereditary motor and sensory neuropathy with optic atrophy,C0393807,Hereditary motor and sensory neuropathy with optic atrophy (disorder),exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,50366005,Mandibular neuropraxia,C0266939,Mandibular neuropraxia,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230549004,Multiple cranial nerve palsies of ocular motor nerves,C0393800,Multiple cranial nerve palsies of ocular motor nerves,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93828005,Primary malignant neoplasm of hypoglossal nerve,C0686452,Primary malignant neoplasm of hypoglossal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94331006,Metastatic malignant neoplasm to hypoglossal nerve,C0686453,Metastatic malignant neoplasm to hypoglossal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92136007,Benign neoplasm of hypoglossal nerve,C0686450,Benign neoplasm of hypoglossal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,302813001,Syphilitic acoustic neuritis - quaternary stage,C0700641,Syphilitic acoustic neuritis - quaternary stage,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,721261004,Infection causing inflammation of optic nerve,C4303456,Infection causing inflammation of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94868002,Neoplasm of uncertain behavior of hypoglossal nerve,C0686451,Neoplasm of uncertain behavior of hypoglossal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,890396001,Congenital pit of bilateral optic discs,C5437766,Congenital pit of bilateral optic discs,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186375008,Meningococcal optic neuritis,C0152962,Meningococcal optic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,73431005,Meningococcal optic neuritis,C0152962,Meningococcal optic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16057951000119104,Disorder of left facial nerve,C4543041,Disorder of left facial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,157638007,Injury to acoustic nerve,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304842005,Vestibulocochlear nerve injury,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,212147006,Acoustic (8th) nerve injury,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,9441002,Injury of acoustic nerve,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,53933002,Injury of facial nerve,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304841003,Facial nerve injury,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,157637002,Injury to facial nerve,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230544009,Traumatic facial neuropathy,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,733506009,Arteritic anterior ischemic optic neuropathy,C2242711,Arteritic anterior ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,72556006,Injury of trigeminal nerve,C0161406,Trigeminal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304839004,Trigeminal nerve injury,C0161406,Trigeminal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,157635005,Injury to trigeminal nerve,C0161406,Trigeminal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,212146002,Fourth cranial nerve injury,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,42381002,Injury of fourth cranial nerve,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304838007,Injury of trochlear nerve,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,367456004,Injury of fourth cranial nerve,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,157634009,Injury to trochlear nerve,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1217367007,PLAA-associated neurodevelopmental disorder,C4479631,PLAA-associated neurodevelopmental disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94669007,Metastatic malignant neoplasm to vagus nerve,C0686445,Metastatic malignant neoplasm to vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,91960009,Benign neoplasm of accessory nerve,C0686446,Benign neoplasm of accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,7379000,Pseudobulbar palsy,C0033790,Pseudobulbar Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95171000,Neoplasm of uncertain behavior of vagus nerve,C0686443,Neoplasm of uncertain behavior of vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94131003,Primary malignant neoplasm of vagus nerve,C0686444,Primary malignant neoplasm of vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94317006,Metastatic malignant neoplasm to glossopharyngeal nerve,C0686441,Metastatic malignant neoplasm to glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92474007,Benign neoplasm of vagus nerve,C0686442,Benign neoplasm of vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93815003,Primary malignant neoplasm of glossopharyngeal nerve,C0686440,Primary malignant neoplasm of glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,422446008,Herpes zoster subepithelial infiltrates,C1827213,Herpes zoster subepithelial infiltrates,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,770625006,Combined immunodeficiency with faciooculoskeletal anomalies syndrome,C2750068,Roifman-Chitayat Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1003422005,Hypoplasia of optic nerve due to central nervous system malformation,C5438967,Hypoplasia of optic nerve due to central nervous system malformation,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,157640002,Injury to hypoglossal nerve,C0161411,Hypoglossal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,78458000,Injury of hypoglossal nerve,C0161411,Hypoglossal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304845007,Hypoglossal nerve injury,C0161411,Hypoglossal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,442511009,"Progressive encephalopathy with edema, hypsarrhythmia and optic atrophy syndrome",C1850055,PEHO syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94154007,Metastatic malignant neoplasm to accessory nerve,C0686449,Metastatic malignant neoplasm to accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,247209006,Optic disc vascular anomaly,C0423459,Optic disc vascular anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94723004,Neoplasm of uncertain behavior of accessory nerve,C0686447,Neoplasm of uncertain behavior of accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93658002,Primary malignant neoplasm of accessory nerve,C0686448,Primary malignant neoplasm of accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722389002,Congenital hereditary facial paralysis with variable hearing loss syndrome,C4302592,Congenital hereditary facial paralysis with variable hearing loss syndrome,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,13410009,Foville's peduncular syndrome,C0271391,Millard-Gubler syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,276221006,Millard-Gubler syndrome,C0271391,Millard-Gubler syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1177020003,Parasitic infection of cranial nerve,C5567806,Parasitic infection of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1163137008,Infection of cranial nerve caused by bacterium,C5566839,Infection of cranial nerve caused by bacterium,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230510002,Leber's hereditary optic neuropathy,C0917796,"Optic Atrophy, Hereditary, Leber",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,58610003,Leber's optic atrophy,C0917796,"Optic Atrophy, Hereditary, Leber",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194045006,Hereditary optic atrophy NOS,C0917796,"Optic Atrophy, Hereditary, Leber",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15986151000119100,Congenital coloboma of right optic disc,C5396079,Congenital coloboma of right optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267703001,Facial palsy,C0376175,Bell Palsy,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155070005,Facial palsy,C0376175,Bell Palsy,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193093009,Bell's palsy,C0376175,Bell Palsy,narrow,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,79359001,Facial palsy,C0376175,Bell Palsy,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,404690004,Superior division third nerve palsy,C1319194,Superior division third nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,400947008,Congenital fibrosis of inferior rectus muscle,C1302996,Congenital fibrosis of inferior rectus muscle,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,400945000,Congenital sixth nerve palsy,C1302994,Congenital sixth nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15986111000119101,Bilateral congenital coloboma of optic discs,C5396077,Bilateral congenital coloboma of optic discs,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15986191000119105,Congenital coloboma of left optic disc,C5396078,Congenital coloboma of left optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,12242711000119109,Weakness of left facial muscle as sequela of cerebrovascular accident,C4543182,Weakness of left facial muscle as sequela of cerebrovascular accident,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,111527005,Partial optic atrophy,C0155295,Partial optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194044005,Partial optic atrophy,C0155295,Partial optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,674381000119108,Weakness of facial muscle as sequela of ischemic cerebrovascular accident,C4543183,Weakness of facial muscle as sequela of ischemic cerebrovascular accident,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15982271000119104,Weakness of right facial muscle as sequela of cerebrovascular disease,C4543184,Weakness of right facial muscle as sequela of cerebrovascular disease,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,19448008,Optic atrophy associated with retinal dystrophy,C0155293,Optic atrophy associated with retinal dystrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,716243005,Sellars Beighton syndrome,C4274753,Sellars Beighton syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,12242751000119105,Weakness of right facial muscle as sequela of cerebrovascular accident,C4543185,Weakness of right facial muscle as sequela of cerebrovascular accident,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15982311000119104,Weakness of left facial muscle as sequela of cerebrovascular disease,C4543186,Weakness of left facial muscle as sequela of cerebrovascular disease,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,404658009,Papillophlebitis,C1319186,Papillophlebitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,18801000119100,Multiple cranial neuropathy,C0751059,"Cranial Neuropathies, Multiple",possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126978008,Neoplasm of hypoglossal nerve,C1263903,Neoplasm of hypoglossal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,723622007,X-linked spastic paraplegia type 2,C1839264,"Spastic paraplegia 2, X-linked",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126977003,Neoplasm of accessory nerve,C1263902,Neoplasm of accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126976007,Neoplasm of vagus nerve,C1263901,Neoplasm of vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126975006,Neoplasm of glossopharyngeal nerve,C1263900,Neoplasm of glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,717938001,Optic neuropathy due to folate deficiency,C4305454,Optic neuropathy due to folate deficiency,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,24003004,Postinflammatory optic atrophy,C0155292,Postinflammatory optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,21098003,Primary optic atrophy,C0155291,Primary optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,726031001,CAMOS syndrome,C4511633,CAMOS syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,426570007,Herpes zoster interstitial keratitis,C1959857,Herpes zoster interstitial keratitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,282801005,Injury of submandibular ganglion,C0560686,Injury of submandibular ganglion,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15863931000119108,Bilateral Duane's syndrome of eyes,C4749238,Bilateral Duane's syndrome of eyes,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,154328001,Ophthalmic herpes zoster infection,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186526008,Ophthalmic herpes zoster infection,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,87513003,Herpes zoster ophthalmicus,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186524006,Herpes zoster with ophthalmic complication,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,282803008,Injury of otic ganglion,C0560687,Injury of otic ganglion,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,282800006,Injury of pterygopalatine ganglion,C0560685,Injury of pterygopalatine ganglion,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,282804002,Chemical cranial nerve injury,C0560688,Chemical cranial nerve injury,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,282805001,Thermal injury of cranial nerve,C0560689,Thermal injury of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,789674008,SPOAN and SPOAN-related disorder,C5230629,SPOAN and SPOAN-related disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,723131006,Megalopapilla,C4302055,Megalopapilla,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,240431004,Cephalic tetanus,C0343493,Cephalic tetanus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,723826007,Autosomal recessive spastic paraplegia type 57,C3714897,"SPASTIC PARAPLEGIA 57, AUTOSOMAL RECESSIVE",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,723132004,Perioperative secondary non-arteritic ischemic optic neuropathy,C4302054,Perioperative secondary non-arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,70694009,Wolfram syndrome,C0043207,Wolfram Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,232269003,Acute mastoiditis with facial paralysis,C0395902,Acute mastoiditis with facial paralysis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,37936001,Gradenigo's syndrome,C0018121,Gradenigo Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,714027006,Trigeminal nerve palsy,C4075565,Trigeminal nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16001951000119102,Clonic hemifacial spasm of left facial muscle,C4520449,Clonic hemifacial spasm of left facial muscle,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,838363001,Arteritic anterior ischemic optic neuropathy due to giant cell arteritis,C5395086,Arteritic anterior ischemic optic neuropathy due to giant cell arteritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15678841000119100,Bilateral herpes zoster iridocyclitis,C5437204,Bilateral herpes zoster iridocyclitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15680281000119103,Bilateral herpes zoster keratoconjunctivitis,C5437206,Bilateral herpes zoster keratoconjunctivitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,282806000,Radiation injury of cranial nerve,C0560690,Radiation injury of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16001911000119103,Clonic hemifacial spasm of right facial muscle,C4520440,Clonic hemifacial spasm of right facial muscle,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267743006,Optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155189007,Optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194054009,Optic neuritis NOS,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194051001,ON - Optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194052008,Unspecified optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,66760008,Optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15699121000119104,Hereditary right optic atrophy,C4510646,Hereditary right optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,763218005,Congenital trigeminal anesthesia,C1852541,"Corneal hypesthesia, familial",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722988004,Compression of olfactory nerve,C4302168,Compression of olfactory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15699081000119101,Hereditary bilateral optic atrophy,C4510647,Hereditary bilateral optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15699161000119109,Hereditary left optic atrophy,C4510644,Hereditary left optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,424801004,Herpes zoster corneal endotheliitis,C1828226,Herpes zoster corneal endotheliitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1003378007,Optic nerve hypoplasia due to endocrine deficiency,C5438881,Optic nerve hypoplasia due to endocrine deficiency,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,212151008,First cranial nerve injury,C0273487,Olfactory Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,72758005,Injury of olfactory nerve,C0273487,Olfactory Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304835005,Olfactory nerve injury,C0273487,Olfactory Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304844006,Vagus nerve injury,C0273486,Vagus Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,640003,Injury of pneumogastric nerve,C0273486,Vagus Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,189496001,Neoplasm of uncertain behavior of cranial nerves,C0346544,Neoplasm of uncertain behavior of cranial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94807005,Neoplasm of uncertain behavior of cranial nerve,C0346544,Neoplasm of uncertain behavior of cranial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304843000,Glossopharyngeal nerve injury,C0273485,Glossopharyngeal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,49384009,Injury of glossopharyngeal nerve,C0273485,Glossopharyngeal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230504002,Tilted optic disc,C0338499,Tilted optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,838324008,Autoimmune optic neuropathy,C5395065,Autoimmune optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,679691000119100,Bilateral retrobulbar optic neuritis of eyes,C5396275,Bilateral retrobulbar optic neuritis of eyes,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,312943008,Idiopathic optic disc swelling,C0730310,Idiopathic optic disc swelling,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,866099002,Leber idiopathic stellate neuroretinitis,C5396393,Leber idiopathic stellate neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,5855005,Trigeminal nerve motor disorder,C0234283,Trigeminal nerve motor disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,312945001,Infiltrative optic neuropathy,C0730312,Infiltrative optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,312944002,Compressive optic atrophy,C0730311,Compressive optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155187009,Papilledema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,73221001,Optic papillitis,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,111526001,Blurring of optic disc,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,423341008,Optic disc edema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,248487006,Optic disc swelling,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194038006,Unspecified papilledema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194041002,Papilledema NOS,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,423488006,Papilledema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,33832002,Mandibular nerve disorder,C0234281,Mandibular nerve disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,60750009,Third cranial nerve disease,C0271353,Third cranial nerve disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230531004,Disorder of oculomotor nerve,C0271353,Third cranial nerve disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,28007006,Trigeminal nerve sensory disorder,C0234285,Trigeminal nerve sensory disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193102008,Multiple cranial nerve palsies in neoplastic disease,C0451647,Multiple cranial nerve palsies in neoplastic disease,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193101001,Multiple cranial nerve palsies in sarcoidosis,C0451646,Multiple cranial nerve palsies in sarcoidosis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15930341000119109,Edema of optic disc of left eye,C4509869,Edema of optic disc of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,232021008,Proliferative retinopathy with optic disc neovascularization due to diabetes mellitus,C0339474,Proliferative retinopathy with optic disc neovascularization due to diabetes mellitus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,26520008,Optic nerve infarction,C0520730,Optic nerve infarction,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15930301000119107,Edema of optic disc of right eye,C4509868,Edema of optic disc of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,838345001,Autosomal recessive optic atrophy type 6,C5395077,Autosomal recessive optic atrophy type 6,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1010230003,Neural hearing loss of right ear,C2236766,Neural hearing loss of right ear,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1010229008,Neural hearing loss of left ear,C2236767,Neural hearing loss of left ear,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,76976005,Optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155188004,Optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194042009,Unspecified optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267742001,Optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194046007,Optic atrophy NOS,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,12056002,Seventh cranial nerve autonomic disorder,C0234294,Seventh cranial nerve autonomic disorder,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,762358000,Traumatic injury of right optic nerve,C4546146,Traumatic injury of right optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,762357005,Traumatic injury of left optic nerve,C4546145,Traumatic injury of left optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,723825006,Autosomal recessive spastic paraplegia type 55,C3539506,"SPASTIC PARAPLEGIA 55, AUTOSOMAL RECESSIVE",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267656009,Hereditary optic atrophy NOS,C0029125,"Optic Atrophies, Hereditary",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,26360005,Hereditary optic atrophy,C0029125,"Optic Atrophies, Hereditary",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,75111000,Tolosa-Hunt syndrome,C0040381,Tolosa-Hunt Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95794005,Tolosa-Hunt syndrome,C0040381,Tolosa-Hunt Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,48780006,Cranial neuritis,C0235024,Cranial neuritis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,733091002,Isolated hereditary congenital facial paralysis,C4518577,Isolated hereditary congenital facial paralysis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95774001,Atrophy of whole optic disc,C1744705,Atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,734022008,Wolfram-like syndrome,C4518338,Wolfram-like syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,449916008,Peripheral facial palsy,C3266178,Peripheral facial palsy,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194119004,Total oculomotor nerve palsy,C0271371,Total Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,85522003,Total oculomotor nerve palsy,C0271371,Total Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,213383004,Injuries of brain and cranial nerves with injuries of nerves and spinal cord at neck level,C0451972,Injuries of brain and cranial nerves with injuries of nerves and spinal cord at neck level,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194118007,Partial oculomotor nerve palsy,C0271370,Partial Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,3171005,Partial oculomotor nerve palsy,C0271370,Partial Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,420289002,Pupil sparing third nerve palsy,C0271370,Partial Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15992271000119100,Keratitis of right eye due to herpes zoster,C4509610,Keratitis of right eye due to herpes zoster,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,416913007,Toxoplasma neuroretinitis,C1562253,Toxoplasma neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,67883005,Fourth cranial nerve paresis,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,20610004,Fourth nerve palsy,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,239028001,"GAPO - Growth retardation, alopecia, pseudoanodontia, optic atrophy",C0406723,"Growth retardation, Alopecia, Pseudoanodontia and Optic atrophy",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,721843003,GAPO syndrome,C0406723,"Growth retardation, Alopecia, Pseudoanodontia and Optic atrophy",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,724999003,Isolated hypoplasia of optic nerve,C4510723,Isolated hypoplasia of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,4439001,Cyclic oculomotor paralysis,C0271374,Cyclic oculomotor paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,206234004,Cranial nerve injury due to birth trauma,C0411071,Cranial nerve injury due to birth trauma,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,44248001,Raymond-Cestan syndrome,C0271377,Raymond-Cestan syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,427943001,Ophthalmoplegia due to diabetes mellitus,C0149942,Ophthalmoplegia due to diabetes mellitus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1208908003,Acquired trochlear nerve palsy,C5687393,Acquired trochlear nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,422471006,Herpes zoster acute retinal necrosis,C1827297,Herpes zoster acute retinal necrosis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,232034009,Central serous retinopathy with pit of optic disc,C0339494,Central serous retinopathy with pit of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15992311000119100,Keratitis of left eye due to herpes zoster,C4509600,Keratitis of left eye due to herpes zoster,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,312942003,Inherited optic neuropathy,C0730309,Inherited optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,838307002,Childhood-onset autosomal dominant optic atrophy,C5395054,Childhood-onset autosomal dominant optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,866085001,Infection of cranial nerve caused by Mucorales,C5396385,Infection of cranial nerve caused by Mucorales,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,307405000,Hypoglossal nerve palsy,C0585265,Hypoglossal Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,54304004,Progressive bulbar palsy,C0030442,Progressive bulbar palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,109924004,Benign neoplasm of peripheral nerves of face,C1263913,Benign neoplasm of peripheral nerves of face,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,783065004,Autosomal recessive optic atrophy type 7,C5190807,Autosomal recessive optic atrophy type 7,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,59979003,Second division of fifth cranial nerve disorder,C0234279,Second division of fifth cranial nerve disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,770898002,"Autosomal recessive cerebellar ataxia, epilepsy, intellectual disability syndrome due to WWOX deficiency",C3280452,"SPINOCEREBELLAR ATAXIA, AUTOSOMAL RECESSIVE 12",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,75962003,Ophthalmic nerve disorder,C0234277,Ophthalmic nerve disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126983000,Neoplasm of peripheral nerves of face,C1263915,Neoplasm of peripheral nerves of face,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,75983009,Vidian neuralgia,C0042656,"Neuralgia, Vidian",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,301848005,Viral epidemic vertigo,C0553860,Viral epidemic vertigo,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,735646005,Bilateral injury of optic nerve,C4543903,Bilateral injury of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1156827007,Inverse Marcus-Gunn phenomenon,C5548210,Inverse Marcus-Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,40161000119102,Weakness of face muscles as sequela of stroke,C3662061,Weakness of face muscles as sequela of stroke,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15989271000119107,Conjunctivitis of right eye caused by herpes zoster virus,C5191850,Conjunctivitis of right eye caused by herpes zoster virus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95775000,Retrobulbar optic nerve atrophy,C0521752,Retrobulbar optic nerve atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,24777009,Disorder of hypoglossal nerve,C0152181,Hypoglossal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,771336003,Polymicrogyria with optic nerve hypoplasia,C2750798,Polymicrogyria With Optic Nerve Hypoplasia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,699866005,Brown-Vialetto-Van Laere syndrome,C4551777,Brown-Vialetto-Van Laere syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15989311000119107,Bilateral conjunctivitis of eyes caused by herpes zoster virus,C5191848,Bilateral conjunctivitis of eyes caused by herpes zoster virus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15989351000119108,Conjunctivitis of left eye caused by herpes zoster virus,C5191849,Conjunctivitis of left eye caused by herpes zoster virus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,123615007,Secondary optic atrophy,C1263869,Secondary optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,128485009,Retrobulbar neuropathy,C1263868,Retrobulbar neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,66416007,Retrobulbar neuropathy,C1263868,Retrobulbar neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,129615000,Nucleus ambiguus-hypoglossal nerve syndrome,C0238443,Nucleus ambiguus-hypoglossal nerve syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95670000,Nervus intermedius neuralgia,C0458220,Nervus intermedius neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,783257005,Familial recurrent peripheral facial palsy,C1851399,"Facial Palsy, Familial Recurrent Peripheral",narrow,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1208901009,Acute trochlear nerve palsy,C5687389,Acute trochlear nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,331071000119101,Herpes zoster iritis,C3840054,Herpes zoster iritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,64309007,Trigeminal nerve disorder,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155065003,Disorder of trigeminal nerve,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193092004,Trigeminal nerve disorder NOS,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155068001,Trigeminal nerve disorder NOS,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,42448002,Herpes zoster keratoconjunctivitis,C0153027,Herpes zoster keratoconjunctivitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,17974002,Post-herpetic trigeminal neuralgia,C0153024,Post-herpetic trigeminal neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186519008,Post-herpetic trigeminal neuralgia,C0153024,Post-herpetic trigeminal neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,73765005,Disorder of vagus nerve,C0152179,Vagus Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,404660006,Acute compressive optic neuropathy,C1321314,Acute compressive optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1208621008,Multiple mitochondrial dysfunctions syndrome type 4,C4225348,Multiple mitochondrial dysfunctions syndrome type 4,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,840459008,Cranial neuropathy due to sinusitis,C5395394,Cranial neuropathy due to sinusitis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10698009,Herpes zoster iridocyclitis,C0153028,Herpes zoster iridocyclitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,237612000,"Photomyoclonus, diabetes mellitus, deafness, nephropathy and cerebral dysfunction",C1809475,Herrmann syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,302884001,Multiple cranial nerve lesions and linked syndromes,C0553759,Multiple cranial nerve lesions and linked syndromes,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,720634003,"Cerebellar ataxia, areflexia, pes cavus, optic atrophy, sensorineural hearing loss syndrome",C1832466,CAPOS syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,414950005,Optic nerve glioma of orbit,C1532838,Optic nerve glioma of orbit,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,247219000,Atrophy of sector of optic disc,C0554971,Atrophy of sector of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1208859003,Arteritic posterior ischemic optic neuropathy,C5687364,Arteritic posterior ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,699867001,Duane-radial ray syndrome,C1623209,Okihiro Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186891001,Syphilitic retrobulbar neuritis,C0153172,Syphilitic retrobulbar neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,36276008,Syphilitic retrobulbar neuritis,C0153172,Syphilitic retrobulbar neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,129614001,"Paralysis of vagus, spinal accessory and hypoglossal nerves",C0543875,"Paralysis of vagus, spinal accessory and hypoglossal nerves",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186892008,Syphilitic acoustic neuritis,C0153173,Syphilitic acoustic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,19206003,Syphilitic acoustic neuritis,C0153173,Syphilitic acoustic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186890000,Syphilitic optic atrophy,C0153171,Syphilitic optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,22386003,Syphilitic optic atrophy,C0153171,Syphilitic optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,246826003,Aberrant III nerve regeneration,C0423134,Aberrant III nerve regeneration,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15992671000119103,Neuroretinitis of left eye,C5396589,Neuroretinitis of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,717975006,Autosomal dominant optic atrophy and peripheral neuropathy syndrome,C4273829,Autosomal dominant optic atrophy and peripheral neuropathy syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,314540004,Drug induced optic neuropathy,C1282226,Drug induced optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,314539001,Alcohol related optic neuropathy,C1282225,Alcohol related optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,314538009,Tobacco related optic neuropathy,C1282224,Tobacco related optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15992631000119101,Neuroretinitis of right eye,C5396588,Neuroretinitis of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,783180007,Combined hyperactive dysfunction syndrome of cranial nerves,C5190851,Combined hyperactive dysfunction syndrome of cranial nerves,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,75834006,Strachan's syndrome,C0271348,Strachan's syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,421029004,Herpes zoster retinitis,C0748380,Herpes zoster retinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,86266009,Total internal ophthalmoplegia,C0152197,Total internal ophthalmoplegia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193630009,Total internal ophthalmoplegia,C0152197,Total internal ophthalmoplegia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1207009,Glaucomatous atrophy of optic disc,C0271342,Glaucomatous atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,19735005,Incipient prechiasmal optic nerve compression syndrome,C0271346,Incipient prechiasmal optic nerve compression syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10899831000119105,Injury of left abducens nerve,C2138267,Injury of left abducens nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,89742000,Vagus nerve autonomic disorder,C0234327,Vagus nerve autonomic disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10973901000119108,Injury of right abducens nerve,C2138268,Injury of right abducens nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901531000119104,Injury of left accessory nerve,C2138269,Injury of left accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230536009,Acute trigeminal herpes zoster,C0338535,Acute trigeminal herpes zoster,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,87058001,Vagus nerve motor disorder,C0234329,"Motor Disorder, Vagus Nerve",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,298281008,Upper facial weakness,C0575058,Upper facial weakness,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95829004,Lesion of the acoustic nerve,C0521793,Lesion of the acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16376191000119109,Bilateral arteritic anterior ischemic optic neuropathy of eyes,C5395584,Bilateral arteritic anterior ischemic optic neuropathy of eyes,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,348151000119103,Congenital pit of optic disc of right eye,C5191891,Congenital pit of optic disc of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,348601000119109,Congenital pit of optic disc of left eye,C5191892,Congenital pit of optic disc of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95667004,Unilateral facial paresis,C0521671,Unilateral facial paresis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,786078008,Acquired pit of optic disc,C5191893,Acquired pit of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,41713005,Benedikt's syndrome,C0455715,Benedict Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,277496004,Compression of acoustic nerve,C0456807,Compression of acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16376241000119109,Arteritic anterior ischemic optic neuropathy of left eye,C5395582,Arteritic anterior ischemic optic neuropathy of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,24654003,Weber-Gubler syndrome,C0455717,Weber Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16376391000119106,Arteritic anterior ischemic optic neuropathy of right eye,C5395583,Arteritic anterior ischemic optic neuropathy of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1186656004,Congenital deficiency of cochlear nerve,C5568535,Congenital deficiency of cochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,783090002,IRVAN syndrome,C3665812,IRVAN syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,786076007,Congenital pit of optic disc,C5191889,Congenital pit of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,771514002,"Early-onset progressive neurodegeneration, blindness, ataxia, spasticity syndrome",C4749947,"Early-onset progressive neurodegeneration, blindness, ataxia, spasticity syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10277002,Cerebellopontine angle syndrome,C0271518,Cerebellopontine angle syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,733167008,Acute geniculate ganglionitis caused by Human herpesvirus 3,C4518620,Acute geniculate ganglionitis caused by Human herpesvirus 3,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,247099009,Optic disc neovascularization,C0474354,Optic Disc Neovascularization,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,827048002,Palsy of accessory nerve,C5231190,Palsy of accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,827050005,Palsy of glossopharyngeal nerve,C5231192,Palsy of glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,410472006,Bartonella henselae neuroretinitis,C1444599,Bartonella henselae neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230507009,Retrobulbar neuritis,C0085582,Retrobulbar Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,12239621000119103,Bells palsy of left side of face,C3864046,Bells palsy of left side of face,narrow,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,82088000,Eleventh cranial nerve motor disorder,C0234337,Eleventh cranial nerve motor disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230784003,Congenital pseudobulbar palsy,C0394009,Congenital pseudobulbar palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,13753008,Hemifacial spasm,C0278152,Hemifacial Spasm,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193094003,Hemifacial spasm,C0278152,Hemifacial Spasm,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,128331005,Optic disc disorder,C0751402,Optic Disk Disorders,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,12239661000119108,Bells palsy of right side of face,C3864045,Bells palsy of right side of face,narrow,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,840461004,Cranial neuropathy due to petrous infection,C5397538,Cranial neuropathy due to petrous infection,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1197365006,Familial cavitary optic disc anomaly,C1969063,Cavitary Optic Disc Anomalies,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,32402008,Facial spasm,C0278151,facial muscle spasm,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1142031005,Late congenital syphilitic optic atrophy,C5545646,Late congenital syphilitic optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,785723001,Persistent idiopathic facial pain,C5191641,Persistent idiopathic facial pain,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126969002,Neoplasm of oculomotor nerve,C1263895,Neoplasm of oculomotor nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1172593006,"Early-onset progressive diffuse brain atrophy, microcephaly, muscle weakness, optic atrophy syndrome",C5567454,"Early-onset progressive diffuse brain atrophy, microcephaly, muscle weakness, optic atrophy syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126973004,Neoplasm of facial nerve,C1263899,Neoplasm of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126972009,Neoplasm of abducens nerve,C1263898,Neoplasm of abducens nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126971002,Neoplasm of trigeminal nerve,C1263897,Neoplasm of trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,778021002,"Microphthalmia, retinitis pigmentosa, foveoschisis, optic disc drusen syndrome",C4755272,"Microphthalmia, retinitis pigmentosa, foveoschisis, optic disc drusen syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126970001,Neoplasm of trochlear nerve,C1263896,Neoplasm of trochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,59798009,Vagus nerve sensory disorder,C0234331,"Sensory Disorder, Vagus Nerve",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94452002,Metastatic malignant neoplasm to optic nerve,C0347017,Metastatic malignant neoplasm to optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,866133000,Infectious neuroretinitis,C5396418,Infectious neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,232113004,Vertical retraction syndrome,C0339649,Vertical retraction syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,231982003,Diffuse unilateral subacute neuroretinitis,C0339404,Diffuse unilateral subacute neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1119281000,Diffuse unilateral subacute neuroretinitis,C0339404,Diffuse unilateral subacute neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193096001,Other facial nerve disorder NOS,C0029616,Other disorders of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194504008,[X]Other disorders of facial nerve,C0029616,Other disorders of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193095002,Other facial nerve disorders,C0029616,Other disorders of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722604002,Optic disc dysplasia,C1846467,Optic disc dysplasia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,417619001,Intracranial optic nerve glioma,C1562652,Intracranial optic nerve glioma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126968005,Neoplasm of optic nerve,C0524802,Optic Nerve Neoplasms,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,395505000,Neoplasm of optic nerve,C0524802,Optic Nerve Neoplasms,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254971001,Tumor of optic nerve,C0524802,Optic Nerve Neoplasms,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,73371001,Neural hearing loss,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155256000,Nerve deafness,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,80695003,Nerve conduction deafness,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267770004,Nerve deafness,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,718103001,Hereditary geniospasm,C2931589,Hereditary geniospasm,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,827047007,Palsy of vagus nerve,C5231189,Palsy of vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,422426003,Facial nerve disorder,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230543003,Facial neuropathy,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267704007,Facial nerve disorders NOS,C0015464,Facial Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,90039006,Disorder of facial nerve,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155071009,Facial nerve disorders NOS,C0015464,Facial Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155069009,Disorder of facial nerve,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193097005,Facial nerve disorder NOS,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,66073004,Glossopharyngeal taste disorder,C0234319,"Taste Disorder, Posterior Tongue",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1179387001,Viral infection of cranial nerve,C5568208,Viral infection of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,26125006,Toxic optic neuropathy,C0155303,Toxic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194053003,Toxic optic neuropathy,C0155303,Toxic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,82108004,Nutritional optic neuropathy,C0155302,Nutritional optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,14357004,Ischemic optic neuropathy,C0155305,"Optic Neuropathy, Ischemic",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,128084001,"Duane's syndrome, type 3",C1263873,"Duane's syndrome, type 3",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,128083007,"Duane's syndrome, type 2",C1263872,"Duane's syndrome, type 2",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1092311000119106,Vestibular neuronitis of right inner ear,C4750607,Vestibular neuronitis of right inner ear,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1084691000119100,Bilateral vestibular neuronitis of inner ears,C4750608,Bilateral vestibular neuronitis of inner ears,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1169360001,Chronic relapsing inflammatory optic neuropathy,C5567234,Chronic relapsing inflammatory optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,57138009,Pseudopapilledema,C0155300,Pseudopapilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1089701000119101,Vestibular neuronitis of left inner ear,C4750606,Vestibular neuronitis of left inner ear,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1186841005,Cranial neuropathy due to micronutrient deficiency,C5568681,Cranial neuropathy due to micronutrient deficiency,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15630201000119101,Hemifacial spasm of right facial nerve,C4750722,Hemifacial spasm of right facial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15630241000119104,Hemifacial spasm of left facial nerve,C4750723,Hemifacial spasm of left facial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,154330004,Geniculate herpes zoster,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186529001,Geniculate herpes zoster,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,21954000,Herpes zoster auricularis,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,186518000,Geniculate herpes zoster,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,72839009,Geniculate ganglionitis,C0017407,Geniculate Ganglionitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,280816001,Facial palsy,C0015469,Facial paralysis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,46382007,Facial nerve paralysis,C0015469,Facial paralysis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,397573005,Herpes zoster keratitis,C1275687,Herpes zoster keratitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,348501000119108,Atrophy of left optic nerve following inflammation,C5396638,Atrophy of left optic nerve following inflammation,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,348051000119102,Atrophy of right optic nerve following inflammation,C5396639,Atrophy of right optic nerve following inflammation,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,264693006,Vestibular nerve disorder,C0750886,Vestibular Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,59849009,Vestibular nerve disorder,C0750886,Vestibular Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,782822006,Infantile cerebellar and retinal degeneration,C3281192,Infantile cerebellar and retinal degeneration,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,35141006,Cochlear nerve disorder,C0750885,Cochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1179296003,Colobomatous macrophthalmia with microcornea syndrome,C1865286,"MACROPHTHALMIA, COLOBOMATOUS, WITH MICROCORNEA",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722213009,Severe X-linked intellectual disability Gustavson type,C4302744,Severe X-linked intellectual disability Gustavson type,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,271958002,Dorsal midbrain syndrome,C0152222,Parinaud Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,37991008,Parinaud's syndrome,C0152222,Parinaud Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,339141000119108,Optic papillitis of left eye,C2013314,Optic papillitis of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,344891000119109,Bilateral optic papillitis,C2013313,Bilateral optic papillitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,322769008,Trigeminal neuralgia [no drugs here],C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193090007,Trigeminal neuralgia NOS,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,31681005,Trigeminal neuralgia,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,155066002,Trigeminal neuralgia,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,333531000119105,Optic papillitis of right eye,C2013315,Optic papillitis of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15739881000119108,Cupping of right optic disc due to open-angle glaucoma of right eye,C5192416,Cupping of right optic disc due to open-angle glaucoma of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,74231003,Retrosphenoidal space syndrome,C0270867,Retrosphenoidal space syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15739801000119100,Cupping of left optic disc due to open-angle glaucoma of left eye,C5192417,Cupping of left optic disc due to open-angle glaucoma of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,64518008,Paratrigeminal syndrome,C0270869,Raeder Paratrigeminal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,37770007,Melkersson's syndrome,C0025235,Melkersson-Rosenthal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,215617000,Cheilitis granulomatosa of Miescher-Melkersson-Rosenthal,C0025235,Melkersson-Rosenthal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,2511001,Cheilitis granulomatosa of Mescher-Melkersson-Rosenthal,C0025235,Melkersson-Rosenthal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,277185000,Trigeminal schwannoma,C0349582,Trigeminal schwannoma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722989007,Aplasia of optic nerve,C4021084,Aplasia of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,395502002,Neoplasm of optic nerve and sheath,C0751728,Optic Nerve Sheath Neoplasm,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,416351002,Intraocular optic nerve glioma,C0339554,Retinal astrocytoma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,255026000,Astrocytoma of retina,C0339554,Retinal astrocytoma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,404657004,Astrocytic hamartoma,C0339554,Retinal astrocytoma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,690171000119105,Weakness of facial muscle as sequela of embolic cerebrovascular accident,C4543519,Weakness of facial muscle as sequela of embolic cerebrovascular accident,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230335009,Facial tic disorder,C0338467,Facial tic disorder,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,393586000,Facial tic disorder,C0338467,Facial tic disorder,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,766987006,Moebius syndrome,C0221060,Mobius Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,393607001,Moebius congenital oculofacial paralysis,C0221060,Mobius Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,89444000,Oromandibular-limb hypogenesis spectrum,C0221060,Mobius Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,410471004,Neuroretinitis,C0154874,Neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,763352005,Familial dyskinesia and facial myokymia,C1847627,"Dyskinesia, Familial, with Facial Myokymia",possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15632811000119100,Optic atrophy of right eye,C2013202,Optic atrophy of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,680991000119108,Bilateral atrophy of optic nerves following inflammation,C5396640,Bilateral atrophy of optic nerves following inflammation,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15632851000119104,Optic atrophy of left eye,C2013201,Optic atrophy of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16027071000119105,Myokymia of right facial muscle,C4543512,Myokymia of right facial muscle,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,69501006,Facial nerve motor disorder,C0270876,Facial Nerve Motor Disorders,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15986271000119103,Bilateral congenital anomaly of optic disc,C5191678,Bilateral congenital anomaly of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1163499003,Fungal infection of cranial nerve,C5567133,Fungal infection of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,8443005,Facial nerve sensory disorder,C0270877,Facial Nerve Sensory Disorders,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,418856006,Paraneoplastic optic neuropathy,C1626206,Paraneoplastic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,4338008,Arnold's nerve reflex cough syndrome,C0270879,Arnold's nerve reflex cough syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,771471002,"Optic nerve edema, splenomegaly syndrome",C4749914,"Optic nerve edema, splenomegaly syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15632891000119109,Bilateral optic atrophy of eyes,C2013200,Bilateral optic atrophy of eyes,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1204418008,Congenital trochlear nerve palsy,C5680340,Congenital trochlear nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,63900005,Alajouanine's syndrome,C0270870,Alajouanine's syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1070000,Facial myokymia,C0270871,Facial Myokymia,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,26554009,Nuclear facial nerve paralysis,C0270874,Nuclear facial nerve paralysis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,11045000,Supranuclear facial nerve paralysis,C0270873,Supranuclear facial nerve paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901571000119101,Injury of right vagus nerve,C2138289,Injury of right vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,422666006,Herpes zoster corneal epitheliopathy,C1827703,Herpes zoster corneal epitheliopathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,415147002,Posterior ischemic optic neuropathy,C0751712,Posterior Ischemic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901411000119108,Right trigeminal nerve injury,C2138285,Right trigeminal nerve injury,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10899791000119104,Injury of left trochlear nerve,C2138286,Injury of left trochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,965003,Toxic amblyopia,C0237979,Toxic amblyopia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10899751000119109,Injury of right trochlear nerve,C2138287,Injury of right trochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,12551000132107,Cranial neuropathy due to Herpes zoster,C4301996,Cranial neuropathy due to Herpes zoster,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,404659001,Anterior ischemic optic neuropathy,C0751711,Anterior Ischemic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,212145003,Injury to oculomotor nerve,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,304836006,Oculomotor nerve injury,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,157633003,Injury to oculomotor nerve,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,53675004,Injury of oculomotor nerve,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901611000119105,Injury of left vagus nerve,C2138288,Injury of left vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,870321008,Ocular nerve palsy caused by Herpes zoster,C5396730,Ocular nerve palsy caused by Herpes zoster,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901451000119109,Left trigeminal nerve injury,C2138284,Left trigeminal nerve injury,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16027111000119103,Myokymia of left facial muscle,C4543402,Myokymia of left facial muscle,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15986231000119101,Congenital anomaly of right optic disc,C5191676,Congenital anomaly of right optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10899671000119109,Right oculomotor nerve injury,C2138280,Right oculomotor nerve injury,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15986311000119103,Congenital anomaly of left optic disc,C5191677,Congenital anomaly of left optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,25044007,Neuromyelitis optica,C0027873,Neuromyelitis Optica,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,31382008,Jugular foramen syndrome,C0270887,Jugular foramen syndrome,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,56795008,Polyneuritis cranialis,C0270886,Polyneuritis cranialis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,56120004,A. Schmidt's syndrome,C0270888,A. Schmidt's syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1172586007,"Ocular anomalies, axonal neuropathy, developmental delay syndrome",C4310677,"Ocular anomalies, axonal neuropathy, developmental delay syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194402005,Acoustic nerve disorder NOS,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,77949003,Disorder of acoustic nerve,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,9412006,Tongue deviation disorder of twelfth cranial nerve,C0234341,Tongue deviation disorder of twelfth cranial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,50639002,Vagus nerve palate paralysis,C0270881,Vagus nerve palate paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,724174003,"Moebius syndrome, axonal neuropathy, hypogonadotropic hypogonadism syndrome",C2931024,Moebius axonal neuropathy hypogonadism,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,9638002,Hypoglossal-pyramid syndrome,C0270883,Hypoglossal-pyramid syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,72655000,Alternating hypoglossal hemiplegia,C0270883,Hypoglossal-pyramid syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,45655002,Vagal hoarseness,C0270882,Vagal hoarseness,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,63864004,Tongue protrusion disorder of twelfth cranial nerve,C0234343,Tongue protrusion disorder of twelfth cranial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,702441001,Arts syndrome,C0796028,"ATAXIA, FATAL X-LINKED, WITH DEAFNESS AND LOSS OF VISION",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1197151003,Autosomal recessive isolated optic atrophy,C5680331,Autosomal recessive isolated optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901731000119108,Injury of right hypoglossal nerve,C2138278,Injury of right hypoglossal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10899711000119108,Left oculomotor nerve injury,C2138279,Left oculomotor nerve injury,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,81750007,Glossopharyngeal nerve sensory disorder,C0751943,Glossopharyngeal Nerve Sensory Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901331000119109,Injury of right facial nerve,C2138274,Injury of right facial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,80962007,Disorder of glossopharyngeal nerve,C0751941,Glossopharyngeal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901771000119106,Injury of left hypoglossal nerve,C2138277,Injury of left hypoglossal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,87764000,Foster-Kennedy syndrome,C0152112,Foster-Kennedy Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901491000119104,Injury of right accessory nerve,C2138270,Injury of right accessory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901691000119101,Injury of left acoustic nerve,C2138271,Injury of left acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,338461000119109,Pseudopapilledema of left eye,C2142892,Pseudopapilledema of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901651000119106,Injury of right acoustic nerve,C2138272,Injury of right acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,332851000119107,Pseudopapilledema of right eye,C2142893,Pseudopapilledema of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,10901371000119107,Injury of left facial nerve,C2138273,Injury of left facial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,784347002,"Autosomal recessive spastic ataxia, optic atrophy, dysarthria syndrome",C3150925,"SPASTIC ATAXIA 4, AUTOSOMAL RECESSIVE",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,770723007,"Optic atrophy, intellectual disability syndrome",C3810363,"Optic atrophy, intellectual disability syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15685201000119100,Interstitial keratitis of left eye caused by Herpes zoster virus,C5191777,Interstitial keratitis of left eye caused by Herpes zoster virus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,87921000119104,Cranial nerve palsy due to type 2 diabetes mellitus,C3875077,Cranial nerve palsy due to type 2 diabetes mellitus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15685281000119108,Interstitial keratitis of right eye caused by Herpes zoster virus,C5191778,Interstitial keratitis of right eye caused by Herpes zoster virus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,56943007,End organ deafness,C0271502,End organ deafness,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,421731000,Hypertensive optic neuropathy,C1706009,Hypertensive optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,345611000119102,Bilateral ischemic optic neuropathy of eyes,C4749816,Bilateral ischemic optic neuropathy of eyes,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,420920007,Vitamin B12 deficiency optic neuropathy,C1720410,Vitamin B12 deficiency optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,68982002,Disorder of olfactory nerve,C0751937,Olfactory Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,410509003,Herpes zoster conjunctivitis,C1444633,Herpes zoster conjunctivitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,719430008,Leber plus disease,C4304725,Leber plus disease,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126967000,Neoplasm of olfactory nerve,C0346319,Neoplasm of olfactory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230540000,Idiopathic trigeminal neuropathy,C0393789,"Trigeminal Neuropathy, Idiopathic",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1187145006,Optic neuropathy due to thiamine deficiency,C5568817,Optic neuropathy due to thiamine deficiency,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,249892007,Progressive pseudobulbar palsy,C0393549,Progressive pseudobulbar palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230535008,Trigeminal nerve inflammation,C0393785,Trigeminal nerve inflammation,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230537000,Idiopathic trigeminal neuralgia,C0393786,"Trigeminal Neuralgia, Idiopathic",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230538005,Secondary trigeminal neuralgia,C0393787,Secondary Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230246005,Fazio-Londe syndrome,C0393540,Childhood Progressive Bulbar Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,247204001,Morning glory disc,C0393782,Morning glory disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,41783004,Traumatic anosmia,C0393780,Traumatic anosmia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,721254003,Infection of cranial nerve,C1697749,Cranial Nerve Infection,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,238759000,von Frey's syndrome,C0162473,Auriculotemporal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,45294007,Auriculotemporal syndrome,C0162473,Auriculotemporal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1082421000119105,Acoustic neuritis in infectious disease,C3838730,Acoustic neuritis in infectious disease,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,870319003,Optic atrophy due to late syphilis,C5396728,Optic atrophy due to late syphilis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254979004,Melanocytoma of optic nerve head,C0346329,Melanocytoma of optic nerve head,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92257005,Benign neoplasm of optic nerve,C0346327,Benign optic nerve tumor,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254977002,Benign tumor of optic nerve,C0346327,Benign optic nerve tumor,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230546006,Familial facial nerve palsy,C0393796,Familial facial nerve palsy,narrow,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1767005,Fisher's syndrome,C0393799,Miller Fisher Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230548007,Miller-Fisher variant of Guillain-Barre syndrome,C0393799,Miller Fisher Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193175006,Miller-Fisher variant of Guillain-Barre syndrome,C0393799,Miller Fisher Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193218007,Myoneural disorder NOS,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,257277002,Myoneural disorder,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,255522009,Neuromyopathy,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1664005,Combined disorder of muscle AND peripheral nerve [Ambiguous],C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,232267001,Inflammatory facial neuropathy,C0393794,Inflammatory facial neuropathy,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230545005,Compression facial neuropathy,C0393795,Compression facial neuropathy,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,262757002,Optic nerve injury,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,48233004,Traumatic optic nerve injury,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,157632008,Optic nerve injury,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230515007,Traumatic optic neuropathy,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,404662003,Optic glioma,C0346326,Optic Nerve Glioma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254976006,Optic nerve glioma,C0346326,Optic Nerve Glioma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254973003,Malignant astrocytoma of optic nerve,C0346324,"Astrocytoma, Malignant, Optic Nerve",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93931007,Malignant neoplasm of optic nerve,C0346323,Malignant tumor of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,188309007,Malignant tumor of optic nerve,C0346323,Malignant tumor of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,363498002,Malignant tumor of optic nerve,C0346323,Malignant tumor of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254972008,Malignant tumor of optic nerve and sheath,C0346322,Malignant Optic Nerve Sheath Neoplasms,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254974009,Malignant tumor of optic nerve sheath,C0346322,Malignant Optic Nerve Sheath Neoplasms,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,870347004,Retrobulbar neuritis due to late syphilis,C2893354,Retrobulbar neuritis due to late syphilis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722606000,Optic neuropathy due to and following radiotherapy,C4302401,Optic neuropathy due to and following radiotherapy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722607009,Optic disc swelling co-occurrent with uveitis,C4302400,Optic disc swelling co-occurrent with uveitis,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1187191003,Autosomal recessive spastic paraplegia type 74,C5568837,Autosomal recessive spastic paraplegia type 74,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,736838001,Cupping of optic disc due to open angle glaucoma,C4544777,Cupping of optic disc due to open angle glaucoma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,737006004,Cupping of optic discs of bilateral eyes due to open-angle glaucoma,C4544778,Cupping of optic discs of bilateral eyes due to open-angle glaucoma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,350621000119100,Primary malignant neoplasm of right acoustic nerve,C5546325,Primary malignant neoplasm of right acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,350631000119102,Primary malignant neoplasm of left acoustic nerve,C5546324,Primary malignant neoplasm of left acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,352911000119101,Primary malignant neoplasm of left optic nerve,C5546323,Primary malignant neoplasm of left optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,352921000119108,Primary malignant neoplasm of right optic nerve,C5546322,Primary malignant neoplasm of right optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92503002,Neurofibromatosis type 2,C0027832,Neurofibromatosis 2,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,700060008,Bilateral acoustic neurofibromatosis,C0027832,Neurofibromatosis 2,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,189163008,Benign neoplasm of cranial nerve,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92071005,Benign neoplasm of cranial nerve,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1208883006,Acquired oculomotor nerve palsy,C5687608,Acquired oculomotor nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,61830005,Sphenopalatine neuralgia,C0037887,Sphenopalatine Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1293166002,Malignant neoplasm of vestibulocochlear nerve structure,C0346331,Malignant neoplasm of acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,188310002,Malignant tumor of acoustic vestibular nerve,C0346331,Malignant neoplasm of acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,254980001,Malignant tumor of acoustic vestibular nerve,C0346331,Malignant neoplasm of acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93660000,Malignant neoplasm of acoustic nerve,C0346331,Malignant neoplasm of acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,387893006,Neoplasm of acoustic vestibular nerve,C0346330,Neoplasm of vestibulocochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,126974005,Neoplasm of acoustic nerve,C0346330,Neoplasm of vestibulocochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,387891008,Neoplasm of vestibulocochlear nerve,C0346330,Neoplasm of vestibulocochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,838357005,Acute glossopharyngeal Herpes zoster neuropathy,C5395859,Acute glossopharyngeal Herpes zoster neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,423952006,Benign facial fasciculation,C1827738,Benign facial fasciculation,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1186796006,Optic neuropathy due to micronutrient deficiency,C5568725,Optic neuropathy due to micronutrient deficiency,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,78152008,Multiple cranial nerve palsy,C0154733,Multiple cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193100000,Multiple cranial nerve palsies,C0154733,Multiple cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193103003,Multiple cranial nerve palsies NOS,C0154733,Multiple cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,204090000,Jaw-winking syndrome,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193949006,Jaw-winking syndrome,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,5127009,Jaw-winking syndrome,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,204089009,Jaw-winking syndrome,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,36603006,Jaw blinking,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,46061007,Bell's phenomenon,C0278216,Bell's phenomenon,narrow,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,128795001,Intraneural perineurioma,C1370658,Intraneural perineurioma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,768934004,Intraneural perineurioma,C1370658,Intraneural perineurioma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94294002,Metastatic malignant neoplasm to facial nerve,C0686434,Metastatic malignant neoplasm to facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94833002,Neoplasm of uncertain behavior of facial nerve,C0686432,Neoplasm of uncertain behavior of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93793002,Primary malignant neoplasm of facial nerve,C0686433,Primary malignant neoplasm of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94153001,Metastatic malignant neoplasm to abducens nerve,C0686430,Metastatic malignant neoplasm to abducens nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92099001,Benign neoplasm of facial nerve,C0686431,Benign neoplasm of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,262959006,Complete division of cranial nerve,C0196566,Complete division of cranial nerve (disorder),possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,768926005,Extraneural perineurioma,C4708595,Extraneural perineurioma,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1172701002,Facial diplegia with paresthesia,C5567526,Facial diplegia with paresthesia,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93767009,Malignant neoplasm of cranial nerve,C1305982,Primary malignant neoplasm of cranial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1172692006,"X-linked keloid scarring, reduced joint mobility, increased optic cup-to-disc ratio syndrome",C5567520,"X-linked keloid scarring, reduced joint mobility, increased optic cup-to-disc ratio syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267598004,Cranial nerve disorder NOS,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,276379008,Disorder of cranial nerve,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,267709002,Cranial nerve disorders NOS,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,193104009,Cranial nerve disorder NOS,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,73013002,Cranial nerve disorder,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92122002,Benign neoplasm of glossopharyngeal nerve,C0686438,Benign neoplasm of glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94855005,Neoplasm of uncertain behavior of glossopharyngeal nerve,C0686439,Neoplasm of uncertain behavior of glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94725006,Neoplasm of uncertain behavior of vestibulocochlear nerve,C0686436,Neoplasm of uncertain behavior of vestibulocochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94156009,Metastatic malignant neoplasm of vestibulocochlear nerve,C0686437,Metastatic malignant neoplasm of vestibulocochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92451008,Benign neoplasm of trigeminal nerve,C0686423,Benign neoplasm of trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,782679002,Familial congenital palsy of trochlear nerve,C1850996,"fourth cranial nerve palsy, familial congenital",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95148002,Neoplasm of uncertain behavior of trigeminal nerve,C0686424,Neoplasm of uncertain behavior of trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,253239009,Sectorial hypoplasia of optic disc,C0338501,Sectorial hypoplasia of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94110001,Primary malignant neoplasm of trochlear nerve,C0686421,Primary malignant neoplasm of trochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,253238001,Partial hypoplasia of optic disc,C0338500,Partial hypoplasia of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94648005,Metastatic malignant neoplasm to trochlear nerve,C0686422,Metastatic malignant neoplasm to trochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,204073006,Septo-optic dysplasia,C0338503,Septo-Optic Dysplasia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,7611002,Septo-optic dysplasia sequence,C0338503,Septo-Optic Dysplasia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,770095003,Cranial nerve palsy due to diabetes mellitus,C4709216,Cranial nerve palsy due to diabetes mellitus,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95499004,Hypoplasia of the optic nerve,C0338502,Optic Nerve Hypoplasia,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95150005,Neoplasm of uncertain behavior of trochlear nerve,C0686420,Neoplasm of uncertain behavior of trochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,860884007,Idiopathic non-arteritic posterior ischemic optic neuropathy,C5395952,Idiopathic non-arteritic posterior ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230506000,Myelinated nerve fibers of optic disc,C0338505,Myelinated nerve fibers of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,715374003,Autosomal dominant optic atrophy plus syndrome,C3276549,"OPTIC ATROPHY WITH OR WITHOUT DEAFNESS, OPHTHALMOPLEGIA, MYOPATHY, ATAXIA, AND NEUROPATHY",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16026631000119103,Left Freys trigeminal nerve syndrome,C4543476,Left Freys trigeminal nerve syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,16026591000119103,Right Freys trigeminal nerve syndrome,C4543477,Right Freys trigeminal nerve syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,688131000119108,Schwannoma of nerve of face,C5192495,Schwannoma of nerve of face,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,128533009,Micropapilla,C1290608,Micropapilla,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,679701000119100,Retrobulbar optic neuritis of left eye,C2881212,Retrobulbar optic neuritis of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,679711000119102,Retrobulbar optic neuritis of right eye,C2881211,Retrobulbar optic neuritis of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,334651000119101,Ischemic optic neuropathy of right eye,C2881214,Ischemic optic neuropathy of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722990003,Congenital atrophy of optic nerve,C1836021,Congenital atrophy of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,340251000119108,Ischemic optic neuropathy of left eye,C2881215,Ischemic optic neuropathy of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230509007,Non-arteritic ischemic optic neuropathy,C0338507,Non-arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230508004,Arteritic ischemic optic neuropathy,C0338506,Arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,194043004,Optic atrophy secondary to retinal disease,C0338509,Optic atrophy secondary to retinal disease,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93657007,Primary malignant neoplasm of abducens nerve,C0686429,Primary malignant neoplasm of abducens nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,717336005,Autosomal dominant optic atrophy classic form,C0338508,Optic Atrophy 1,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,91959004,Benign neoplasm of abducens nerve,C0686427,Benign neoplasm of abducens nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94722009,Neoplasm of uncertain behavior of abducens nerve,C0686428,Neoplasm of uncertain behavior of abducens nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,720956003,Foix Chavany Marie syndrome,C2931412,Foix Chavany Marie syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94108003,Primary malignant neoplasm of trigeminal nerve,C0686425,Primary malignant neoplasm of trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94646009,Metastatic malignant neoplasm to trigeminal nerve,C0686426,Metastatic malignant neoplasm to trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230511003,Optic atrophy secondary to papilledema,C0338510,Optic atrophy secondary to papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94971009,Neoplasm of uncertain behavior of optic nerve,C0686413,Neoplasm of uncertain behavior of optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230513000,Avulsion of optic nerve,C0338512,Optic Nerve Avulsion,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94970005,Neoplasm of uncertain behavior of olfactory nerve,C0686410,Neoplasm of uncertain behavior of olfactory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1092321000119104,Disorder of right vestibular nerve,C4750195,Disorder of right vestibular nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94451009,Metastatic malignant neoplasm to olfactory nerve,C0686411,Metastatic malignant neoplasm to olfactory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15992711000119104,Bilateral neuroretinitis of eyes,C2074094,Bilateral neuroretinitis of eyes,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230514006,Radiation damage to optic nerve,C0338513,Radiation damage to optic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1089711000119103,Disorder of left vestibular nerve,C4750194,Disorder of left vestibular nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,15930381000119104,Edema of optic disc of bilateral eyes,C2033345,Edema of optic disc of bilateral eyes,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,788909008,Dissociative neurological symptom disorder co-occurrent with facial spasm,C5230208,Dissociative neurological symptom disorder co-occurrent with facial spasm,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,725139005,"Spastic paraplegia, optic atrophy, neuropathy syndrome",C1836010,"Spastic Paraplegia, Optic Atrophy, and Neuropathy",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1217207008,Congenital oculomotor nerve palsy,C5680054,Congenital oculomotor nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94450005,Metastatic malignant neoplasm to oculomotor nerve,C0686418,Metastatic malignant neoplasm to oculomotor nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92453006,Benign neoplasm of trochlear nerve,C0686419,Benign neoplasm of trochlear nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94969009,Neoplasm of uncertain behavior of oculomotor nerve,C0686416,Neoplasm of uncertain behavior of oculomotor nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,93929003,Primary malignant neoplasm of oculomotor nerve,C0686417,Primary malignant neoplasm of oculomotor nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92255002,Benign neoplasm of oculomotor nerve,C0686415,Benign neoplasm of oculomotor nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,314537004,Diabetic optic papillopathy,C1275499,Diabetic optic papillopathy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,720410001,Acro-oto-ocular syndrome,C1849661,Acrootoocular Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,349161000119106,Bilateral partial optic atrophy,C5192474,Bilateral partial optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,205440001,Wilderwanck's syndrome,C0265239,Wildervanck's syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,79665007,Wildervanck syndrome,C0265239,Wildervanck's syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,348131000119109,Partial optic atrophy of right eye,C5192476,Partial optic atrophy of right eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,348581000119100,Partial optic atrophy of left eye,C5192475,Partial optic atrophy of left eye,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,344271000119107,Bilateral primary optic atrophy,C2881230,Bilateral primary optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,472698002,Type II paratrigeminal syndrome,C3532256,Type II paratrigeminal syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,262961002,Avulsion of cranial nerve,C1305971,Avulsion of cranial nerve,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,472697007,Type I paratrigeminal syndrome,C3532255,Type I paratrigeminal syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,373661007,Optic disc structural anomaly,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,253237006,Congenital optic disc anomaly,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,204183007,Optic disc congenital anomalies,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,247203007,Congenital optic disc anomaly,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,60505005,Congenital anomaly of optic disc,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,247205000,Congenital optic disc anomaly,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,230534007,Trigeminal nerve compression,C1305972,Trigeminal nerve compression,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,445217002,Vestibulocochlear nerve palsy,C2919207,Vestibulocochlear nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,1149028005,Hypertrophic interstitial neuropathy of trigeminal nerve,C5546864,Hypertrophic interstitial neuropathy of trigeminal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,162240003,Weakness of face muscles,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,95666008,Weakness of face muscles,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,249932008,Lower facial weakness,C0427056,Lower facial weakness,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,734756006,Weakness of left facial muscle,C4543253,Weakness of left facial muscle,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,249933003,"Facial weakness, lower motor neurone",C0427057,"Facial weakness, lower motor neurone",possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,734757002,Weakness of right facial muscle,C4543254,Weakness of right facial muscle,possible,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,249934009,"Facial weakness, upper motor neurone",C0427058,"Facial weakness, upper motor neurone",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,249935005,Weak eye closure,C0427059,Weak eye closure,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,92256001,Benign neoplasm of olfactory nerve,C0686409,Benign neoplasm of olfactory nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,722432000,"Duane anomaly, myopathy, scoliosis syndrome",C4302550,"Duane anomaly, myopathy, scoliosis syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,723644002,Microvascular cranial nerve palsy,C4324681,Microvascular cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,94266005,Metastatic malignant neoplasm to cranial nerve,C0686408,Metastatic malignant neoplasm to cranial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,SNOMEDCT_US,247233000,Optic disc hemorrhage,C0474362,Optic disc hemorrhage,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030943,Optic neuritis meningococcal,C0152962,Meningococcal optic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10027278,Meningococcal optic neuritis,C0152962,Meningococcal optic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10009832,Cochlear nerve damage,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10022129,Injury to acoustic nerve,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10047409,VIIIth nerve injury,C0161409,Vestibulocochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10022190,Injury to facial nerve,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10047411,VIIth nerve injury,C0161408,Facial Nerve Injuries,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10068247,AAION,C2242711,Arteritic anterior ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10068251,Arteritic anterior ischemic optic neuropathy,C2242711,Arteritic anterior ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10068244,Arteritic anterior ischaemic optic neuropathy,C2242711,Arteritic anterior ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10047723,Vth nerve injury,C0161406,Trigeminal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10022363,Injury to trigeminal nerve,C0161406,Trigeminal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10023108,IVth nerve injury,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10022364,Injury to trochlear nerve,C0161405,Trochlear Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10011316,Cranial third nerve paresis,C1442863,Cranial third nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030076,Oculomotor paresis,C1442863,Cranial third nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10054202,IIIrd nerve paresis,C1442863,Cranial third nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10052885,Third nerve paresis,C1442863,Cranial third nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10052888,Pseudobulbar paralysis,C0033790,Pseudobulbar Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10037114,Pseudobulbar palsy,C0033790,Pseudobulbar Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10022206,Injury to hypoglossal nerve,C0161411,Hypoglossal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10048224,XIIth nerve injury,C0161411,Hypoglossal Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10086612,PEHO syndrome,C1850055,PEHO syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10067462,Millard-Gubler syndrome,C0271391,Millard-Gubler syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10062951,Leber's hereditary optic atrophy neuropathy,C0917796,"Optic Atrophy, Hereditary, Leber",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10004223,Bell's palsy,C0376175,Bell Palsy,narrow,,N,BELLP,AESI
+Bell's palsy,MDR,10080910,Facial nerve paralysis,C0376175,Bell Palsy,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10033559,Palsy Bells,C0376175,Bell Palsy,narrow,,N,BELLP,AESI
+Bell's palsy,MDR,10034074,Partial optic atrophy,C0155295,Partial optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030911,Optic atrophy associated with retinal dystrophies,C0155293,Optic atrophy associated with retinal dystrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10065373,Papillophlebitis,C1319186,Papillophlebitis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10057236,Post inflammatory optic atrophy,C0155292,Postinflammatory optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10036382,Postinflammatory optic atrophy,C0155292,Postinflammatory optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10036720,Primary optic atrophy,C0155291,Primary optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10019983,Herpes zoster ophthalmic,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10019987,Herpes zoster with ophthalmic complications,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10019984,Herpes zoster ophthalmicus,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030865,Ophthalmic herpes zoster,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030868,Ophthalmic zoster,C0019364,Herpes Zoster Ophthalmicus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10061323,Optic neuropathy,C3887709,Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030947,Optic neuropathy NOS,C3887709,Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10055947,Papilloedema associated with increased intracranial pressure,C0155288,Papilledema Associated with Increased Intracranial Pressure,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033705,Papilledema associated with increased intracranial pressure,C0155288,Papilledema Associated with Increased Intracranial Pressure,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10085457,Megalopapilla,C4302055,Megalopapilla,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10078338,Wolfram syndrome,C0043207,Wolfram Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10078339,DIDMOAD syndrome,C0043207,Wolfram Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10063095,Gradenigo's syndrome,C0018121,Gradenigo Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029247,Neuritis optic,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030944,Optic neuritis NOS,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030942,Optic neuritis,C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030946,"Optic neuritis, unspecified",C0029134,Optic Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10088099,Congenital trigeminal anaesthesia,C1852541,"Corneal hypesthesia, familial",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10088100,Congenital trigeminal anesthesia,C1852541,"Corneal hypesthesia, familial",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030918,Optic disc engorgement,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10089152,Optic disc swelling,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10013061,Disc oedema in ocular fundus,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033710,Papillitis optic,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033712,Papilloedema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10055401,Disc edema in ocular fundus,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10013058,Disc congestion in ocular fundus,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033707,"Papilledema, unspecified",C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033708,Papillitis,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030920,Optic disc inflammation,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033709,Papillitis NOS,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10055949,"Papilloedema, unspecified",C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030948,Optic papillitis,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033703,Papilledema,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030923,Optic discs blurred,C0030353,Papilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10053661,Oculomotor nerve disorder,C0271353,Third cranial nerve disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10053644,IIIrd nerve disorder,C0271353,Third cranial nerve disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030936,Optic nerve infarction,C0520730,Optic nerve infarction,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030910,Optic atrophy,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10003715,Atrophy optic nerve,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030912,"Optic atrophy, unspecified",C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10003714,Atrophy optic,C0029124,Optic Atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10019895,Hereditary optic atrophy,C0029125,"Optic Atrophies, Hereditary",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10051526,Tolosa-Hunt syndrome,C0040381,Tolosa-Hunt Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029244,Neuritis cranial,C0235024,Cranial neuritis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10030915,Optic disc atrophy,C1744705,Atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10043446,"Third or oculomotor nerve palsy, total",C0271371,Total Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10043445,"Third or oculomotor nerve palsy, partial",C0271370,Partial Third-Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10054201,IVth nerve paresis,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10017069,Fourth nerve paralysis,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10052886,Fourth nerve paresis,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10050047,Paresis of fourth cranial nerve,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10017070,Fourth or trochlear nerve palsy,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10023110,IVth nerve paralysis,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10044692,Trochlear nerve paralysis,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10023109,IVth nerve palsy,C0271375,Fourth cranial nerve paresis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10091360,Growth delay-alopecia-pseudoanodontia-optic atrophy syndrome,C0406723,"Growth retardation, Alopecia, Pseudoanodontia and Optic atrophy",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10091355,GAPO syndrome,C0406723,"Growth retardation, Alopecia, Pseudoanodontia and Optic atrophy",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10068097,Raymond-Cestan syndrome,C0271377,Raymond-Cestan syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10067567,Diabetic ophthalmoplegia,C0149942,Ophthalmoplegia due to diabetes mellitus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10069450,Hypoglossal nerve paralysis,C0585265,Hypoglossal Nerve Palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10036800,Progressive bulbar palsy,C0030442,Progressive bulbar palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10020991,Hypoglossal nerve disorder NOS,C0152181,Hypoglossal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10013311,Disorders of hypoglossal (12th) nerve,C0152181,Hypoglossal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10020992,Hypoglossal nerve disorders,C0152181,Hypoglossal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10061212,Hypoglossal nerve disorder,C0152181,Hypoglossal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10084093,Riboflavin transporter deficiency,C4551777,Brown-Vialetto-Van Laere syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10084089,Brown-Vialetto-Van Laere syndrome,C4551777,Brown-Vialetto-Van Laere syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10019985,Herpes zoster otitis externa,C0153031,Otitis externa caused by Herpes zoster,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033077,Otitis externa due to herpes zoster,C0153031,Otitis externa caused by Herpes zoster,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10044645,Trigeminal disorders,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10044649,Trigeminal nerve disorders,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10060890,Trigeminal nerve disorder,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10044647,Trigeminal nerve disorder NOS,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10044648,"Trigeminal nerve disorder, unspecified",C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10086511,Trigeminal neuropathy,C0152177,Trigeminal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10019981,Herpes zoster keratoconjunctivitis,C0153027,Herpes zoster keratoconjunctivitis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10057234,Post herpetic trigeminal neuralgia,C0153024,Post-herpetic trigeminal neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10036258,Post-herpetic trigeminal neuralgia,C0153024,Post-herpetic trigeminal neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10036378,Postherpetic trigeminal neuralgia,C0153024,Post-herpetic trigeminal neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10013348,Disorders of pneumogastric (10th) nerve,C0152179,Vagus Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10046967,Vagus nerve disorders,C0152179,Vagus Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10046966,Vagus nerve disorder NOS,C0152179,Vagus Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10061403,Vagus nerve disorder,C0152179,Vagus Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10019980,Herpes zoster iridocyclitis,C0153028,Herpes zoster iridocyclitis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10042922,Syphilitic retrobulbar neuritis,C0153172,Syphilitic retrobulbar neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10042897,Syphilitic acoustic neuritis,C0153173,Syphilitic acoustic neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10042918,Syphilitic optic atrophy,C0153171,Syphilitic optic atrophy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10044104,Total or complete internal ophthalmoplegia,C0152197,Total internal ophthalmoplegia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10056497,Glaucomatous cupping of optic disc,C0271342,Glaucomatous atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10018334,Glaucomatous atrophy (cupping) of optic disc,C0271342,Glaucomatous atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10057935,Glaucomatous optic disc atrophy,C0271342,Glaucomatous atrophy of optic disc,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10048507,Eighth nerve lesion (NOS),C0521793,Lesion of the acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10014320,Eighth cranial nerve lesion,C0521793,Lesion of the acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10014321,Eighth nerve lesion,C0521793,Lesion of the acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10014322,Eighth nerve lesion NOS,C0521793,Lesion of the acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10062177,VIIIth nerve lesion,C0521793,Lesion of the acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10047410,VIIIth nerve lesion NOS,C0521793,Lesion of the acoustic nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10085451,Benedikt's syndrome,C0455715,Benedict Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10085448,Weber's syndrome,C0455717,Weber Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10073939,"Idiopathic retinal vasculitis, aneurysms and neuroretinitis syndrome",C3665812,IRVAN syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10073929,IRVAN syndrome,C3665812,IRVAN syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10051270,Glossopharyngeal nerve paralysis,C5231192,Palsy of glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10051273,IXth nerve paralysis,C5231192,Palsy of glossopharyngeal nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10038955,Retro-bulbar neuritis,C0085582,Retrobulbar Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029249,Neuritis retrobulbar,C0085582,Retrobulbar Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10038962,Retrobulbar neuritis,C0085582,Retrobulbar Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030945,Optic neuritis retrobulbar,C0085582,Retrobulbar Neuritis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10063008,Hemifacial spasm,C0278152,Hemifacial Spasm,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10030916,Optic disc disorder NOS,C0751402,Optic Disk Disorders,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10061321,Optic disc disorder,C0751402,Optic Disk Disorders,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10063006,Facial spasm,C0278151,facial muscle spasm,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10032048,Other facial nerve disorders,C0029616,Other disorders of facial nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10053645,Optic nerve neoplasm,C0524802,Optic Nerve Neoplasms,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029221,Neural deafness,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10009833,Cochlear nerve deafness,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029178,Nerve deafness,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029222,Neural hearing loss,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10011890,Deafness nerve type,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10011889,Deafness nerve,C0155550,Neural hearing loss,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10064661,Vagus nerve paralysis,C5231189,Palsy of vagus nerve,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10016054,Facial cranial nerve disorders,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10024735,LMNL of VIIth nerve,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10016053,Facial nerve disorders,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10061457,Facial nerve disorder,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10016052,"Facial nerve disorder, unspecified",C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10016051,Facial nerve disorder NOS,C0015464,Facial Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10044245,Toxic optic neuropathy,C0155303,Toxic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029860,Nutritional optic neuropathy,C0155302,Nutritional optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10055745,Ischaemic optic neuropathy,C0155305,"Optic Neuropathy, Ischemic",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030925,Optic ischemic neuropathy,C0155305,"Optic Neuropathy, Ischemic",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10023041,Ischemic optic neuropathy,C0155305,"Optic Neuropathy, Ischemic",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030924,Optic ischaemic neuropathy,C0155305,"Optic Neuropathy, Ischemic",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10037141,Pseudopapilloedema,C0155300,Pseudopapilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10037140,Pseudopapilledema,C0155300,Pseudopapilledema,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10063491,Herpes zoster oticus,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10037834,Ramsay-Hunt syndrome,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10018141,Geniculate herpes zoster,C0017409,Herpes Zoster Oticus,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10018139,Geniculate ganglionitis,C0017407,Geniculate Ganglionitis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10033808,Paralysis facial,C0015469,Facial paralysis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10016060,Facial palsy,C0015469,Facial paralysis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10016062,Facial paralysis,C0015469,Facial paralysis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10073932,Herpes zoster keratitis,C1275687,Herpes zoster keratitis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10077496,Varicella keratitis,C1275687,Herpes zoster keratitis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10072042,Parinaud syndrome,C0152222,Parinaud Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10044652,Trigeminal neuralgia,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029227,Neuralgia trigeminal,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10043836,Tic doloreux,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10091795,Fothergill's disease,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10043837,Tic douloureux,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10011315,Cranial third nerve paralysis,C0028866,Oculomotor Nerve Paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10043444,Third nerve paralysis,C0028866,Oculomotor Nerve Paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10021282,IIIrd nerve palsy,C0028866,Oculomotor Nerve Paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10021283,IIIrd nerve paralysis,C0028866,Oculomotor Nerve Paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030074,Oculomotor nerve paralysis,C0028866,Oculomotor Nerve Paralysis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10042296,Subacute myeloopticoneuropathy,C0221059,Subacute myelo-optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10041225,SMON,C0221059,Subacute myelo-optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10058009,Subacute myelo-opticoneuropathy,C0221059,Subacute myelo-optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10027166,Melkersson-Rosenthal syndrome,C0025235,Melkersson-Rosenthal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10091753,Retinal astrocytic hamartoma,C0339554,Retinal astrocytoma,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10091785,Retinal astrocytoma,C0339554,Retinal astrocytoma,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10088042,Facial tic,C0338467,Facial tic disorder,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10088170,Mobius syndrome,C0221060,Mobius Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030069,Oculofacial paralysis,C0221060,Mobius Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10088169,Moebius syndrome,C0221060,Mobius Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10060701,Neuroretinitis,C0154874,Neuroretinitis,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10083861,ADCY5-related dyskinesia,C1847627,"Dyskinesia, Familial, with Facial Myokymia",possible,,N,BELLP,AESI
+Bell's palsy,MDR,10086154,Facial myokymia,C0270871,Facial Myokymia,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10068250,Anterior ischemic optic neuropathy,C0751711,Anterior Ischemic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10068243,Anterior ischaemic optic neuropathy,C0751711,Anterior Ischemic Optic Neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10022246,Injury to oculomotor nerve,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10021281,IIIrd nerve injury,C1321926,Oculomotor Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029322,Neuromyelitis optica,C0027873,Neuromyelitis Optica,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10052887,Neuro-optic myelitis,C0027873,Neuromyelitis Optica,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10012574,Devic's disease,C0027873,Neuromyelitis Optica,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10077875,Neuromyelitis optica spectrum disorder,C0027873,Neuromyelitis Optica,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10047319,Vernet's syndrome,C0270887,Jugular foramen syndrome,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10003788,Auditory nerve disorders,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10000521,Acoustic nerve disorder NOS,C0001163,Vestibulocochlear Nerve Diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10047408,VIIIth cranial nerve disorders,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10078794,Auditory nerve disorder,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10013292,Disorders of acoustic nerve,C0001163,Vestibulocochlear Nerve Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10018389,Glossopharyngeal nerve disorder NOS,C0751941,Glossopharyngeal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10018390,Glossopharyngeal nerve disorders,C0751941,Glossopharyngeal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10061185,Glossopharyngeal nerve disorder,C0751941,Glossopharyngeal Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10017065,Foster-Kennedy syndrome,C0152112,Foster-Kennedy Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10083269,Bosch-Boonstra-Schaaf optic atrophy syndrome,C3810363,"Optic atrophy, intellectual disability syndrome",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10056388,Olfactory nerve disorder,C0751937,Olfactory Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10013330,Disorders of olfactory (1st) nerve,C0751937,Olfactory Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030281,Olfactory nerve disorders,C0751937,Olfactory Nerve Disorder,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10059249,Gustatory sweating syndrome,C0038994,"Sweating, Gustatory",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10074054,Trigeminal neuritis,C0393785,Trigeminal nerve inflammation,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10065765,Cranial nerve infection,C1697749,Cranial Nerve Infection,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10059237,Auriculotemporal syndrome,C0162473,Auriculotemporal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10059248,Frey's syndrome,C0162473,Auriculotemporal Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10057424,Benign neoplasm of optic nerve,C0346327,Benign optic nerve tumor,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10049567,Miller Fisher syndrome,C0393799,Miller Fisher Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10076684,Fisher syndrome,C0393799,Miller Fisher Syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029323,Neuromyopathy,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029316,Neuromuscular disorder NOS,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029317,Neuromuscular disorders,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10028637,Myoneural disorders,C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10028638,"Myoneural disorders, unspecified",C0027868,Neuromuscular Diseases,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030938,Optic nerve injury,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030939,Optic nerve injury NOS,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10075452,Optic nerve damage,C0161398,Optic Nerve Injuries,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10073338,Optic glioma,C0346326,Optic Nerve Glioma,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030935,Optic nerve glioma,C0346326,Optic Nerve Glioma,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029271,"Neurofibromatosis, type 2 (acoustic neurofibromatosis)",C0027832,Neurofibromatosis 2,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10004250,Benign cranial nerve neoplasm NOS,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10011311,Cranial nerve neoplasm benign NOS,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10061095,Cranial nerve neoplasm benign,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10004318,Benign neoplasm of cranial nerves,C0004992,Benign neoplasm of cranial nerves,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10054874,Sphenopalatine neuralgia,C0037887,Sphenopalatine Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10054903,Sluder's neuralgia,C0037887,Sphenopalatine Neuralgia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10028186,Multiple cranial nerve palsies,C0154733,Multiple cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10011314,Cranial nerve palsies multiple,C0154733,Multiple cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10000150,Abnormal innervation syndrome of eyelid,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10064583,Marcus Gunn syndrome,C0266521,Marcus Gunn phenomenon,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10071641,Bell's phenomenon,C0278216,Bell's phenomenon,narrow,,N,BELLP,AESI
+Bell's palsy,MDR,10011304,Cranial nerve disorder NOS,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10048658,Cranial neuropathy NOS,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10061093,Cranial nerve disorder,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10045779,Unspecified disorder of cranial nerves,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10061096,Cranial neuropathy,C0010266,Cranial nerve diseases,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10067159,Septo-optic dysplasia,C0338503,Septo-Optic Dysplasia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10053146,de Morsier's syndrome,C0338503,Septo-Optic Dysplasia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10062942,Optic nerve hypoplasia,C0338502,Optic Nerve Hypoplasia,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10066120,Nonarteritic ischaemic optic neuropathy,C0338507,Non-arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10066114,Nonarteritic ischemic optic neuropathy,C0338507,Non-arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10066121,Arteritic ischaemic optic neuropathy,C0338506,Arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10066115,Arteritic ischemic optic neuropathy,C0338506,Arteritic ischemic optic neuropathy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10083277,Bilateral opercular syndrome,C2931412,Foix Chavany Marie syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10083275,Foix-Chavany-Marie syndrome,C2931412,Foix Chavany Marie syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10061911,Paresis cranial nerve,C0151311,Cranial nerve palsies,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10050039,Paralysis of cranial nerve NOS,C0151311,Cranial nerve palsies,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10061908,Cranial nerve paralysis,C0151311,Cranial nerve palsies,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10050355,Paresis cranial nerve NOS,C0151311,Cranial nerve palsies,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10086555,Cranial nerve palsy,C0151311,Cranial nerve palsies,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10029234,Neurilemmoma,C0027809,Neurilemmoma,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10029237,Neurilemoma,C0027809,Neurilemmoma,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10039667,Schwannoma,C0027809,Neurilemmoma,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10069402,Wildervanck syndrome,C0265239,Wildervanck's syndrome,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10010566,Congenital optic disc anomaly NOS,C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030914,"Optic disc anomaly, congenital NOS",C0266566,Optic disc structural anomaly,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10051271,Facial weakness,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10016044,Facial droop,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10082051,Facioplegia,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10051267,Facial paresis,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10051272,Facial muscle weakness,C0427055,Facial Paresis,possible,,N,BELLP,AESI
+Bell's palsy,MDR,10045472,UMNL of VIIth nerve,C0427058,"Facial weakness, upper motor neurone",exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10079491,Microvascular cranial nerve palsy,C4324681,Microvascular cranial nerve palsy,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10030919,Optic disc haemorrhage,C0474362,Optic disc hemorrhage,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10055311,Optic disc hemorrhage,C0474362,Optic disc hemorrhage,exclude,,N,BELLP,AESI
+Bell's palsy,MDR,10071850,Optic disc bleeding,C0474362,Optic disc hemorrhage,exclude,,N,BELLP,AESI
+Bell's palsy,ICPC,N91,Facial paralysis/Bells palsy,C0376175,Bell Palsy,narrow,,N,BELLP,AESI
+Bell's palsy,ICPC,N92,Trigeminus neuralgia,C0040997,Trigeminal Neuralgia,exclude,,N,BELLP,AESI

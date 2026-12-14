@@ -1,0 +1,162 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Gestational diabetes,ICD10CM,O99.810,Abnormal glucose complicating pregnancy,C2909710,Abnormal glucose complicating pregnancy,possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O99.815,Abnormal glucose complicating the puerperium,C2909712,Abnormal glucose complicating the puerperium,possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O99.814,Abnormal glucose complicating childbirth,C2909711,Abnormal glucose complicating childbirth,possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,R81,Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.43,Gestational diabetes mellitus in the puerperium,C2903685,Gestational diabetes mellitus in the puerperium,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.430,"Gestational diabetes mellitus in the puerperium, diet controlled",C2903686,"Gestational diabetes mellitus in the puerperium, diet controlled",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.424,"Gestational diabetes mellitus in childbirth, insulin controlled",C2903683,"Gestational diabetes mellitus in childbirth, insulin controlled",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.429,"Gestational diabetes mellitus in childbirth, unspecified control",C2903684,"Gestational diabetes mellitus in childbirth, unspecified control",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.42,Gestational diabetes mellitus in childbirth,C2903681,Gestational diabetes mellitus in childbirth,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O99.81,"Abnormal glucose complicating pregnancy, childbirth and the puerperium",C2909709,"Abnormal glucose complicating pregnancy, childbirth and the puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.420,"Gestational diabetes mellitus in childbirth, diet controlled",C2903682,"Gestational diabetes mellitus in childbirth, diet controlled",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.419,"Gestational diabetes mellitus in pregnancy, unspecified control",C2903680,"Gestational diabetes mellitus in pregnancy, unspecified control",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.425,"Gestational diabetes mellitus in childbirth, controlled by oral hypoglycemic drugs",C4269004,"Gestational diabetes mellitus in childbirth, controlled by oral hypoglycemic drugs",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.434,"Gestational diabetes mellitus in the puerperium, insulin controlled",C2903687,"Gestational diabetes mellitus in the puerperium, insulin controlled",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.439,"Gestational diabetes mellitus in the puerperium, unspecified control",C2903688,"Gestational diabetes mellitus in the puerperium, unspecified control",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.91,Unspecified diabetes mellitus in pregnancy,C0032969,Pregnancy in Diabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.919,"Unspecified diabetes mellitus in pregnancy, unspecified trimester",C0032969,Pregnancy in Diabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,E08-E13,Diabetes mellitus (E08-E13),C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O99.89,Oth diseases and conditions compl preg/chldbrth,C0495317,"Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O99.8,"Conditions in D00-D48, H00-H95, M00-N99, and Q00-Q99",C0495317,"Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,E74.9,"Disorder of carbohydrate metabolism, unspecified",C0149670,Disorder of carbohydrate metabolism,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.4,Diabetes mellitus arising in pregnancy,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.410,"Gestational diabetes mellitus in pregnancy, diet controlled",C2903678,"Gestational diabetes mellitus in pregnancy, diet controlled",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.414,"Gestational diabetes mellitus in pregnancy, insulin controlled",C2903679,"Gestational diabetes mellitus in pregnancy, insulin controlled",narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.41,Gestational diabetes mellitus in pregnancy,C2903677,Gestational diabetes mellitus in pregnancy,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,P70.0,Syndrome of infant of mother with gestational diabetes,C1455664,Syndrome of infant of mother with gestational diabetes,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,R73.9,"Hyperglycemia, unspecified",C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24,"Diabetes in pregnancy, childbirth, and the puerperium",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD10CM,O24.9,"Unsp diabetes in pregnancy, childbirth and the puerperium",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,791.5,Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.03,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, antepartum condition or complication",C0032969,Pregnancy in Diabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,250,Diabetes mellitus,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.81,"Abnormal glucose tolerance of mother, delivered, with or without mention of antepartum condition",C0156880,"Abnormal glucose tolerance of mother, delivered, with or without mention of antepartum condition",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.84,"Abnormal glucose tolerance of mother, postpartum condition or complication",C0156883,"Abnormal glucose tolerance of mother, postpartum",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.83,"Abnormal glucose tolerance of mother, antepartum condition or complication",C0156882,"Abnormal glucose tolerance of mother, antepartum",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.82,"Abnormal glucose tolerance of mother, delivered, with mention of postpartum complication",C0156881,"Abnormal glucose tolerance of mother, delivered, with mention of postpartum complication",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.04,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, postpartum condition or complication",C0341894,"Diabetes mellitus, postpartum",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.02,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with mention of postpartum complication",C0341896,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with mention of postpartum complication",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.01,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with or without mention of antepartum condition",C0341897,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with or without mention of antepartum condition",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.80,"Abnormal glucose tolerance of mother, unspecified as to episode of care or not applicable",C0156879,"Abnormal glucose tolerance of mother, unspecified as to episode of care or not applicable",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.8,"Abnormal glucose tolerance of mother, complicating pregnancy, childbirth, or the puerperium",C0156878,"Abnormal glucose tolerance in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.00,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, unspecified as to episode of care or not applicable",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICD9CM,648.0,"Diabetes mellitus complicating pregnancy, childbirth, or the puerperium",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,143080000,Glycated haemoglobin,C0017853,"Hemoglobin, Glycosylated",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,165678002,Glycated haemoglobin,C0017853,"Hemoglobin, Glycosylated",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,259689004,HbA1 - Glycated haemoglobin,C0017853,"Hemoglobin, Glycosylated",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,733829007,Glycated hemoglobin,C0017853,"Hemoglobin, Glycosylated",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,721151003,Maternal history of gestational diabetes,C4303558,Maternal history of gestational diabetes,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,472971004,Past pregnancy history of gestational diabetes mellitus,C2183115,History of gestational diabetes mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,1281000119104,History of gestational diabetes mellitus,C2183115,History of gestational diabetes mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,82260000,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class R",C0271670,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class R",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,82701004,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class FR",C0271671,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class FR",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,167519007,Sugars in urine,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,167268008,Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,207320006,[D]Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,144504009,Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,45154002,Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,158574007,[D]Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,31649001,Abnormal presence of glucose,C0017745,Abnormal presence of glucose,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,10753491000119101,Gestational diabetes mellitus in childbirth,C2903681,Gestational diabetes mellitus in childbirth,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,365657003,"Glucose concentration, dipstick - finding",C1287281,"Finding of glucose concentration, dipstick",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,325014006,Soluble insulin,C0021641,Insulin,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,412222002,Regular insulin,C0021641,Insulin,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,39487003,Insulin-containing product,C0021641,Insulin,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,67866001,Insulin,C0021641,Insulin,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,47200007,High risk pregnancy,C0242786,High-Risk Pregnancy,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,267467004,Diabetes mellitus,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,191044006,Diabetes mellitus,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,73211009,Diabetes mellitus,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,154671004,Diabetes mellitus,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,68256003,Glucose level above reference range,C0017747,Glucose level above reference range,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,40801000119106,Gestational diabetes mellitus complicating pregnancy,C4074798,Gestational diabetes mellitus complicating pregnancy,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,126877002,Disorder of glucose metabolism,C1257958,Glucose Metabolism Disorders,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,33601001,Glycosylated haemoglobin A,C0019018,Glycosylated hemoglobin A,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,103232008,Haemoglobin A1c,C0019018,Glycosylated hemoglobin A,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,200577009,"[X] Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium",C0495317,"Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,20957000,Disorder of carbohydrate metabolism,C0149670,Disorder of carbohydrate metabolism,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,11687002,Gestational diabetes mellitus,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,199232003,Gestational diabetes mellitus,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,237629002,Gestational diabetes mellitus,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,359964007,Maternal gestational diabetes mellitus,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,393568003,Gestational diabetes mellitus,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,762291006,Syndrome of infant of mother with gestational diabetes,C1455664,Syndrome of infant of mother with gestational diabetes,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,144187006,Blood glucose result,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,270004003,Blood glucose result,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,269864005,Blood glucose result,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,166910005,Blood glucose level,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,166913007,Blood glucose result,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,365812005,Blood glucose level - finding,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,144184004,Blood glucose level,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,365813000,Blood glucose result,C0428554,Finding of blood glucose level,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,47034004,Antidiabetic agent preparation,C0935929,Antidiabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,384953001,Antidiabetic agent,C0935929,Antidiabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,373245004,Antidiabetic agent,C0935929,Antidiabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,360254001,Antidiabetic agent,C0935929,Antidiabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,38206000,Fetal giant,C0015938,Fetal Macrosomia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,199228009,Diabetes mellitus in the pueperium - baby delivered during previous episode of care,C0341894,"Diabetes mellitus, postpartum",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,199226008,Diabetes mellitus in the puerperium - baby delivered during current episode of care,C0341896,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with mention of postpartum complication",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,199225007,Diabetes mellitus during pregnancy - baby delivered,C0341897,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with or without mention of antepartum condition",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,40791000119105,Postpartum gestational diabetes mellitus,C3839604,Postpartum gestational diabetes mellitus,possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,207289007,[D]Hyperglycaemia,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,154719004,Hyperglycaemia,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,390730002,[D]Hyperglycaemia,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,315299009,[D]Hyperglycaemia,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,237598005,Hyperglycemic disorder,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,207643008,"[X]Hyperglycaemia, unspecified",C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,80394007,Hyperglycemia,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,39763004,"Abnormal glucose tolerance in mother complicating pregnancy, childbirth AND/OR puerperium",C0156878,"Abnormal glucose tolerance in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,439051004,Dietary education for gestational diabetes,C2586163,Dietary education for gestational diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,4307007,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class F",C0271669,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class F",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,38063000,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class C",C0271667,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class C",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,33669002,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class D",C0271668,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class D",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,472699005,Uncontrolled gestational diabetes mellitus,C3532257,Uncontrolled gestational diabetes mellitus,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,75022004,Gestational diabetes mellitus class A1,C0271662,Gestational diabetes mellitus class A1,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,76751001,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,156138000,"Diabetes mellitus during pregnancy, childbirth and the puerperium",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,199223000,"Diabetes mellitus during pregnancy, childbirth and the puerperium",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,199234002,"Diabetes mellitus during pregnancy, childbirth or the puerperium NOS",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,82141001,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class A",C0271665,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class A",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,34818008,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class B",C0271666,"Pregestational diabetes mellitus AND/OR impaired glucose tolerance, modified White class B",exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,46894009,Gestational diabetes mellitus class A2,C0271663,Gestational diabetes mellitus class A2,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,388454007,Insulin lispro-containing product,C0293359,insulin lispro,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,412210000,Insulin lispro,C0293359,insulin lispro,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,SNOMEDCT_US,125703000,Insulin lispro,C0293359,insulin lispro,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10018473,Glycosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10042453,Sugar in urine,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10042455,Sugar urinary,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10068405,Glucosuria,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10018478,Glucose urine present,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10042456,Sugar urinary present,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10046678,Urine sugar positive,C0017979,Glycosuria,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012624,"Diabetes mellitus, antepartum",C0032969,Pregnancy in Diabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012598,Diabetes in pregnancy,C0032969,Pregnancy in Diabetics,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10052744,High risk pregnancy,C0242786,High-Risk Pregnancy,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10059673,High risk pregnancies,C0242786,High-Risk Pregnancy,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012614,Diabetes mellitus NOS,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012601,Diabetes mellitus,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012594,Diabetes,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10061023,Carbohydrate metabolism disorder,C0149670,Disorder of carbohydrate metabolism,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10018210,Gestational diabetes mellitus,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10018209,Gestational diabetes,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012606,Diabetes mellitus gestational,C0085207,Gestational Diabetes,narrow,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10000143,"Abnormal glucose tolerance of mother, with delivery",C0156880,"Abnormal glucose tolerance of mother, delivered, with or without mention of antepartum condition",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10000142,"Abnormal glucose tolerance of mother, postpartum",C0156883,"Abnormal glucose tolerance of mother, postpartum",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10000139,"Abnormal glucose tolerance of mother, antepartum",C0156882,"Abnormal glucose tolerance of mother, antepartum",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10000144,"Abnormal glucose tolerance of mother, with delivery, with mention of postpartum complication",C0156881,"Abnormal glucose tolerance of mother, delivered, with mention of postpartum complication",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10055189,Fetal macrosomia,C0015938,Fetal Macrosomia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10053700,Foetal macrosomia,C0015938,Fetal Macrosomia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012625,"Diabetes mellitus, postpartum",C0341894,"Diabetes mellitus, postpartum",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012618,"Diabetes mellitus of mother, with delivery, with mention of postpartum complication",C0341896,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with mention of postpartum complication",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012617,"Diabetes mellitus of mother, with delivery",C0341897,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, delivered, with or without mention of antepartum condition",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10020639,Hyperglycemia,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10020635,Hyperglycaemia,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10020637,Hyperglycaemia NOS,C0020456,Hyperglycemia,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10000141,"Abnormal glucose tolerance of mother, complicating pregnancy, childbirth, or the puerperium",C0156878,"Abnormal glucose tolerance in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10020638,Hyperglycaemic conditions NEC,C0851834,Hyperglycaemic conditions NEC,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012616,"Diabetes mellitus of mother, complicating pregnancy, childbirth, or the puerperium, unspecified as t",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012604,"Diabetes mellitus complicating pregnancy, childbirth, or the puerperium",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,MDR,10012615,"Diabetes mellitus of mother, comp pregnancy,childbirth, or the puerp, unspec as to eoc",C0341893,"Diabetes mellitus in mother complicating pregnancy, childbirth AND/OR puerperium",possible,,P,GESTDIAB,AESI
+Gestational diabetes,ICPC,W84,Pregancy high risk,C0242786,High-Risk Pregnancy,exclude,,P,GESTDIAB,AESI
+Gestational diabetes,ICPC,T90,Diabetes mellitus,C0011849,Diabetes Mellitus,exclude,,P,GESTDIAB,AESI

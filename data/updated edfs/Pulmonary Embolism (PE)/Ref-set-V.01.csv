@@ -1,0 +1,150 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Pulmonary embolism,ICD10CM,O88,Obstetric embolism,C0495292,obstetric; embolism,possible,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.99,Pulmonary embolism NOS,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26,Pulmonary embolism,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.02,Saddle embolus of pulmonary artery with acute cor pulmonale,C3264366,Saddle embolus of pulmonary artery with acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.92,Saddle embolus of pulmonary artery without acute cor pulmonale,C3264367,Saddle embolus of pulmonary artery without acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.93,Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale,C5140808,Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.90,Septic pulmonary embolism without acute cor pulmonale,C2882220,Septic pulmonary embolism without acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,O88.21,Obstetric (pulmonary) embolism NOS,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,O88.23,Puerperal (pulmonary) embolism NOS,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.0,Pulmonary embolism with acute cor pulmonale,C1396324,"embolism; pulmonary, with acute cor pulmonale",narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,O88.0,Obstetric air embolism,C0157541,Obstetric air embolism,exclude,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.94,Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale,C5189729,Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I27.24,Chronic thromboembolic pulmonary hypertension,C2363973,Chronic thromboembolic pulmonary hypertension,exclude,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.09,Other pulmonary embolism with acute cor pulmonale,C2882218,Other pulmonary embolism with acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.9,Pulmonary embolism without acute cor pulmonale,C2882219,Pulmonary embolism without acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I26.01,Septic pulmonary embolism with acute cor pulmonale,C2882217,Septic pulmonary embolism with acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,ICD10CM,T81.7,"Vascular complications following a procedure, NEC",C0496136,"Vascular complications following a procedure, not elsewhere classified",possible,,R,PE,AESI
+Pulmonary embolism,ICD10CM,I27.82,Chronic pulmonary embolism,C0856722,Chronic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,ICD10CM,O88.1,Amniotic fluid embolism,C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,ICD9CM,415.13,Saddle embolus of pulmonary artery,C3161091,Saddle embolus of pulmonary artery,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,673.2,Obstetrical blood-clot embolism,C0157552,Obstetrical blood clot embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,673.20,"Obstetrical blood-clot embolism, unspecified as to episode of care or not applicable",C0157552,Obstetrical blood clot embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,415.11,Iatrogenic pulmonary embolism and infarction,C2711829,Infarction of lung due to iatrogenic pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,415.1,Pulmonary embolism and infarction,C0034066,Pulmonary embolism with pulmonary infarction,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,673.11,"Amniotic fluid embolism, delivered, with or without mention of antepartum condition",C0157548,"Amniotic fluid embolism, delivered, with or without mention of antepartum condition",possible,,R,PE,AESI
+Pulmonary embolism,ICD9CM,673,Obstetrical pulmonary embolism,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,673.0,Obstetrical air embolism,C0157541,Obstetric air embolism,exclude,,R,PE,AESI
+Pulmonary embolism,ICD9CM,415.12,Septic pulmonary embolism,C1955781,Septic pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,415.19,Other pulmonary embolism and infarction,C0375267,Other pulmonary embolism and infarction,narrow,,R,PE,AESI
+Pulmonary embolism,ICD9CM,416.2,Chronic pulmonary embolism,C0856722,Chronic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,ICD9CM,673.1,Amniotic fluid embolism,C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,ICD9CM,673.10,"Amniotic fluid embolism, unspecified as to episode of care or not applicable",C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,155326007,Embolus - pulmonary,C0034074,Pulmonary Infarction,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,266292008,Embolus - pulmonary,C0034074,Pulmonary Infarction,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,194882001,Pulmonary embolism,C0034074,Pulmonary Infarction,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,64662007,Pulmonary infarction,C0034074,Pulmonary Infarction,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,233936003,Acute massive pulmonary embolism,C0340535,Acute massive pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,386280004,Pulmonary embolus care,C0150207,Pulmonary embolus care,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,233937007,Subacute massive pulmonary embolism,C0340536,Subacute massive pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,233938002,Pulmonary fat embolism,C0340537,Pulmonary fat embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,194883006,Postoperative pulmonary embolus,C0340533,Postoperative pulmonary embolus,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200312007,Obstetric pyaemic and septic pulmonary embolism NOS,C0157559,Obstetric pyemic and septic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200307006,Obstetric pyaemic and septic pulmonary embolism unspecified,C0157559,Obstetric pyemic and septic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200306002,Obstetric pyaemic and septic pulmonary embolism,C0157559,Obstetric pyemic and septic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,267284008,Obstetric pyemic and septic pulmonary embolism,C0157559,Obstetric pyemic and septic pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,233939005,Subacute pulmonary fat embolism,C0340538,Subacute pulmonary fat embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,233935004,Pulmonary thromboembolism,C0524702,Pulmonary Thromboembolisms,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,233940007,Pulmonary tumor embolism,C0340539,Pulmonary tumor embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,74315008,Pulmonary microemboli,C0520546,Pulmonary microemboli,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,175268008,Percutaneous embolectomy of pulmonary artery,C0456322,Percutaneous embolectomy of pulmonary artery,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,58123006,Failed attempted termination of pregnancy with pulmonary embolism,C0269587,Failed attempted termination of pregnancy with pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,328511000119109,Saddle embolus of pulmonary artery,C3161091,Saddle embolus of pulmonary artery,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,707414004,Acute pulmonary thromboembolism,C3873363,Acute pulmonary thromboembolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,60601008,Obstetrical blood clot embolism,C0157552,Obstetrical blood clot embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,441746000,Infarction of lung due to iatrogenic pulmonary embolism,C2711829,Infarction of lung due to iatrogenic pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200297003,Amniotic fluid pulmonary embolism with postnatal complication,C0342009,Amniotic fluid pulmonary embolism with postnatal complication,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200299000,Obstetric pulmonary thromboembolism,C1279439,Obstetric blood-clot pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200300008,Obstetric blood-clot pulmonary embolism unspecified,C1279439,Obstetric blood-clot pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200305003,Obstetric blood-clot pulmonary embolism NOS,C1279439,Obstetric blood-clot pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,83727005,Hemorrhagic pulmonary infarction,C0264928,Hemorrhagic pulmonary infarction,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,59282003,Pulmonary embolism,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,15964701000119109,Saddle embolus of pulmonary artery with acute cor pulmonale,C3264366,Saddle embolus of pulmonary artery with acute cor pulmonale,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200302000,Obstetric blood-clot pulmonary embolism - delivered with postnatal complication,C0342005,Obstetric blood-clot pulmonary embolism - delivered with postnatal complication,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,1001000119102,Pulmonary embolism with pulmonary infarction,C0034066,Pulmonary embolism with pulmonary infarction,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200303005,Obstetric blood-clot pulmonary embolism with antenatal complication,C0342004,Obstetric blood-clot pulmonary embolism with antenatal complication,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200301007,Obstetric blood-clot pulmonary embolism - delivered,C0342006,Obstetric blood-clot pulmonary embolism - delivered,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200294005,Amniotic fluid pulmonary embolism - delivered,C0157548,"Amniotic fluid embolism, delivered, with or without mention of antepartum condition",possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,706870000,Acute pulmonary embolism,C2882221,Acute pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,417113001,Suspected pulmonary embolism,C1563135,Suspected pulmonary embolism,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,237341004,Obstetric pulmonary embolism,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,156273009,Obstetric pulmonary embolism,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200284000,Obstetric pulmonary embolism,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200320009,Obstetric pulmonary embolism NOS,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200321008,"Obstetric pulmonary embolism NOS, unspecified",C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,50286006,Obstetrical pulmonary embolism,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200326003,Obstetric pulmonary embolism NOS,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,280964006,Pulmonary air embolism,C0349752,Pulmonary air embolism,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,438773007,Recurrent pulmonary embolism,C1735914,Recurrent pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,707412000,Chronic pulmonary thromboembolism,C3873396,Chronic pulmonary thromboembolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200286003,Obstetric air pulmonary embolism,C0157541,Obstetric air embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,15400003,Obstetrical air embolism,C0157541,Obstetric air embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200287007,Obstetric air pulmonary embolism unspecified,C0157541,Obstetric air embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200292009,Obstetric air pulmonary embolism NOS,C0157541,Obstetric air embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200304004,Obstetric blood-clot pulmonary embolism with postnatal complication,C0342003,Obstetric blood-clot pulmonary embolism with postnatal complication,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200290001,Obstetric air pulmonary embolism with antenatal complication,C0342015,Obstetric air pulmonary embolism with antenatal complication,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,301083005,Embolization of pulmonary artery,C0577775,Embolization of pulmonary artery,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200288002,Obstetric air pulmonary embolism - delivered,C0342017,Obstetric air pulmonary embolism - delivered,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,175262009,Open pulmonary embolectomy,C0397527,Open pulmonary embolectomy,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,233947005,Chronic thromboembolic pulmonary hypertension,C2363973,Chronic thromboembolic pulmonary hypertension,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,138783009,H/O: pulmonary embolus,C0455537,H/O: pulmonary embolus,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,161512007,H/O: pulmonary embolus,C0455537,H/O: pulmonary embolus,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,441557008,Septic pulmonary embolism,C1955781,Septic pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,609480009,Induced termination of pregnancy complicated by pulmonary embolism,C3662166,Induced termination of pregnancy complicated by pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,430801003,Family history of pulmonary embolism,C2317597,Family history of pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200295006,Amniotic fluid pulmonary embolism - delivered with postnatal complication,C0342011,Amniotic fluid pulmonary embolism - delivered with postnatal complication,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,723859005,Pulmonary embolism due to and following acute myocardial infarction,C4510129,Pulmonary embolism due to and following acute myocardial infarction,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200291002,Obstetric air pulmonary embolism with postnatal complication,C0342014,Obstetric air pulmonary embolism with postnatal complication,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,213220000,Postoperative deep vein thrombosis,C0589110,Postoperative deep vein thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,200296007,Amniotic fluid pulmonary embolism with antenatal complication,C0342010,Amniotic fluid pulmonary embolism with antenatal complication,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,175267003,Percutaneous transluminal embolization of pulmonary artery,C0472590,Percutaneous transluminal embolization of pulmonary artery,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,175263004,Open embolization of pulmonary artery,C0472591,Open embolization of pulmonary artery,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,57834008,Pulmonary artery thrombosis,C0151947,Pulmonary artery thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,133971000119108,Chronic pulmonary embolism,C0856722,Chronic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,713078005,Pulmonary embolism on long-term anticoagulation therapy,C4076489,Pulmonary embolism on long-term anticoagulation therapy,narrow,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,432201000124103,Infarction of lung due to embolus,C3494995,Infarction of lung due to embolus,possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,17263003,Amniotic fluid embolism,C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,860708004,Amniotic fluid embolus,C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,SNOMEDCT_US,703636009,Pulmonary oil microembolism,C2721578,Pulmonary oil microembolism,exclude,,R,PE,AESI
+Pulmonary embolism,MDR,10021760,Infarct pulmonary,C0034074,Pulmonary Infarction,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10037410,Pulmonary infarction,C0034074,Pulmonary Infarction,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10037409,Pulmonary infarct,C0034074,Pulmonary Infarction,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10000853,Acute massive pulmonary embolism,C0340535,Acute massive pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10037436,Pulmonary thromboembolism,C0524702,Pulmonary Thromboembolisms,,,R,PE,AESI
+Pulmonary embolism,MDR,10037421,Pulmonary microemboli,C0520546,Pulmonary microemboli,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10029914,Obstetrical blood-clot embolism,C0157552,Obstetrical blood clot embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10029917,"Obstetrical blood-clot embolism, unspecified as to episode of care",C0157552,Obstetrical blood clot embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10021182,Iatrogenic pulmonary embolism and infarction,C2711829,Infarction of lung due to iatrogenic pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10037459,Pulmonary venous thrombosis,C0392108,Pulmonary venous thrombosis,exclude,,R,PE,AESI
+Pulmonary embolism,MDR,10050071,Embolism lung,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10034191,PE,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10037380,Pulmonary embolus,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10014521,Embolism pulmonary,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10037377,Pulmonary embolism,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10014537,Embolus pulmonary,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10088860,Pulmonary artery embolism,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10082134,Lung embolism,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10037378,Pulmonary embolism and infarction,C0034066,Pulmonary embolism with pulmonary infarction,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10001976,"Amniotic fluid embolism, with delivery, with or without mention of antepartum condition",C0157548,"Amniotic fluid embolism, delivered, with or without mention of antepartum condition",possible,,R,PE,AESI
+Pulmonary embolism,MDR,10029925,Obstetrical pulmonary embolism,C0157540,Obstetric pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10066738,Recurrent pulmonary embolism,C1735914,Recurrent pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10029908,Obstetrical air embolism,C0157541,Obstetric air embolism,exclude,,R,PE,AESI
+Pulmonary embolism,MDR,10068740,CTEPH,C2363973,Chronic thromboembolic pulmonary hypertension,exclude,,R,PE,AESI
+Pulmonary embolism,MDR,10068739,Chronic thromboembolic pulmonary hypertension,C2363973,Chronic thromboembolic pulmonary hypertension,exclude,,R,PE,AESI
+Pulmonary embolism,MDR,10083093,Septic pulmonary embolism,C1955781,Septic pulmonary embolism,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10032438,Other pulmonary embolism and infarction,C0375267,Other pulmonary embolism and infarction,narrow,,R,PE,AESI
+Pulmonary embolism,MDR,10066881,Deep vein thrombosis postoperative,C0589110,Postoperative deep vein thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10037438,Pulmonary thrombosis NOS,C0151946,Pulmonary thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10037437,Pulmonary thrombosis,C0151946,Pulmonary thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10043635,Thrombosis pulmonary,C0151946,Pulmonary thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10043636,Thrombosis pulmonary artery,C0151947,Pulmonary artery thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10037340,Pulmonary artery thrombosis,C0151947,Pulmonary artery thrombosis,possible,,R,PE,AESI
+Pulmonary embolism,MDR,10009092,Chronic P.E.,C0856722,Chronic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,MDR,10009111,Chronic pulmonary embolism,C0856722,Chronic pulmonary embolism,exclude,,R,PE,AESI
+Pulmonary embolism,MDR,10001971,Amniotic fluid embolism,C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,MDR,10001974,"Amniotic fluid embolism, unspecified as to episode of care",C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,MDR,10014527,Embolus amniotic fluid,C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,MDR,10001977,Amniotic fluid embolus,C0013927,"Embolism, Amniotic Fluid",possible,,R,PE,AESI
+Pulmonary embolism,MDR,10069388,Pulmonary oil microembolism,C2721578,Pulmonary oil microembolism,exclude,,R,PE,AESI
+Pulmonary embolism,ICPC,K93,Pulmonary embolism,C0034065,Pulmonary Embolism,narrow,,R,PE,AESI

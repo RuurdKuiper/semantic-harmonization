@@ -45,6 +45,8 @@ exclusion_criteria: []</textarea>
           </section>
           <section id="classification" class="card">
             <div class="step-heading"><span class="step-number">04</span><div><h2>Classify candidates with Jev</h2><p>Assess ranked candidates against the complete EDF.</p></div></div>
+            <label>Classification model<select id="classification-model"><option value="paper">Paper validation — Jev 1.13.0 (inferred)</option><option value="latest">Latest stable — Jev 1.14.0</option></select></label>
+            <p class="hint">Early paper validation used jev-latest before the 1.14 release, indicating Jev 1.13.0. Later paper runs indicate 1.14.0. Versions are inferred from run dates; the resolved IDs were not saved. Latest stable checked on 25 November 2026.</p>
             <div class="form-grid"><label>Candidate ceiling<input id="candidate-cap" type="number" min="20" max="10000" step="20" value="10000" /></label><label>Consecutive batches without Narrow<input id="sparse-batches" type="number" min="1" max="100" value="10" /></label></div>
             <label class="check"><input id="possible-category" type="checkbox" /> Enable the Possible category</label>
             <p class="hint">Batches of 20; at least three batches before adaptive stopping. Completed batches are kept if a later request fails.</p>
@@ -53,6 +55,8 @@ exclusion_criteria: []</textarea>
           </section>
           <section id="review" class="card">
             <div class="step-heading"><span class="step-number">05</span><div><h2>Review uncertain decisions</h2><p>Ask GPT to reassess the lowest-confidence initial decisions.</p></div></div>
+            <label>Review model<select id="review-model"><option value="paper">Paper configuration — GPT-6 Luna</option><option value="latest">Latest Luna — GPT-6 Luna</option></select></label>
+            <p class="hint">GPT-6 Luna is still the newest Luna model as of 25 November 2026; both choices currently use gpt-6-luna with medium reasoning.</p>
             <div class="form-grid"><label>Confidence below<input id="confidence-threshold" type="number" min="0" max="1" step="0.05" value="0.7" /></label><label>Maximum decisions to review<input id="review-cap" type="number" min="1" max="300" value="300" /></label></div>
             <p class="hint">GPT confidence is self-reported and is not a calibrated probability of correctness.</p>
             <button id="run-review" disabled>Run GPT review</button><p id="review-status" aria-live="polite"></p>

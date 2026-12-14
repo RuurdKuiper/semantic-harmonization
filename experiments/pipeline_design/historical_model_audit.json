@@ -1,0 +1,223 @@
+{
+  "audited_on": "2026-11-25",
+  "release_date_jev_1_14": "2026-10-14",
+  "release_source": "https://docs.typesafe.ai/changelog",
+  "checkpoints": {
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/type_1_diabetes.json": {
+      "sha256": "256098a29d34227a66462ad701104fc67c4a41e4f6cbbef0bf7bc0769578771d",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/eczema_vaccinatum.json": {
+      "sha256": "eb18094acab5271782c1fa89effc7d315980fd67ebecfa115fb68f0eca8755aa",
+      "inferred_model": "jev-1.13.0",
+      "execution_date": "2026-10-08",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/guillain_barre.json": {
+      "sha256": "00f5799838828e14a3c419ecf355436757937f2e3bc8f4d86a7fcbb4c312866f",
+      "inferred_model": "jev-1.13.0",
+      "execution_date": "2026-10-08",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/acute_disseminated_encephalomyelitis.json": {
+      "sha256": "2c62bc7da517b9e6cc777566b15ba908e04446dc32cdeab9001f4599ea726604",
+      "inferred_model": "jev-1.13.0",
+      "execution_date": "2026-10-08",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/kidney_disease.json": {
+      "sha256": "5201157373b57aefcdd6ed95b030f7464341b34ddaa566473b220fcf4911e815",
+      "inferred_model": "jev-1.13.0",
+      "execution_date": "2026-10-08",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/erythema_multiforme.json": {
+      "sha256": "9df0ae2268e67e057d9aab13d3e35c2874c36ac2342fa269a43808638581998d",
+      "inferred_model": "jev-1.13.0",
+      "execution_date": "2026-10-08",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/myocarditis.json": {
+      "sha256": "0269640a28c37502bbd132d87bd5b66874dbb7947c030b5a870fc46357fb7682",
+      "inferred_model": "jev-1.13.0",
+      "execution_date": "2026-10-08",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/decisions/jev/acute_myocardial_infarction.json": {
+      "sha256": "a81832fca11e668b8b98edc7154114afe8bdd0b58f907b03d5ccb2c4e3e24011",
+      "inferred_model": "jev-1.13.0",
+      "execution_date": "2026-10-08",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/full/decisions/jev/wrist_fracture.json": {
+      "sha256": "b1c82c4178f23ee18a50977aaf620eb533cf354aa8f2e7083596032f2dcf3be4",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/full/decisions/jev/vascular_dementia.json": {
+      "sha256": "9b6687588da33348d6d624051cc97e29173220a479c125667d129cb0e7dd3f15",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/full/decisions/jev/myocardial_infarction.json": {
+      "sha256": "302dc4b89e5c5fda94a0da52bdd3af16e9c1aaebb3958aca296957e85a694f74",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/full/decisions/jev/hidradenitis_suppurativa.json": {
+      "sha256": "fe29453502817ca673681f662fcd6bba012a9446c7c35e7b086c07dbfdcccc78",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/full/decisions/jev/psoriasis.json": {
+      "sha256": "3865cd55611d10526f45024e25292fdbf842d32232183a5a0dbdd14b610fc9e5",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/full/decisions/jev/atopic_eczema.json": {
+      "sha256": "bc5fac0b42b43393b87a5e99b5df633ede3eeba36458dc491a9cd33cac75e151",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/full/decisions/jev/eosinophilic_esophagitis.json": {
+      "sha256": "b4a47574fe13ca97c8c86bb07df43ea488b0a218e721ee5dc5adbfe77bd9a11e",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/read/decisions/jev/wrist_fracture.json": {
+      "sha256": "023eb990e8e30676f5abd45b0fd00a4c5593623774f4c3f7272ad7ed35ef3f4a",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/read/decisions/jev/vascular_dementia.json": {
+      "sha256": "4b0fd15c73fdf9eaa2656d6b2b11c51c764670229858b908e880838bd12f696c",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/read/decisions/jev/myocardial_infarction.json": {
+      "sha256": "7373f291a011611cf966865178991aabebfdc316b482770c87abdd74b691319a",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/read/decisions/jev/hidradenitis_suppurativa.json": {
+      "sha256": "540932076bc1b4d26f05ce2bb648bde718ea4bd1da700d574fad6541a156f08d",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/read/decisions/jev/psoriasis.json": {
+      "sha256": "a4641c28fd9569e58c738f57fdd4e738a9d8944009620e7e69d21c085e2b8ceb",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/read/decisions/jev/atopic_eczema.json": {
+      "sha256": "fcc38e4f77fd4d453bc40a32c1c69665c2de444eab9780fc63a0c3c8abaca3e2",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/pipeline_design/20261008_cap10000/benchmark/read/decisions/jev/eosinophilic_esophagitis.json": {
+      "sha256": "86e2cd32c81a76c85d5defe79ceaa2348124638428fd85e6ad2c4056fe37d861",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.35/decisions/jev/eczema_vaccinatum.json": {
+      "sha256": "54d075ab00a1acd86c5df192f8fe378bc0aded88107952aabcef041038fb6964",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.35/decisions/jev/guillain_barre.json": {
+      "sha256": "5e2145d9b19431254e4d5e22983989de40f4c07ad2bfca5889ef96d2390f134c",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.35/decisions/jev/acute_disseminated_encephalomyelitis.json": {
+      "sha256": "e8741d337ea0b2863873d02eb474fa6d165e43b1edc2dd542602d3280f1e6cf9",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.35/decisions/jev/kidney_disease.json": {
+      "sha256": "e4736ec016c8d7e2fafbeffd7d0d32cbdc382145c5bcb8e685612f1ab5e563bd",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.35/decisions/jev/erythema_multiforme.json": {
+      "sha256": "87b3e65a8e897beb1c5b1872dca78a33e32cb10aa05737f531feed10e9beffd8",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.35/decisions/jev/myocarditis.json": {
+      "sha256": "18ca750d680ce60a5f75c584cc58ef90ef507181e089f285901a00c752d7ade0",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.35/decisions/jev/acute_myocardial_infarction.json": {
+      "sha256": "74273656568b0c0ba67d53fd78487461af7264749bdbb1f25f4552870f26befb",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.50/decisions/jev/eczema_vaccinatum.json": {
+      "sha256": "77a280eee45a934d771c32d34f0af92bd228f1e2f85a4bd89dd9c44d6a26ca7a",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.50/decisions/jev/guillain_barre.json": {
+      "sha256": "66e79a35e1f9d372e8123e5711bae99f8e2cd4ce03b0e68a384ffa6e79722e46",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.50/decisions/jev/acute_disseminated_encephalomyelitis.json": {
+      "sha256": "21619892dc91271db55775431ceb2c817ecc0f5844995a5aa53acfe67471b721",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.50/decisions/jev/kidney_disease.json": {
+      "sha256": "6a0fb1f282f6f5978431ae17ae1fd1ab27fd7bf5387c9ea689b2b5a7a0180e10",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.50/decisions/jev/erythema_multiforme.json": {
+      "sha256": "8f4d7a8d5797c7d9447d72e3ec38b2cf62be420bbd57d215fbca7bd818a8065f",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.50/decisions/jev/myocarditis.json": {
+      "sha256": "bb32a5d4ee77476a47c45a5e7ee9347e0a29aa26b676c47a943cc2985dd4eebf",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    },
+    "results/experiments/embedding_comparison/20261022/pipelines/openai_w0.50/decisions/jev/acute_myocardial_infarction.json": {
+      "sha256": "9e3515c41cb42e8dc48feb338652bf51206f17cf9fd7f01e32d0729603a70cc4",
+      "inferred_model": "jev-1.14.0",
+      "execution_date": "2026-10-22",
+      "basis": "Historical execution status and logs; provider response model ID not archived."
+    }
+  }
+}

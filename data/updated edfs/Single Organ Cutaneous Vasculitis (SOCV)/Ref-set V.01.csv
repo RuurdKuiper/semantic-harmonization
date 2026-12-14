@@ -1,0 +1,220 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+cutaneous small-vessel vasculitis,ICD10CM,D69.0,Allergic vasculitis,C0034152,Henoch-Schoenlein Purpura,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L95,"Vasculitis limited to skin, not elsewhere classified",C0494887,"Vasculitis limited to skin, not elsewhere classified",narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,Q82.5,Strawberry Nevus,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,I78.1,Araneus nevus,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,M31.8,Other specified necrotizing vasculopathies,C0343206,Hypocomplementemic urticarial vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,H35.06,Retinal vasculitis,C0152026,Retinal Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L95.0,Livedoid vasculitis,C0343081,Livedoid vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L98.9,"Disorder of the skin and subcutaneous tissue, unspecified",C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,H35.063,"Retinal vasculitis, bilateral",C2187265,Bilateral retinal vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,H35.062,"Retinal vasculitis, left eye",C2187266,Retinal vasculitis of left eye,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L95.9,"Vasculitis limited to the skin, unspecified",C0262988,Cutaneous Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L81.7,Angioma serpiginosum,C0263637,Angioma serpiginosum,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L95.1,Erythema elevatum diutinum,C0263398,Erythema elevatum diutinum,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L98.8,Other specified disorders of the skin and subcutaneous tissue,C0477529,Other specified disorders of skin and subcutaneous tissue,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,D89.1,Cryoglobulinemic vasculitis,C0340992,Cryoglobulinemic vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,I77.82,Antineutrophilic cytoplasmic antibody [ANCA] vasculitis,C2717865,Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,L95.8,Other vasculitis limited to the skin,C0477527,Other vasculitis limited to skin,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,M31.0,Hypersensitivity angiitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,M30.1,Polyarteritis with lung involvement [Churg-Strauss],C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD10CM,M31.9,"Necrotizing vasculopathy, unspecified",C0477597,Necrotising vasculopathy,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD9CM,287.0,Allergic purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD9CM,362.18,Retinal vasculitis,C0152026,Retinal Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD9CM,709.9,Unspecified disorder of skin and subcutaneous tissue,C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD9CM,446.20,"Hypersensitivity angiitis, unspecified",C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD9CM,446.2,Hypersensitivity angiitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,ICD9CM,709.1,Vascular disorders of skin,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,239946005,Postinfective immunoglobulin A vasculitis,C0343207,Postinfective immunoglobulin A vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,31912009,Anaphylactoid purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,191306005,Immunoglobulin A vasculitis,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,191308006,Allergic purpura NOS,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,246074004,Henoch-Sch?nlein purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,367437009,Autoimmune purpura (disorder),C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,154823001,Allergic purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,191305009,Allergic purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,21148002,Allergic purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,267565009,Allergic purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,239943002,Rheumatoid necrotizing vasculitis,C0343204,Rheumatoid necrotizing vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,83343001,Capillary hemangioma,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,254206003,Congenital vascular nevus,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,195382003,Angioma serpiginosum of skin,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,402867006,Capillary hemangioma,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,56975005,Strawberry nevus of skin,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,205560007,Congenital vascular naevus,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,1197658008,Spider telangiectasis of skin,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,155449008,Vascular spider,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,268462008,Naevus arachnoideus of skin,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,266324004,Vascular spider,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,11790000,Angioma serpiginosum of skin,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,155448000,Spider naevus,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,239945009,Urticarial vasculitis,C0343206,Hypocomplementemic urticarial vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,77628002,Retinal vasculitis,C0152026,Retinal Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,193367006,Retinal vasculitis NOS,C0152026,Retinal Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,840455002,Cutaneous vasculitis due to childhood type dermatomyositis,C5395340,Cutaneous vasculitis due to childhood type dermatomyositis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201299005,Livedoid vasculitis,C0343081,Livedoid vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238775002,Idiopathic livedo reticularis with summer ulceration,C0343081,Livedoid vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238762002,Idiopathic atrophic blanche,C0343081,Livedoid vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,46286007,Lymphocytic vasculitis of skin,C0262990,Lymphocytic vasculitis of skin,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201431008,Skin and subcutaneous tissue disease NOS,C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,267825004,Skin and subcutaneous tissue disease NOS,C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,156446006,Skin and subcutaneous tissue disease NOS,C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,80659006,Disorder of skin and/or subcutaneous tissue,C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,402664001,Localized cutaneous vasculitis,C1304416,Localized cutaneous vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,203783006,[X]Other specified necrotising vasculopathies,C0477586,Other specified necrotizing vasculopathies,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,403189002,Erythrocyanosis with nodules,C1274590,Erythrocyanosis with nodules,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,724598001,Vasculitis of medium sized vessel,C4510989,Vasculitis of medium sized vessel,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238773009,Idiopathic livedo reticularis,C0406507,Idiopathic livedo reticularis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,254757003,Extracellular cholesterosis,C2973528,Extracellular cholesterosis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,343801000119100,Bilateral retinal vasculitis,C2187265,Bilateral retinal vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,338031000119109,Retinal vasculitis of left eye,C2187266,Retinal vasculitis of left eye,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201430009,"[X]Vasculitis limited to skin, unspecified",C0262988,Cutaneous Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,53312001,Vasculitis of the skin,C0262988,Cutaneous Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201305007,"[X]Vasculitis limited to skin, unspecified",C0262988,Cutaneous Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,64832003,Neutrophilic vasculitis of skin,C0262989,Neutrophilic vasculitis of skin,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,49465005,Angioma serpiginosum,C0263637,Angioma serpiginosum,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,58144006,Benign cutaneous periarteritis nodosa,C0263399,Benign cutaneous periarteritis nodosa,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,58872001,Erythema elevatum diutinum,C0263398,Erythema elevatum diutinum,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201300002,Erythema elevatum diutinum,C0263398,Erythema elevatum diutinum,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,56231002,Purpura annularis telangiectodes of Majocchi,C0263394,Purpura annularis telangiectodes of Majocchi,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238776001,Idiopathic livedo reticularis with systemic involvement,C0282492,Sneddon Syndrome,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,716745004,Sneddon syndrome,C0282492,Sneddon Syndrome,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,427020007,Cerebral vasculitis,C0238051,Cerebral Angiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238787009,Secondary cutaneous vasculitis,C0406518,Secondary cutaneous vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238786000,Gougerot-Ruiter purpura,C0406517,Gougerot-Ruiter purpura,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238785001,Primary cutaneous vasculitis,C0406516,Primary cutaneous vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201426006,[X]Other specified disorders of the skin and subcutaneous tissue,C0477529,Other specified disorders of skin and subcutaneous tissue,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,78820005,Livedo racemosa,C0085642,Livedo Reticularis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238772004,Livedo reticularis,C0085642,Livedo Reticularis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,279990005,"Livedo reticularis, NOS",C0085642,Livedo Reticularis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201303000,Livedo reticularis,C0085642,Livedo Reticularis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,400054000,Rheumatoid arthritis with vasculitis,C0240903,Rheumatoid Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201786008,Rheumatoid vasculitis,C0240903,Rheumatoid Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,80172006,Rheumatoid vasculitis,C0240903,Rheumatoid Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,190815001,Cryoglobulinemic vasculitis,C0340992,Cryoglobulinemic vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,722191003,Antineutrophil cytoplasmic antibody positive vasculitis,C2717865,Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201424009,[X]Other vasculitis limited to the skin,C0477527,Other vasculitis limited to skin,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,60555002,Hypersensitivity angiitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,195352009,Hypersensitivity angiitis NOS,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,718217000,Cutaneous leukocytoclastic angiitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,195350001,Hypersensitivity angiitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,427213005,Autoimmune vasculitis,C1328843,Autoimmune vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,234495004,Secondary non-thrombocytopenic purpura,C0398652,Secondary non-thrombocytopenic purpura,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,82275008,Eosinophilic granulomatosis with polyangiitis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,195362002,Churg-Strauss vasculitis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,239925001,Polyarteritis nodosa with single organ involvement,C0343189,Polyarteritis nodosa with single organ involvement,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,238806009,Infantile acute hemorrhagic edema,C0473561,Infantile acute hemorrhagic edema,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,427356003,Eosinophilic vasculitis of skin,C1960450,Eosinophilic vasculitis of skin,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,402855009,Normocomplementemic urticarial vasculitis,C1274293,Normocomplementemic urticarial vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,234020005,Vasculitis caused by drug,C0340672,Vasculitis caused by drug,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,724601006,ANCA (anti neutrophil cytoplasmic antibody) associated vasculitis,C4511017,Vasculitis caused by antineutrophil cytoplasmic antibody,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,724599009,Small vessel vasculitis,C4023113,Small vessel vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,254778000,Congenital livedo reticularis,C0345419,Cutis marmorata telangiectatica congenita,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,254210000,Congenital livedo reticularis,C0345419,Cutis marmorata telangiectatica congenita,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,724597006,Vasculitis of large artery,C4025218,Vasculitis of large artery,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,870336006,Necrotizing cutaneous vasculitis due to childhood type dermatomyositis,C5396743,Necrotizing cutaneous vasculitis due to childhood type dermatomyositis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,11263005,Vascular disease of the skin,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,267820009,Vascular disorders of skin NOS,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,201306008,Vascular disorders of skin NOS,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,402416000,"Urticarial vasculitis with monoclonal IgM component, Schnitzler",C1304204,"Urticarial vasculitis with monoclonal IgM component, Schnitzler",narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,472974007,History of vasculitis,C3532492,History of vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,200929004,Nodular vasculitis,C0028258,Nodular vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,156363009,Nodular vasculitis,C0028258,Nodular vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,55275006,Nodular vasculitis,C0028258,Nodular vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,11791001,Necrotizing vasculitis,C1318520,Necrotizing vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,239926000,Cutaneous polyarteritis nodosa,C0343190,Cutaneous polyarteritis nodosa,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,402655006,Necrotizing cutaneous vasculitis,C1304407,Necrotizing cutaneous vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,402656007,Urticarial vasculitis,C1304408,Urticarial vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,31996006,Vasculitis,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,266325003,Angiitis,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,195375002,Vasculitis,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,393589007,Vasculitis,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,203794005,"[X]Necrotising vasculopathy, unspecified",C0477597,Necrotising vasculopathy,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,SNOMEDCT_US,195364001,"[X]Necrotising vasculopathy, unspecified",C0477597,Necrotising vasculopathy,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10001716,Allergic purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10037552,Purpura anaphylactoid,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10082959,IgA vasculitis,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10037551,Purpura allergic,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10002215,Anaphylactoid purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10037565,Purpura vascular allergic,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10002214,Anaphylactic vascular purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10002217,Anaphylactoid vascular purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10001735,Allergic vascular purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10082960,Immunoglobulin A-associated vasculitis,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10039658,Schoenlein-Henoch purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10019616,Henoch-Schonlein,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10019617,Henoch-Schonlein purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10019615,Henoch Shonlein purpura,C0034152,Henoch-Schoenlein Purpura,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10062803,Strawberry nevus,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10019404,Hemangioma simplex,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10062789,Capillary nevus,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10007197,Capillary naevus,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10042172,Strawberry naevus,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10042171,Strawberry mark,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10087485,Capillary hemangioma,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10055906,Haemangioma simplex,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10087487,Capillary haemangioma,C0206733,Strawberry nevus of skin,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10077462,Vascular spider,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10002462,Angioma spider,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10041520,Spider nevi,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10041521,Spider nevus,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10041516,Spider angioma,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10041519,Spider naevus,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10041518,Spider naevi,C0085666,Spider nevus,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047131,Vasculitis retinal,C0152026,Retinal Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10038905,Retinal vasculitis,C0152026,Retinal Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10024651,Livedoid vasculitis,C0343081,Livedoid vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10091331,Livedoid vasculopathy,C0343081,Livedoid vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10040785,Skin,C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10045825,Unspecified disorder of skin and subcutaneous tissue,C0178298,Skin and subcutaneous tissue disorders,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10040948,Skin vasculitides,C0262988,Cutaneous Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10040949,Skin vasculitis NOS,C0262988,Cutaneous Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10011686,Cutaneous vasculitis,C0262988,Cutaneous Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10086217,Angioma serpiginosum,C0263637,Angioma serpiginosum,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10050514,Erythema diutinum,C0263398,Erythema elevatum diutinum,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10056968,Erythema elevatum diutinum,C0263398,Erythema elevatum diutinum,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10052316,Majocchi's purpura,C0263394,Purpura annularis telangiectodes of Majocchi,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10053841,Sneddon's syndrome,C0282492,Sneddon Syndrome,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047119,Vasculitis cerebral,C0238051,Cerebral Angiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10024648,Livedo reticularis,C0085642,Livedo Reticularis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10048628,Rheumatoid vasculitis,C0240903,Rheumatoid Vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10075624,Cryoglobulinaemic vasculitis,C0340992,Cryoglobulinemic vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10075623,Cryoglobulinemic vasculitis,C0340992,Cryoglobulinemic vasculitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10086756,ANCA-associated vasculitis,C2717865,Anti-Neutrophil Cytoplasmic Antibody-Associated Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10085309,Cutaneous small vessel vasculitis,C4049638,Cutaneous Small Vessel Vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10001736,Allergic vasculitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10020752,Hypersensitivity angiitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10020753,"Hypersensitivity angiitis, unspecified",C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10020764,Hypersensitivity vasculitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047118,Vasculitis allergic,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10001710,Allergic cutaneous angiitis,C0151436,"Vasculitis, Leukocytoclastic, Cutaneous",narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10090809,Autoimmune vasculitis,C1328843,Autoimmune vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10089169,Immune-mediated vasculitis,C1328843,Autoimmune vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10001714,Allergic granulomatosis angiitis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10001693,Allergic angiitis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10009164,Churg Strauss syndrome,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10078117,Eosinophilic granulomatosis with polyangiitis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10001713,Allergic granulomatosis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10014957,Eosinophilic granulomatous vasculitis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10048594,Allergic granulomatous angiitis,C0008728,Eosinophilic granulomatosis with polyangiitis,exclude,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10062171,Vascular skin disorder,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047072,Vascular disorders of skin,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047109,Vascular skin condition NOS,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047043,Skin vascular abnormalities,C0162819,"Skin Diseases, Vascular",possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047127,Vasculitis nodular,C0028258,Nodular vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10029491,Nodular vasculitis,C0028258,Nodular vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10056222,Systemic necrotising vasculitis,C1318520,Necrotizing vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10028892,Necrotizing vasculitis,C1318520,Necrotizing vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047125,Vasculitis necrotizing,C1318520,Necrotizing vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10042951,Systemic necrotizing vasculitis,C1318520,Necrotizing vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047124,Vasculitis necrotising,C1318520,Necrotizing vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10056220,Necrotising vasculitis,C1318520,Necrotizing vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10090775,Cutaneous necrotizing vasculitis,C1304407,Necrotizing cutaneous vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10090771,Cutaneous necrotising vasculitis,C1304407,Necrotizing cutaneous vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10048820,Urticarial vasculitis,C1304408,Urticarial vasculitis,narrow,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047128,Vasculitis NOS,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047115,Vasculitis,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10002369,Angiitis,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10047112,Vasculitides,C0042384,Vasculitis,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10070924,Necrotizing vasculopathy,C0477597,Necrotising vasculopathy,possible,,V,VASCULITISSINGLEORG,AESI
+cutaneous small-vessel vasculitis,MDR,10070923,Necrotising vasculopathy,C0477597,Necrotising vasculopathy,possible,,V,VASCULITISSINGLEORG,AESI

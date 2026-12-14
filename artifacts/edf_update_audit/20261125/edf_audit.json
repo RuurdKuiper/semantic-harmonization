@@ -1,0 +1,1960 @@
+{
+  "date": "2026-11-25",
+  "scope": "Read-only content and reference inventory; no EDFs activated or converted. Latest selected by supplied V02 names, not file modification dates. Source completeness flags are not a clinical validation.",
+  "counts": {
+    "phenotypes": 27,
+    "updated_existing": 8,
+    "new": 19,
+    "with_reference": 21,
+    "without_reference": 6
+  },
+  "flags": {
+    "missing_ground_truth": [
+      "Any malignancy excluding malignant nonmelanoma neoplasm of skin",
+      "Autoimmune hepatitis",
+      "Major congenital anomaly of orofacial cleft",
+      "Severe Acute Liver Injury",
+      "Solid Organ or Hematopoietic Transplantation",
+      "Thrombocytopenia"
+    ],
+    "unlabeled_latest_reference_codes": {
+      "Fever": "MDR 10070594 — PFAPA syndrome",
+      "Pulmonary Embolism (PE)": "MDR 10037436 — Pulmonary thromboembolism"
+    },
+    "source_issues": {
+      "Leukemia": "V02 starts with referred_name rather than preferred_name.",
+      "Major congenital anomaly of orofacial cleft": "No preferred_name field; Etiology field blank.",
+      "Thrombocytopenia": "Candidate anchor codes section blank (optional field).",
+      "Solid Organ or Hematopoietic Transplantation": "Depends on study-defined immunosuppressant-drug proxy and time window not specified here.",
+      "Guillain barre syndrome (GBS)": "V02 YAML includes name and variable_role fields not accepted as-is by current load_edf schema.",
+      "Acute Heart Failure": "Possible and Exclude rules both mention pulmonary congestion/edema without explicit HF; clarify desired label."
+    }
+  },
+  "phenotypes": {
+    "ADEM": {
+      "docs": [
+        {
+          "name": "ADEM V.02.docx",
+          "chars": 3033,
+          "paragraphs": 37,
+          "sha": "7870d2f6659599eb0191359afb7fbfbba78eafd8be44725e1eae860f9aa75d3d",
+          "markers": []
+        },
+        {
+          "name": "Acute Disseminated Encephalomyelitis (ADEM), V.01.docx",
+          "chars": 3167,
+          "paragraphs": 28,
+          "sha": "b6bf57e4ec3779404d5a97d2fc3827f08c8a6316a460692b0956e5315f001733",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 839,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 513,
+            "exclude": 314,
+            "narrow": 12
+          },
+          "vocabularies": {
+            "ICD10CM": 74,
+            "ICD9CM": 57,
+            "SNOMEDCT_US": 473,
+            "MDR": 233,
+            "ICPC": 2
+          },
+          "unique_codes": 839,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "5e6cce0420d5d35e8446aa1f84b22123365052061481a85145ffefaa3a067c25"
+        },
+        {
+          "name": "Ref-set- V.02.csv",
+          "rows": 839,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 513,
+            "exclude": 314,
+            "narrow": 12
+          },
+          "vocabularies": {
+            "ICD10CM": 74,
+            "ICD9CM": 57,
+            "SNOMEDCT_US": 473,
+            "MDR": 233,
+            "ICPC": 2
+          },
+          "unique_codes": 839,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "72007fd07cda58320108610abbbf4ab9472641c839f5e2140a8d79a15c5d54ae"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/ADEM",
+      "latest_edf": "ADEM V.02.docx",
+      "latest_reference": "Ref-set- V.02.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 0,
+        "removed_pairs": 0,
+        "relabeled_shared_pairs": 2,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    },
+    "Acute Heart Failure": {
+      "docs": [
+        {
+          "name": "Heart Failure V.01.docx",
+          "chars": 5130,
+          "paragraphs": 52,
+          "sha": "273e526bb02baf858d22b858c223067cec7e9b724fd2fbcc1e3cae1d48ed2845",
+          "markers": []
+        },
+        {
+          "name": "Heart Failure V.02.docx",
+          "chars": 6710,
+          "paragraphs": 62,
+          "sha": "23355411008f08d95421edaee3d7ed67eb8db4332915fb284295ab93df4e4039",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 1252,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 405,
+            "exclude": 695,
+            "possible": 152
+          },
+          "vocabularies": {
+            "ICD10CM": 85,
+            "ICD9CM": 73,
+            "SNOMEDCT_US": 789,
+            "MDR": 303,
+            "ICPC": 2
+          },
+          "unique_codes": 1252,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "8e760aebd485ef8114a69548685bbd0c3fed8cc6faa4622326883da7f11a1d9c"
+        },
+        {
+          "name": "Ref-set-V.02.csv",
+          "rows": 777,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 374,
+            "exclude": 312,
+            "possible": 91
+          },
+          "vocabularies": {
+            "ICD10CM": 87,
+            "ICD9CM": 59,
+            "SNOMEDCT_US": 353,
+            "MDR": 276,
+            "ICPC": 2
+          },
+          "unique_codes": 777,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "9bb6460bd4e1bdb270800b804043dd9f3e1a9f2604356b8799265580534fc853"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Acute Heart Failure",
+      "latest_edf": "Heart Failure V.02.docx",
+      "latest_reference": "Ref-set-V.02.csv"
+    },
+    "Acute Myocardial Infarction ( AMI)": {
+      "docs": [
+        {
+          "name": "AMI V.01.docx",
+          "chars": 6249,
+          "paragraphs": 41,
+          "sha": "650e744123ef7565b870f70e22207a2498023f5b54d9ba7c6c4bb73028352f7d",
+          "markers": []
+        },
+        {
+          "name": "AMI V.02.docx",
+          "chars": 6946,
+          "paragraphs": 59,
+          "sha": "c1db01552a501f6e252d9e27792945ebc9f82833aab8649f8b7f49601e4ca728",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set-V.01.csv",
+          "rows": 370,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 188,
+            "narrow": 159,
+            "exclude": 23
+          },
+          "vocabularies": {
+            "ICD10CM": 29,
+            "ICD9CM": 44,
+            "SNOMEDCT_US": 190,
+            "MDR": 106,
+            "ICPC": 1
+          },
+          "unique_codes": 370,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "0ed6f96a3d3675bc6f41d001144591b88f9897008774b2891a5cc7beea0e11ff"
+        },
+        {
+          "name": "Ref-set-V0.2.csv",
+          "rows": 421,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 166,
+            "narrow": 231,
+            "exclude": 24
+          },
+          "vocabularies": {
+            "ICD10CM": 34,
+            "ICD9CM": 45,
+            "SNOMEDCT_US": 224,
+            "MDR": 117,
+            "ICPC": 1
+          },
+          "unique_codes": 421,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "ea10488dbe383aa4e3e657e6799b13ad52e32c47fbbcf2005cbf8ff05b9d85c7"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/Acute Myocardial Infarction ( AMI)",
+      "latest_edf": "AMI V.02.docx",
+      "latest_reference": "Ref-set-V0.2.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 51,
+        "removed_pairs": 0,
+        "relabeled_shared_pairs": 22,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    },
+    "Acute Myocarditis": {
+      "docs": [
+        {
+          "name": "Myocarditis, V.01.docx",
+          "chars": 1477,
+          "paragraphs": 31,
+          "sha": "3556516240288b6cf51a38a08eb8d8f2de9470b057cbb9263683af5ecfa2d147",
+          "markers": []
+        },
+        {
+          "name": "Myocarditis, V.02.docx",
+          "chars": 2668,
+          "paragraphs": 34,
+          "sha": "c9ead1483343459e37a188f11c75bc2af050cbec4cda2c89d1d24dbc2fbdbecb",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref set.csv",
+          "rows": 331,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 212,
+            "possible": 77,
+            "exclude": 42
+          },
+          "vocabularies": {
+            "ICD10CM": 66,
+            "ICD9CM": 25,
+            "SNOMEDCT_US": 161,
+            "MDR": 78,
+            "ICPC": 1
+          },
+          "unique_codes": 331,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "b05491b0d9af3a15bc37d504486290e4fbe6b02d6e074da371732be699046172"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/Acute Myocarditis",
+      "latest_edf": "Myocarditis, V.02.docx",
+      "latest_reference": "Ref set.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 23,
+        "removed_pairs": 0,
+        "relabeled_shared_pairs": 1,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    },
+    "Acute respiratory distress syndrome(ARDS)": {
+      "docs": [
+        {
+          "name": "ARDS V.01.docx",
+          "chars": 4789,
+          "paragraphs": 34,
+          "sha": "d10ad4e449eb1f45f02695de5522a75002ba3ee2319d705d50cb1d3a452f0f4f",
+          "markers": [
+            "Definition: Acute respiratory distress syndrome (ARDS) is an acute inflammatory lung injury characterized by diffuse alveolar injury, increased pulmonary permeability, pulmonary edema, and hypoxemia. Clinically, diagnosi"
+          ]
+        },
+        {
+          "name": "ARDS V.02.docx",
+          "chars": 3082,
+          "paragraphs": 35,
+          "sha": "05bf350637a613a4f553bf5fd4333e4df29928ec95767eb19a943e11794e5363",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Red-set V.02.csv",
+          "rows": 261,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 93,
+            "exclude": 126,
+            "narrow": 42
+          },
+          "vocabularies": {
+            "ICD10CM": 28,
+            "ICD9CM": 16,
+            "SNOMEDCT_US": 121,
+            "MDR": 96
+          },
+          "unique_codes": 261,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "affb2f5f53bc87316550ddb7cb326ef8594f416b43ef8bc80a0f67b4d7194f7e"
+        },
+        {
+          "name": "Ref-set- V.01.csv",
+          "rows": 260,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 86,
+            "exclude": 126,
+            "narrow": 48
+          },
+          "vocabularies": {
+            "ICD10CM": 28,
+            "ICD9CM": 15,
+            "SNOMEDCT_US": 121,
+            "MDR": 96
+          },
+          "unique_codes": 260,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "8bd9b29ebbd8609b5a0d78945a0df245531144eb4d597d1548193a6243bb9381"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Acute respiratory distress syndrome(ARDS)",
+      "latest_edf": "ARDS V.02.docx",
+      "latest_reference": "Red-set V.02.csv"
+    },
+    "Anaphylaxis": {
+      "docs": [
+        {
+          "name": "Anaphylaxis V.01.docx",
+          "chars": 2821,
+          "paragraphs": 57,
+          "sha": "c29590bf36f6c822770712f670e7d138c8df886f3318278667275702190bcc38",
+          "markers": []
+        },
+        {
+          "name": "Anaphylaxis V.02.docx",
+          "chars": 2614,
+          "paragraphs": 36,
+          "sha": "9e015867c46ab24dc2fb23e024043ba069c3932bd8aa937e4e1f1056b65150cb",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref- set V.01.csv",
+          "rows": 2410,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "exclude": 814,
+            "possible": 1392,
+            "narrow": 204
+          },
+          "vocabularies": {
+            "ICD10CM": 252,
+            "ICD9CM": 105,
+            "SNOMEDCT_US": 1330,
+            "MDR": 716,
+            "ICPC": 7
+          },
+          "unique_codes": 2410,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "319e725d88bc8cd03fba5ec734e058831f02cc2028911c59b905f4a9f8d8a7f5"
+        },
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 2411,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "exclude": 814,
+            "possible": 1392,
+            "narrow": 205
+          },
+          "vocabularies": {
+            "ICD10CM": 252,
+            "ICD9CM": 105,
+            "SNOMEDCT_US": 1331,
+            "MDR": 716,
+            "ICPC": 7
+          },
+          "unique_codes": 2411,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "e46d55f85ac88964944f12445f13cc1ffd20593b7dab41e0a32b2118b135d6c8"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Anaphylaxis",
+      "latest_edf": "Anaphylaxis V.02.docx",
+      "latest_reference": "Ref-set V.02.csv"
+    },
+    "Any malignancy excluding malignant nonmelanoma neoplasm of skin": {
+      "docs": [
+        {
+          "name": "Any malignancy V.01.docx",
+          "chars": 3795,
+          "paragraphs": 46,
+          "sha": "bc33e2552e8cbfc6d1993383339fe99cc8874cc57a3d7a41949ae9ee8b7af198",
+          "markers": []
+        }
+      ],
+      "refs": [],
+      "status": "new to project",
+      "folder": "data/updated edfs/Any malignancy excluding malignant nonmelanoma neoplasm of skin",
+      "latest_edf": "Any malignancy V.01.docx",
+      "latest_reference": null
+    },
+    "Autoimmune hepatitis": {
+      "docs": [
+        {
+          "name": "Autoimmune Hepatitis, V.01.docx",
+          "chars": 2057,
+          "paragraphs": 33,
+          "sha": "1e3850bb1583562c31124a16e193b87eef7dd00174d6269bbda10d67c2b97e12",
+          "markers": []
+        }
+      ],
+      "refs": [],
+      "status": "new to project",
+      "folder": "data/updated edfs/Autoimmune hepatitis",
+      "latest_edf": "Autoimmune Hepatitis, V.01.docx",
+      "latest_reference": null
+    },
+    "Bell's palsy": {
+      "docs": [
+        {
+          "name": "Bell's palsy V.02.docx",
+          "chars": 3549,
+          "paragraphs": 40,
+          "sha": "182028ee7bf11a49e0cad8525fce4c49d03da982587b4192ea766bef37ae97e8",
+          "markers": []
+        },
+        {
+          "name": "Bell's palsy case definition, V.01.docx",
+          "chars": 5541,
+          "paragraphs": 42,
+          "sha": "bd07a5ef8de5be51dca2f15da8b6dedf4a4a454e641efbc3093911ccf82c04dc",
+          "markers": []
+        },
+        {
+          "name": "NOTES Judit.docx",
+          "chars": 3835,
+          "paragraphs": 28,
+          "sha": "b55897d5a65dc42a1e8632f920490e6c4991eed1489dada64388f4bde7e720f2",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set-Bells palsy.csv",
+          "rows": 1137,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "exclude": 989,
+            "possible": 136,
+            "narrow": 12
+          },
+          "vocabularies": {
+            "ICD10CM": 89,
+            "ICD9CM": 63,
+            "SNOMEDCT_US": 695,
+            "MDR": 288,
+            "ICPC": 2
+          },
+          "unique_codes": 1137,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "4c24a018ef7abb0bd28b0217e04d4a33c17ac244b04d495629a182b1368ccc32"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Bell's palsy",
+      "latest_edf": "Bell's palsy V.02.docx",
+      "latest_reference": "Ref-set-Bells palsy.csv"
+    },
+    "Depressive disorder": {
+      "docs": [
+        {
+          "name": "Depressive disorder V.01.docx",
+          "chars": 4726,
+          "paragraphs": 45,
+          "sha": "38f191e23b3e4daf616ad41f8ca053543be56becc0c84467fde0173a63038d76",
+          "markers": []
+        },
+        {
+          "name": "Depressive disorder V.02.docx",
+          "chars": 3368,
+          "paragraphs": 70,
+          "sha": "65dc56afcc1cfe7b727dc3938b02b2894d87645edc8119d496326aed56ee98af",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 704,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "exclude": 46,
+            "possible": 150,
+            "narrow": 508
+          },
+          "vocabularies": {
+            "ICD10CM": 78,
+            "ICD9CM": 42,
+            "SNOMEDCT_US": 432,
+            "MDR": 151,
+            "ICPC": 1
+          },
+          "unique_codes": 704,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "5c9f0bf85bdcb27f712cf859e7f1657cb7b087e38d9776d00c7d64c946f3e31c"
+        },
+        {
+          "name": "Ref-set- V.01.csv",
+          "rows": 703,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "exclude": 46,
+            "possible": 144,
+            "narrow": 513
+          },
+          "vocabularies": {
+            "ICD10CM": 78,
+            "ICD9CM": 42,
+            "SNOMEDCT_US": 431,
+            "MDR": 151,
+            "ICPC": 1
+          },
+          "unique_codes": 703,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "89e7686a124a68ac5debcd8c21e658383019c8810503226f4407e65718ef8777"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Depressive disorder",
+      "latest_edf": "Depressive disorder V.02.docx",
+      "latest_reference": "Ref-set V.02.csv"
+    },
+    "Eczema vaccinatum": {
+      "docs": [
+        {
+          "name": "Eczema vaccinatum V.01.docx",
+          "chars": 4149,
+          "paragraphs": 29,
+          "sha": "cc34ed4f905fc0d5e2e80661912d4c914809e320231395867e2963a5feddf2a7",
+          "markers": []
+        },
+        {
+          "name": "Eczema vaccinatum V.02.docx",
+          "chars": 3199,
+          "paragraphs": 34,
+          "sha": "a85b23cd01193456677b3dd3c829c6dc332a08eee2e6159a787bd832e72f51da",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref set.csv",
+          "rows": 36,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 20,
+            "exclude": 12,
+            "narrow": 4
+          },
+          "vocabularies": {
+            "ICD10CM": 2,
+            "ICD9CM": 2,
+            "SNOMEDCT_US": 20,
+            "MDR": 12
+          },
+          "unique_codes": 36,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "e4128b1703a992751f45f2457cf9dd393002a38b8134618d909a9d6020485dae"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/Eczema vaccinatum",
+      "latest_edf": "Eczema vaccinatum V.02.docx",
+      "latest_reference": "Ref set.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 0,
+        "removed_pairs": 0,
+        "relabeled_shared_pairs": 0,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    },
+    "Erythema Multiforme": {
+      "docs": [
+        {
+          "name": "Erythema Multiforme, V.01.docx",
+          "chars": 1561,
+          "paragraphs": 33,
+          "sha": "2fb9d141e480f363d9e551e60cbae50b2350ddf41eaf1f9dc5128ba12289de7c",
+          "markers": []
+        },
+        {
+          "name": "Erythema Multiforme, V.02.docx",
+          "chars": 2942,
+          "paragraphs": 43,
+          "sha": "090c5e5f9f26a011b33e4b076253b293f00d9ef6082f356bac3378584b69e40f",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set-V.01.csv",
+          "rows": 488,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 48,
+            "exclude": 422,
+            "possible": 18
+          },
+          "vocabularies": {
+            "ICD10CM": 51,
+            "ICD9CM": 25,
+            "SNOMEDCT_US": 265,
+            "MDR": 147
+          },
+          "unique_codes": 488,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "2c51a15e4e3f0684f8b9fb5fd6a8d293aca0c220f2879016f3158154e7015911"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/Erythema Multiforme",
+      "latest_edf": "Erythema Multiforme, V.02.docx",
+      "latest_reference": "Ref-set-V.01.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 0,
+        "removed_pairs": 0,
+        "relabeled_shared_pairs": 4,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    },
+    "Fever": {
+      "docs": [
+        {
+          "name": "Fever, V.01.docx",
+          "chars": 3720,
+          "paragraphs": 81,
+          "sha": "c4c536da3a2978859cce8fb0bc8f03e1d63a3d77f4f4af184f98ba25b389d555",
+          "markers": [
+            "  measurements are generally not available in structured diagnosis-code data."
+          ]
+        },
+        {
+          "name": "Fever. V.02.docx",
+          "chars": 2976,
+          "paragraphs": 65,
+          "sha": "7aa6af25523a2a5fe52627c89506b5a24b4a1f4920773884831ea6ca24fb86d1",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set-V.01.csv",
+          "rows": 390,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 82,
+            "narrow": 299,
+            "exclude": 8,
+            "": 1
+          },
+          "vocabularies": {
+            "ICD10CM": 26,
+            "ICD9CM": 21,
+            "SNOMEDCT_US": 243,
+            "MDR": 99,
+            "ICPC": 1
+          },
+          "unique_codes": 390,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "1d71a179b11c6512170d88497e003ab0262632afdae195af538880dd0884c757"
+        },
+        {
+          "name": "Ref-set-V.02.csv",
+          "rows": 424,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 105,
+            "narrow": 268,
+            "exclude": 50,
+            "": 1
+          },
+          "vocabularies": {
+            "ICD10CM": 31,
+            "ICD9CM": 24,
+            "SNOMEDCT_US": 255,
+            "MDR": 112,
+            "ICPC": 2
+          },
+          "unique_codes": 424,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "767646e40cf764dbc5e07f14dadbaf45310c48c7d2a9f7317cea424c56f93112"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Fever",
+      "latest_edf": "Fever. V.02.docx",
+      "latest_reference": "Ref-set-V.02.csv"
+    },
+    "Gestational diabetes": {
+      "docs": [
+        {
+          "name": "Gestational diabetes V.01.docx",
+          "chars": 6048,
+          "paragraphs": 45,
+          "sha": "d82de9311e339ba57422878c57b5a12b942bfebc185ba86545ff22483acb5b26",
+          "markers": []
+        },
+        {
+          "name": "Gestational diabetes V.02.docx",
+          "chars": 3674,
+          "paragraphs": 38,
+          "sha": "5b86a400342b8654f90d0a14e43a1bd57b1b8567bd9bd546b33f0a8ff483f34f",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 161,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 37,
+            "exclude": 96,
+            "narrow": 28
+          },
+          "vocabularies": {
+            "ICD10CM": 29,
+            "ICD9CM": 14,
+            "SNOMEDCT_US": 81,
+            "MDR": 35,
+            "ICPC": 2
+          },
+          "unique_codes": 161,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "f6b8e04f4916e98358109774428d22231749608b790bb456c7c81edb95af65f9"
+        },
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 166,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 36,
+            "exclude": 96,
+            "narrow": 34
+          },
+          "vocabularies": {
+            "ICD10CM": 31,
+            "ICD9CM": 14,
+            "SNOMEDCT_US": 82,
+            "MDR": 37,
+            "ICPC": 2
+          },
+          "unique_codes": 166,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "527c3ed8da65800a780430988c9ccf645f9ee5dd9ac5916697a0404622c16480"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Gestational diabetes",
+      "latest_edf": "Gestational diabetes V.02.docx",
+      "latest_reference": "Ref-set V.02.csv"
+    },
+    "Gout": {
+      "docs": [
+        {
+          "name": "Gout V.01.docx",
+          "chars": 3707,
+          "paragraphs": 70,
+          "sha": "d1c47c9e5966309b641d2e16068fc70e61b16c8d8e1d1e9ecad8a0dba18e8d57",
+          "markers": []
+        },
+        {
+          "name": "Gout V.02.docx",
+          "chars": 3120,
+          "paragraphs": 55,
+          "sha": "680c9f092655e1406ac5e6aa4b4153c43d64cd5320c398d787137ac09d52ab43",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 1009,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 863,
+            "exclude": 144,
+            "possible": 2
+          },
+          "vocabularies": {
+            "ICD10CM": 598,
+            "ICD9CM": 37,
+            "SNOMEDCT_US": 341,
+            "MDR": 32,
+            "ICPC": 1
+          },
+          "unique_codes": 1009,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "703aff57559c6d334037ea70efde62f8c22c2acf9669dbce27c2355ffe52e27e"
+        },
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 1011,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 865,
+            "exclude": 144,
+            "possible": 2
+          },
+          "vocabularies": {
+            "ICD10CM": 598,
+            "ICD9CM": 37,
+            "SNOMEDCT_US": 342,
+            "MDR": 33,
+            "ICPC": 1
+          },
+          "unique_codes": 1011,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "4b02c22d5039154731748c2337fce9951fff6022817842148cec8b213b72ecc0"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Gout",
+      "latest_edf": "Gout V.02.docx",
+      "latest_reference": "Ref-set V.02.csv"
+    },
+    "Guillain barre syndrome (GBS)": {
+      "docs": [
+        {
+          "name": "Guillain-Barré Syndrome, V.01.docx",
+          "chars": 1153,
+          "paragraphs": 19,
+          "sha": "2ca07db62cb19d25d46b248da22a72c95bceaa1692cf054326b65c115d50dcea",
+          "markers": []
+        },
+        {
+          "name": "Guillain-Barré Syndrome, V.02.docx",
+          "chars": 3449,
+          "paragraphs": 73,
+          "sha": "fd3c1861c9d492f10a670ca5faf74c9332764c07b45eb301605983a21cebb9ba",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref set.csv",
+          "rows": 73,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 31,
+            "exclude": 14,
+            "narrow": 28
+          },
+          "vocabularies": {
+            "ICD10CM": 4,
+            "ICD9CM": 4,
+            "SNOMEDCT_US": 42,
+            "MDR": 22,
+            "ICPC": 1
+          },
+          "unique_codes": 73,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "ec6072893459363cb919e22dc9db3c933c8f112ee31c47b841a97719fb4d38e5"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/Guillain barre syndrome (GBS)",
+      "latest_edf": "Guillain-Barré Syndrome, V.02.docx",
+      "latest_reference": "Ref set.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 0,
+        "removed_pairs": 0,
+        "relabeled_shared_pairs": 0,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    },
+    "Ischemic Stroke": {
+      "docs": [
+        {
+          "name": "Ischemic Stroke V.01.docx",
+          "chars": 5919,
+          "paragraphs": 75,
+          "sha": "25c2b8bce2129fd5361d7d15e8757829047097e140cec363ba3a6439f90d288f",
+          "markers": []
+        },
+        {
+          "name": "Ischemic Stroke V.02.docx",
+          "chars": 4727,
+          "paragraphs": 58,
+          "sha": "cf6c6346e8542addd7f34a02f144fea25b8ffdb88d75f81925ac946d319c344f",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 807,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 369,
+            "exclude": 158,
+            "possible": 280
+          },
+          "vocabularies": {
+            "ICD10CM": 218,
+            "ICD9CM": 45,
+            "SNOMEDCT_US": 358,
+            "MDR": 183,
+            "ICPC": 3
+          },
+          "unique_codes": 807,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "8b39bd03b42a5aaaa21bf663703866e35b5b8b896135adb7cbfc8b0499345ed7"
+        },
+        {
+          "name": "Ref-set-V.01.csv",
+          "rows": 730,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 298,
+            "exclude": 157,
+            "possible": 275
+          },
+          "vocabularies": {
+            "ICD10CM": 212,
+            "ICD9CM": 45,
+            "SNOMEDCT_US": 289,
+            "MDR": 181,
+            "ICPC": 3
+          },
+          "unique_codes": 730,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "347a18d84387fcc2cd0e7fa8a875ca4657d366e931f4965bca0c827898caadc4"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Ischemic Stroke",
+      "latest_edf": "Ischemic Stroke V.02.docx",
+      "latest_reference": "Ref-set V.02.csv"
+    },
+    "Kidney disease": {
+      "docs": [
+        {
+          "name": "Kidney Disease V.01.docx",
+          "chars": 6142,
+          "paragraphs": 39,
+          "sha": "aed817c51b72b0e282e9b0ec9667be51a4fc0c0274c9664738826f09b3af7e04",
+          "markers": []
+        },
+        {
+          "name": "Kidney disease V.02.docx",
+          "chars": 6736,
+          "paragraphs": 73,
+          "sha": "265cf8805faeac0e871e61ffa4426434ffb70a55b4bb68246303ccc9ced57a43",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 6070,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 3192,
+            "exclude": 193,
+            "possible": 2685
+          },
+          "vocabularies": {
+            "ICD10CM": 510,
+            "ICD9CM": 243,
+            "SNOMEDCT_US": 3866,
+            "MDR": 1443,
+            "ICPC": 8
+          },
+          "unique_codes": 6070,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "9a910c6e8e167b5148dc801c8835af0c656d8aa66f30a97057fcc5b55612c926"
+        },
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 4912,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 3484,
+            "possible": 1112,
+            "exclude": 316
+          },
+          "vocabularies": {
+            "ICD10CM": 612,
+            "ICD9CM": 272,
+            "SNOMEDCT_US": 2960,
+            "MDR": 1058,
+            "ICPC": 10
+          },
+          "unique_codes": 4912,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "19fdd151d5d165bf60bb08ef224b7eb26064b08140c17989543f15687a2b4e2d"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/Kidney disease",
+      "latest_edf": "Kidney disease V.02.docx",
+      "latest_reference": "Ref-set V.02.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 803,
+        "removed_pairs": 1961,
+        "relabeled_shared_pairs": 324,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    },
+    "Leukemia": {
+      "docs": [
+        {
+          "name": "Leukemia V.01.docx",
+          "chars": 5891,
+          "paragraphs": 73,
+          "sha": "788b2e35ca0dc02b7e62a760cb2f9765dd3d07e0ca901fe12a69993705f8695c",
+          "markers": []
+        },
+        {
+          "name": "Leukemia V.02.docx",
+          "chars": 4940,
+          "paragraphs": 63,
+          "sha": "0e655bdf848489859e7f6c36c27535d6a7a8536f397499cecedc9cedf5f931f8",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 1829,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 1366,
+            "exclude": 359,
+            "possible": 104
+          },
+          "vocabularies": {
+            "ICD10CM": 174,
+            "ICD9CM": 150,
+            "SNOMEDCT_US": 723,
+            "MDR": 781,
+            "ICPC": 1
+          },
+          "unique_codes": 1829,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "e63f976e8ee6de0620f226a11a3d1693a6b73b4a4661a23a9c52bc18695f9fc1"
+        },
+        {
+          "name": "Ref-set v.02.csv",
+          "rows": 1853,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 1371,
+            "exclude": 376,
+            "possible": 106
+          },
+          "vocabularies": {
+            "ICD10CM": 176,
+            "ICD9CM": 152,
+            "SNOMEDCT_US": 731,
+            "MDR": 793,
+            "ICPC": 1
+          },
+          "unique_codes": 1853,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "1e8089691106c23616a35b0a837dac5119c8e6e4b83ff913a8efd289855d8af4"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Leukemia",
+      "latest_edf": "Leukemia V.02.docx",
+      "latest_reference": "Ref-set v.02.csv"
+    },
+    "Major congenital anomaly of orofacial cleft": {
+      "docs": [
+        {
+          "name": "Orofacial cleft V.01.docx",
+          "chars": 3150,
+          "paragraphs": 44,
+          "sha": "326f30a5ba02d9220ae6e5f9cf3415471b1e7390d12a8286d9d14a2d2048f33b",
+          "markers": [
+            "Definition: Oral clefts are congenital structural anomalies involving a facial cleft or cleft of the lip and/or palate. This includes cleft palate, cleft lip, and combined cleft palate with cleft lip, including unilatera",
+            "Narrow definition: Diagnosis codes explicitly representing congenital facial cleft, cleft lip, cleft palate, or cleft palate with cleft lip, including unspecified, unilateral, bilateral, complete, and incomplete forms.",
+            "Morphology: Congenital cleft; may be unilateral or bilateral and complete or incomplete.",
+            "749.00–749.04 — Unspecified/unilateral/bilateral, complete/incomplete cleft palate ",
+            "749.10–749.14 — Unspecified/unilateral/bilateral, complete/incomplete cleft lip ",
+            "INCLUDE unspecified, unilateral, bilateral, complete, and incomplete forms. "
+          ]
+        }
+      ],
+      "refs": [],
+      "status": "new to project",
+      "folder": "data/updated edfs/Major congenital anomaly of orofacial cleft",
+      "latest_edf": "Orofacial cleft V.01.docx",
+      "latest_reference": null
+    },
+    "Pulmonary Embolism (PE)": {
+      "docs": [
+        {
+          "name": "PE V.01.docx",
+          "chars": 4508,
+          "paragraphs": 81,
+          "sha": "f2ea8ab8e6023d19f080bcbf07098fac0dc3c1674bbfe1ed3942282db722fa2a",
+          "markers": []
+        },
+        {
+          "name": "PE V.02.docx",
+          "chars": 3854,
+          "paragraphs": 77,
+          "sha": "7db26a5bcd8c50ee902831e8daf89eb39acc3fcfa03eba837a6302a450598c37",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set- V.02.csv",
+          "rows": 177,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 52,
+            "narrow": 92,
+            "exclude": 32,
+            "": 1
+          },
+          "vocabularies": {
+            "ICD10CM": 23,
+            "ICD9CM": 19,
+            "SNOMEDCT_US": 86,
+            "MDR": 48,
+            "ICPC": 1
+          },
+          "unique_codes": 177,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "3907714cea3a6eb6f798ade14cecbe4d2f194e80b25e40271681a3ce9afc07fd"
+        },
+        {
+          "name": "Ref-set-V.01.csv",
+          "rows": 149,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 36,
+            "narrow": 80,
+            "exclude": 32,
+            "": 1
+          },
+          "vocabularies": {
+            "ICD10CM": 19,
+            "ICD9CM": 13,
+            "SNOMEDCT_US": 76,
+            "MDR": 40,
+            "ICPC": 1
+          },
+          "unique_codes": 149,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "5b8d9aab83aaf06beee0f89cb2e2c5ee818d1373b99cc1a17a51e23ae24c907e"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Pulmonary Embolism (PE)",
+      "latest_edf": "PE V.02.docx",
+      "latest_reference": "Ref-set- V.02.csv"
+    },
+    "Respiratory tract infection (acute)": {
+      "docs": [
+        {
+          "name": "Acute respiratory tract infection V.01.docx",
+          "chars": 8843,
+          "paragraphs": 71,
+          "sha": "ba532b505e4678dd56d024bf9b15bdbe81508d36441a6f01381b5c5d69d23a5d",
+          "markers": []
+        },
+        {
+          "name": "Acute respiratory tract infection V.02.docx",
+          "chars": 7421,
+          "paragraphs": 113,
+          "sha": "4d584f834f11b16efca8cf73225b5103d3cfb105de142ed1f80064a26a99bbd8",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 2040,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 1382,
+            "exclude": 561,
+            "possible": 94,
+            "": 3
+          },
+          "vocabularies": {
+            "ICD10CM": 209,
+            "ICD9CM": 139,
+            "SNOMEDCT_US": 979,
+            "MDR": 703,
+            "ICPC": 10
+          },
+          "unique_codes": 2040,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "a78315ed7b2707da007f2d1de82873afc6e4d3e922364d93e70fa7be84337574"
+        },
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 2427,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 1710,
+            "possible": 140,
+            "exclude": 577
+          },
+          "vocabularies": {
+            "ICD10CM": 248,
+            "ICD9CM": 170,
+            "SNOMEDCT_US": 1192,
+            "MDR": 804,
+            "ICPC": 13
+          },
+          "unique_codes": 2427,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "78782b0b8acdba34fb9e0e88289bd785fcaacaeede747d0e084fef378e34a754"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Respiratory tract infection (acute)",
+      "latest_edf": "Acute respiratory tract infection V.02.docx",
+      "latest_reference": "Ref-set V.02.csv"
+    },
+    "Severe Acute Liver Injury": {
+      "docs": [
+        {
+          "name": "Severe Liver Injury V.01.docx",
+          "chars": 5047,
+          "paragraphs": 108,
+          "sha": "e276a91ec615305fbe33237ee714393d2e0adafe1ca1522082bed61802331c92",
+          "markers": [
+            "  criteria are generally not available in structured diagnosis/procedure"
+          ]
+        }
+      ],
+      "refs": [],
+      "status": "new to project",
+      "folder": "data/updated edfs/Severe Acute Liver Injury",
+      "latest_edf": "Severe Liver Injury V.01.docx",
+      "latest_reference": null
+    },
+    "Single Organ Cutaneous Vasculitis (SOCV)": {
+      "docs": [
+        {
+          "name": "SOCV V.02.docx",
+          "chars": 3518,
+          "paragraphs": 65,
+          "sha": "628dceade77336507eb3a3fa596f49fa84d7b287dc4617c98e10cac9a756a9b3",
+          "markers": []
+        },
+        {
+          "name": "SOCV. V.01.docx",
+          "chars": 4918,
+          "paragraphs": 62,
+          "sha": "9180f804ecb871b63a7e2b117ebcc1800380a2d98dbc40c43286b7edaa53856e",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 219,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 77,
+            "narrow": 42,
+            "exclude": 100
+          },
+          "vocabularies": {
+            "ICD10CM": 20,
+            "ICD9CM": 6,
+            "SNOMEDCT_US": 106,
+            "MDR": 87
+          },
+          "unique_codes": 219,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "1dd50688ae4fdc0fdcb72ecaf878b610cf3d26eb621cb9cf1116c0f4dc3eabe1"
+        },
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 219,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "possible": 79,
+            "narrow": 40,
+            "exclude": 100
+          },
+          "vocabularies": {
+            "ICD10CM": 20,
+            "ICD9CM": 6,
+            "SNOMEDCT_US": 106,
+            "MDR": 87
+          },
+          "unique_codes": 219,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "f84a9de172fff08b9198f84b950ed2f7d9a65a609c6c966a1ace35e18315cb04"
+        }
+      ],
+      "status": "new to project",
+      "folder": "data/updated edfs/Single Organ Cutaneous Vasculitis (SOCV)",
+      "latest_edf": "SOCV V.02.docx",
+      "latest_reference": "Ref-set V.02.csv"
+    },
+    "Solid Organ or Hematopoietic Transplantation": {
+      "docs": [
+        {
+          "name": "Solid Organ or Hematopoietic Transplantation V.01.docx",
+          "chars": 5895,
+          "paragraphs": 57,
+          "sha": "ca11d8b1f2e76510e85af9441e160c3e12db944b685ab03975dbd713a4188046",
+          "markers": []
+        }
+      ],
+      "refs": [],
+      "status": "new to project",
+      "folder": "data/updated edfs/Solid Organ or Hematopoietic Transplantation",
+      "latest_edf": "Solid Organ or Hematopoietic Transplantation V.01.docx",
+      "latest_reference": null
+    },
+    "Thrombocytopenia": {
+      "docs": [
+        {
+          "name": "Thrombocytopenia V.01.docx",
+          "chars": 3285,
+          "paragraphs": 30,
+          "sha": "409ae266f01b38aa9fdca4f2367d43fd43f177dd7a68c9fef2bca2d657ad08b1",
+          "markers": []
+        }
+      ],
+      "refs": [],
+      "status": "new to project",
+      "folder": "data/updated edfs/Thrombocytopenia",
+      "latest_edf": "Thrombocytopenia V.01.docx",
+      "latest_reference": null
+    },
+    "Type 1 Diabetes": {
+      "docs": [
+        {
+          "name": "T1DM V.01.docx",
+          "chars": 4422,
+          "paragraphs": 52,
+          "sha": "2c6d6768fa542c05cb11a9241f409c3da8026cd9356e4a3ab9166c143e1dcc02",
+          "markers": []
+        },
+        {
+          "name": "T1DM v.02.docx",
+          "chars": 3546,
+          "paragraphs": 48,
+          "sha": "90b8023d75b4f3bbcc846635d7cda972dca808887944b77ea69eda745e16ed0c",
+          "markers": []
+        }
+      ],
+      "refs": [
+        {
+          "name": "Ref-set V.01.csv",
+          "rows": 553,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 310,
+            "possible": 219,
+            "exclude": 24
+          },
+          "vocabularies": {
+            "ICD10CM": 140,
+            "ICD9CM": 38,
+            "SNOMEDCT_US": 282,
+            "MDR": 90,
+            "ICPC": 3
+          },
+          "unique_codes": 553,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "541c669bf8f8e8ae1ae5fe5e7f4dcec1ec7415668d0e9ccf0a068f6861d43956"
+        },
+        {
+          "name": "Ref-set V.02.csv",
+          "rows": 567,
+          "columns": [
+            "event_definition",
+            "coding_system",
+            "code",
+            "code_name",
+            "concept",
+            "concept_name",
+            "tags",
+            "origin",
+            "system",
+            "event_abbreviation",
+            "type"
+          ],
+          "tags": {
+            "narrow": 309,
+            "possible": 220,
+            "exclude": 38
+          },
+          "vocabularies": {
+            "ICD10CM": 140,
+            "ICD9CM": 39,
+            "SNOMEDCT_US": 295,
+            "MDR": 90,
+            "ICPC": 3
+          },
+          "unique_codes": 567,
+          "conflicts": 0,
+          "blank_keys": 0,
+          "invalid_tags": {},
+          "sha": "d6d87e0f9ad008097763484be3de9c95f0342ded592d1f001f7b61c15e70e6b8"
+        }
+      ],
+      "status": "updated existing phenotype",
+      "folder": "data/updated edfs/Type 1 Diabetes",
+      "latest_edf": "T1DM v.02.docx",
+      "latest_reference": "Ref-set V.02.csv",
+      "reference_changes_vs_active": {
+        "added_code_vocabulary_pairs": 14,
+        "removed_pairs": 0,
+        "relabeled_shared_pairs": 14,
+        "comparison": "Raw trimmed code/vocabulary keys and case-normalized labels; no terminology availability check."
+      }
+    }
+  }
+}

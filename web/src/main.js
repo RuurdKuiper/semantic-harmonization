@@ -58,7 +58,7 @@ function updateButtons() {
   $('run-evaluation').disabled = state.busy || !state.initial.length || !state.reference.length;
   for (const id of ['download-csv', 'download-json']) $(id).disabled = state.busy || !state.initial.length;
   $('cancel').hidden = !state.busy;
-  for (const control of document.querySelectorAll('#edf input, #edf select, #edf textarea, #terminologies input, #embedding-provider, #possible-category, #candidate-cap, #sparse-batches, #clear-cache, #confidence-threshold, #review-cap')) {
+  for (const control of document.querySelectorAll('#edf input, #edf select, #edf textarea, #terminologies input, #embedding-provider, #possible-category, #candidate-cap, #sparse-batches, #clear-cache, #confidence-threshold, #review-cap, #classification-model, #review-model')) {
     control.disabled = state.busy || (control.name === 'vocabulary' && state.pack && !state.pack.vocabularies.some(item => item.id === control.value));
   }
 }
@@ -141,7 +141,8 @@ async function postAPI(stage, payload, attempt = 0) {
 }
 async function callAPI(stage, candidates) {
   const stripped = candidates.map(({ code, vocabulary, description }) => ({ code, vocabulary, description }));
-  const payload = await postAPI(stage, { edf: edf(), candidates: stripped, use_possible_category: $('possible-category').checked });
+  const payload = await postAPI(stage, { edf: edf(), candidates: stripped, use_possible_category: $('possible-category').checked,
+    model_choice: $(stage === 'review' ? 'review-model' : 'classification-model').value });
   return { ...payload, decisions: validateDecisions(candidates, payload.decisions, $('possible-category').checked) };
 }
 
@@ -163,7 +164,7 @@ async function classify() {
     showProgress(`Classifying candidates ${state.initial.length + 1}–${state.initial.length + candidates.length}…`, state.initial.length / cap);
     const result = await callAPI('classify', candidates);
     state.initial.push(...result.decisions);
-    state.classifier = { provider: result.provider, model: result.model };
+    state.classifier = { provider: result.provider, model: result.model, model_choice: result.model_choice };
     emptyStreak = result.decisions.some(row => row.label === 'Narrow') ? 0 : emptyStreak + 1; batches++;
     $('classification-status').textContent = `Classified ${state.initial.length.toLocaleString()} of ${state.ranked.count.toLocaleString()} ranked candidates. Table shows up to 300; downloads include every decision.`;
     showDecisions(); updateButtons();
@@ -178,7 +179,7 @@ async function review() {
   const selected = selectReview(state.initial, numeric('confidence-threshold', 0, 1), Math.floor(numeric('review-cap', 1, 300)));
   if (!selected.length) throw Error('No initial decisions are below this confidence threshold.');
   // Retain successful review batches on retry, as long as the selection is unchanged.
-  const signature = JSON.stringify(selected.map(keyOf));
+  const signature = JSON.stringify([$('review-model').value, selected.map(keyOf)]);
   if (signature !== state.reviewSignature) state.reviewReplacements = [];
   state.reviewSignature = signature;
   const completed = new Set(state.reviewReplacements.map(keyOf));
@@ -186,7 +187,7 @@ async function review() {
   for (let offset = 0; offset < pending.length && !state.stopped; offset += 10) {
     showProgress(`GPT review: ${state.reviewReplacements.length} of ${selected.length} decisions…`, state.reviewReplacements.length / selected.length);
     const result = await callAPI('review', pending.slice(offset, offset + 10));
-    state.reviewer = { provider: result.provider, model: result.model };
+    state.reviewer = { provider: result.provider, model: result.model, model_choice: result.model_choice };
     state.reviewReplacements.push(...result.decisions);
     state.reviewed = mergeReview(state.initial, state.reviewReplacements);
     showDecisions();
@@ -246,6 +247,13 @@ for (const [id, name] of vocabularies) {
 $('edf-yaml').addEventListener('input', () => { invalidateRanking(); updateQueryPreview(); });
 $('embedding-provider').addEventListener('change', () => action(async () => { invalidateRanking(); await loadPack(); }));
 $('possible-category').addEventListener('change', resetDecisions);
+$('classification-model').addEventListener('change', resetDecisions);
+$('review-model').addEventListener('change', () => {
+  state.reviewed = []; state.reviewReplacements = []; state.reviewSignature = undefined;
+  state.reviewer = undefined; state.metrics = undefined;
+  $('review-status').textContent = ''; $('metrics').replaceChildren();
+  showDecisions(); updateButtons();
+});
 $('reviewed-only').addEventListener('change', showDecisions);
 $('clear-cache').addEventListener('click', () => action(async () => { await request('clear'); notice('Downloaded terminology data cleared. The MiniLM model uses a separate browser cache.'); }));
 $('run-retrieval').addEventListener('click', () => action(async () => {

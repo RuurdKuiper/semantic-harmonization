@@ -1,0 +1,391 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Fever,ICD10CM,T67.4,Heat exhaustion due to salt depletion,C0152144,Heat exhaustion due to salt depletion,possible,,O,FEVER,AESI
+Fever,ICD10CM,R56.00,Febrile convulsion NOS,C0149886,"Seizure, Febrile, Simple",narrow,,O,FEVER,AESI
+Fever,ICD10CM,A94,Arboviral fever NOS,C1401733,fever; arboviral,possible,,O,FEVER,AESI
+Fever,ICD10CM,T88.3,Malignant hyperthermia due to anesthesia,C0024591,Malignant hyperpyrexia due to anesthesia,possible,,O,FEVER,AESI
+Fever,ICD10CM,T67.01,Heat apoplexy,C0553719,fever; due to heat,exclude,,O,FEVER,AESI
+Fever,ICD10CM,R50.81,Fever presenting with conditions classified elsewhere,C2349670,Fever presenting with conditions classified elsewhere,narrow,,O,FEVER,AESI
+Fever,ICD10CM,R50.82,Postprocedural fever,C2349671,Postprocedural fever,narrow,,O,FEVER,AESI
+Fever,ICD10CM,R50.9,"Fever, unspecified",C0015970,Fever of Unknown Origin,narrow,,O,FEVER,AESI
+Fever,ICD10CM,R50,Fever of other and unknown origin,C2830447,Fever of other and unknown origin,narrow,,O,FEVER,AESI
+Fever,ICD10CM,R50.83,Postvaccination fever,C2349672,Post vaccination fever,narrow,,O,FEVER,AESI
+Fever,ICD10CM,R56.01,Complex febrile convulsions,C1719637,Complicated febrile seizure,narrow,,O,FEVER,AESI
+Fever,ICD10CM,A68.1,Tick-borne relapsing fever,C2893420,Relapsing fever due to any Borrelia species other than Borrelia recurrentis,narrow,,O,FEVER,AESI
+Fever,ICD10CM,L98.2,Febrile neutrophilic dermatosis [Sweet],C0085077,Sweet Syndrome,narrow,,O,FEVER,AESI
+Fever,ICD10CM,R56.0,Febrile convulsions,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,ICD10CM,A68,Relapsing fevers,C3714772,Recurrent fevers,narrow,,O,FEVER,AESI
+Fever,ICD10CM,T67.5,"Heat exhaustion, unspecified",C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,ICD10CM,M30.3,Mucocutaneous lymph node syndrome [Kawasaki],C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,ICD10CM,R50.84,Febrile nonhemolytic transfusion reaction,C1739123,Febrile nonhaemolytic transfusion reaction,narrow,,O,FEVER,AESI
+Fever,ICD10CM,A68.9,"Relapsing fever, unspecified",C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,ICD10CM,P81.9,Fever of newborn NOS,C0235839,Fever of the newborn,narrow,,O,FEVER,AESI
+Fever,ICD10CM,O86.4,Pyrexia of unknown origin following delivery,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,ICD10CM,R50.2,Drug induced fever,C1320835,Drug Fever,narrow,,O,FEVER,AESI
+Fever,ICD10CM,M04.1,Familial Mediterranean fever,C0031069,Familial Mediterranean Fever,possible,,O,FEVER,AESI
+Fever,ICD10CM,T67.3,"Heat exhaustion, anhydrotic",C0274288,Heat exhaustion co-occurrent and due to anhidrosis,possible,,O,FEVER,AESI
+Fever,ICD10CM,A48.4,Brazilian purpuric fever,C0275703,Brazilian purpuric fever,possible,,O,FEVER,AESI
+Fever,ICD10CM,P81.0,Environmental hyperthermia of newborn,C0270258,Environmentally-induced hyperthermia in newborn,exclude,,O,FEVER,AESI
+Fever,ICD9CM,078.2,Sweating fever,C0038992,Sweating fever,narrow,,O,FEVER,AESI
+Fever,ICD9CM,992.4,Heat exhaustion due to salt depletion,C0152144,Heat exhaustion due to salt depletion,possible,,O,FEVER,AESI
+Fever,ICD9CM,780.61,Fever presenting with conditions classified elsewhere,C2349670,Fever presenting with conditions classified elsewhere,narrow,,O,FEVER,AESI
+Fever,ICD9CM,780.62,Postprocedural fever,C2349671,Postprocedural fever,narrow,,O,FEVER,AESI
+Fever,ICD9CM,780.63,Postvaccination fever,C2349672,Post vaccination fever,narrow,,O,FEVER,AESI
+Fever,ICD9CM,780.6,Fever and other physiologic disturbances of temperature regulation,C2349675,Fever and other physiologic disturbances of temperature regulation,narrow,,O,FEVER,AESI
+Fever,ICD9CM,659.2,"Maternal pyrexia during labor, unspecified",C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,ICD9CM,780.31,"Febrile convulsions (simple), unspecified",C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,ICD9CM,780.32,Complex febrile convulsions,C0751057,"Seizure, Febrile, Complex",narrow,,O,FEVER,AESI
+Fever,ICD9CM,992.5,"Heat exhaustion, unspecified",C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,ICD9CM,446.1,Acute febrile mucocutaneous lymph node syndrome [MCLS],C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,ICD9CM,780.60,"Fever, unspecified",C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,ICD9CM,780.66,Febrile nonhemolytic transfusion reaction,C1739123,Febrile nonhaemolytic transfusion reaction,narrow,,O,FEVER,AESI
+Fever,ICD9CM,087.1,"Relapsing fever, tick-borne",C0035022,Tick-borne relapsing fever,narrow,,O,FEVER,AESI
+Fever,ICD9CM,087.9,"Relapsing fever, unspecified",C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,ICD9CM,087,Relapsing fever,C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,ICD9CM,672,Pyrexia of unknown origin during the puerperium,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,ICD9CM,672.0,Pyrexia of unknown origin during the puerperium,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,ICD9CM,995.86,Malignant hyperthermia,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,ICD9CM,277.31,Familial Mediterranean fever,C0031069,Familial Mediterranean Fever,possible,,O,FEVER,AESI
+Fever,ICD9CM,992.3,"Heat exhaustion, anhydrotic",C0274288,Heat exhaustion co-occurrent and due to anhidrosis,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248444008,Biphasic fever,C0424777,Biphasic fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,186694006,Sweating fever,C0038992,Sweating fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248445009,"Fever, diurnal variation",C0424778,"Fever, diurnal variation",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,403833009,TNF receptor-associated periodic fever syndrome (TRAPS),C1275126,TNF receptor-associated periodic fever syndrome (TRAPS),narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248442007,Quartan fever,C0424775,Quartan fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,230432008,Familial febrile convulsions,C0393708,Familial febrile convulsions,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248443002,Intermittent hepatic fever,C0424776,Intermittent hepatic fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248440004,Tertian fever,C0424773,Tertian fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279671006,Relapsing fever caused by Borrelia miyamotoi,C5817805,Relapsing fever caused by Borrelia miyamotoi,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248438009,Quotidien fever,C0424771,Quotidien fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279672004,Relapsing fever caused by Borrelia latyschewii,C5817806,Relapsing fever caused by Borrelia latyschewii,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,60025004,Transitory fever of newborn,C0270260,Transitory fever of newborn,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,24043009,Malignant catarrhal fever,C0276241,Malignant catarrhal fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248439001,Double quotidien fever,C0424772,Double quotidien fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,722892007,Fever due to infection,C4304689,Fever due to infection,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,76149006,Heat exhaustion due to salt depletion,C0152144,Heat exhaustion due to salt depletion,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,717231003,PFAPA syndrome,C4082167,"Periodic Fever, Aphthous Stomatitis, Pharyngitis, Adenitis Syndrome",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,304213008,Low grade pyrexia,C0239574,Low grade fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1187615007,TAFRO syndrome,C4552543,TAFRO syndrome,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,365977007,Pattern of fever - finding,C1287517,Pattern of fever - finding,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,240827003,Malayan filarial fever,C0344011,Malayan filarial fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,63993003,Remittent fever,C0239575,Remittent fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248446005,Reversed diurnal fever,C0424779,Reversed diurnal fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271755009,Gradual fall of fever,C0424766,Gradual fall of fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271751000,Continuous fever,C0424767,Continuous fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248434006,Falling phase of fever,C0424764,Falling phase of fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,432354000,Simple febrile seizure,C0149886,"Seizure, Febrile, Simple",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,77483002,Febrile urine,C0278037,Febrile urine,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271754008,Rapid fall of fever,C0424765,Rapid fall of fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271750004,Gradual rise of fever,C0424762,Gradual rise of fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248433000,Plateau phase of fever,C0424763,Plateau phase of fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1251401000,Classical type acute febrile neutrophilic dermatosis,C5768280,Classical type acute febrile neutrophilic dermatosis,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248432005,Rising phase of fever,C0424760,Rising phase of fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271749004,Acute rise of fever,C0424761,Acute rise of fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,713731001,Pyrexia of unknown origin co-occurrent with human immunodeficiency virus infection,C4075735,Pyrexia of unknown origin co-occurrent with human immunodeficiency virus infection,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,434101000124100,"Simple febrile seizure, non-refractory",C3536595,"Simple febrile seizure, non-refractory",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,433671000124100,"Complex febrile seizure, intractable",C3536630,"Complex febrile seizure, refractory",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,434091000124106,"Simple febrile seizure, intractable",C3536596,"Simple febrile seizure, refractory",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,430691009,Neurogenic hyperthermia,C2316873,Neurogenic hyperthermia,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,213026003,Malignant hyperthermia caused by anesthetic,C0024591,Malignant hyperpyrexia due to anesthesia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,405500008,Malignant hyperpyrexia due to anaesthesia,C0024591,Malignant hyperpyrexia due to anesthesia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,111738008,Hyperthermia of anaesthesia,C0024591,Malignant hyperpyrexia due to anesthesia,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,269435009,Malignant hyperpyrexia -anaest,C0024591,Malignant hyperpyrexia due to anesthesia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,157762007,Malignant hyperpyrexia -anaest,C0024591,Malignant hyperpyrexia due to anesthesia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,70226007,Heat pyrexia,C0553719,fever; due to heat,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,365989009,Phase of fever - finding,C1287526,Phase of fever - finding,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,123301002,Puerperal fever,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,2858002,Childbed fever,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,200282001,Puerperal pyrexia NOS,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,237348005,Puerperal pyrexia,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,14597000,Pyrexia of unknown origin during the puerperium,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,200283006,Puerperal pyrexia NOS,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248451004,Postpartum fever,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248435007,Prolonged fever,C0424768,Prolonged fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248436008,Slightly remittent fever,C0424769,Slightly remittent fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,269276002,"Heat stroke, unspecified",C0018843,Heat Stroke,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,52072009,Heat exhaustion,C0018843,Heat Stroke,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,212938002,"Heat stroke, unspecified",C0018843,Heat Stroke,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,704425001,Chronic fever,C0743971,Chronic fever,exclude,,O,FEVER,AESI
+Fever,SNOMEDCT_US,426000000,Fever greater than 100.4 Fahrenheit,C1959900,Fever greater than 100.4 Fahrenheit,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,427245000,Febrile leukopenia,C1960456,Febrile leukopenia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,308893005,Pyrexia postprocedure,C2349671,Postprocedural fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,130091000119103,Postprocedural fever,C2349671,Postprocedural fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206758001,[D]Fever of unknown origin,C0015970,Fever of Unknown Origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206764008,[D]Pyrexia of unknown origin NOS,C0015970,Fever of Unknown Origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,158162001,[D]Pyrexia of unknown origin,C0015970,Fever of Unknown Origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,7520000,Pyrexia of unknown origin,C0015970,Fever of Unknown Origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,722401001,Severe fever with thrombocytopenia syndrome,C4284413,Severe Fever with Thrombocytopenia Syndrome,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,123471000119103,Post vaccination fever,C2349672,Post vaccination fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,409702008,Hyperpyrexia,C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,158164000,Hyperpyrexia [D],C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206761000,[D]Hyperpyrexia NOS,C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,274235005,[D]Hyperpyrexia,C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,74863000,Fever 106 degrees F or over,C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,70612009,Hyperthermia in newborn,C0410943,Hyperthermia in newborn,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206546004,"Hyperthermia in newborn, unspecified",C0410943,Hyperthermia in newborn,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,268851000,"Hyperthermia in newborn, unspecified",C0410943,Hyperthermia in newborn,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,79958002,Grain fever,C0264471,Grain fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,9619006,Aseptic fever,C0231271,Aseptic fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,111950007,Factitious fever,C0231270,Factitious fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,426800001,Febrile granulocytopenia,C1960455,Febrile granulocytopenia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,84625002,Acute febrile neutrophilic dermatosis,C0085077,Sweet Syndrome,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,274640006,Fever with chills,C0085594,Fever with chills,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206760004,[D]Chills with fever,C0085594,Fever with chills,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,158163006,[D]Chills with fever,C0085594,Fever with chills,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,75125004,Chills and fever,C0085594,Fever with chills,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248454007,Endocrine hyperthermia,C0424788,Endocrine hyperthermia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248450003,Postoperative fever,C0424786,Postoperative fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248447001,Fever defervescence,C0424784,Fever defervescence,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248449003,Central fever,C0424785,Central fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,104273003,"Febrile agglutinins measurement, Brucella, Francisella, Murine typhus, Q fever, Rocky Mountain Spotted Fever, scrub typhus",C0523263,"Febrile agglutinins measurement, Brucella, Francisella, Murine typhus, Q fever, Rocky Mountain Spotted Fever, scrub typhus",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,416113008,Disorder characterized by fever,C0743841,Disorder characterized by fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,267340006,Maternal pyrexia in labor,C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,156196003,Maternal pyrexia in labor,C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,199704008,"Unspecified maternal pyrexia during labor, unspecified",C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,37141005,Maternal pyrexia during labor,C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,199707001,Unspecified maternal pyrexia during labor NOS,C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,199703002,"Maternal pyrexia during labor, unspecified",C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271752007,Staircase fever,C0424782,Staircase fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271753002,Irregular fever,C0424783,Irregular fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,783146009,NLRP12-associated hereditary periodic fever syndrome,C2673198,Familial Cold Autoinflammatory Syndrome 2,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,102496004,Spiking fever,C0424781,Spiking temperature,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1169366007,Menstrual cycle dependent periodic fever,C3553418,Menstrual cycle dependent periodic fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,42136008,Swinging fever,C0277800,Swinging fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,441604003,Myoclonus associated with fever,C2711743,Myoclonus associated with fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,735907005,Exertional heat stroke,C4544037,Exertional heat stroke (disorder),narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206733006,"[D]Convulsions, febrile",C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,269033007,Febrile convulsion,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,41497008,Febrile convulsion,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,140804007,Febrile convulsion,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,158139003,"[D]Convulsions, febrile",C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,323091004,Febrile convulsion,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,15908004,Spelters' fever,C0264454,Spelters' fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,179260008,Hyperthermia,C5232927,Hyperthermia,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1197782006,Hyperthermia,C5232927,Hyperthermia,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248452006,Hyperthermia,C5232927,Hyperthermia,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,43098002,Copper fever,C0264456,Copper fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,99631000119101,Febrile urinary tract infection,C3875265,Febrile urinary tract infection,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,435001000124103,Febrile transfusion reaction without hemolysis,C3661895,Febrile Non-Hemolytic Transfusion Reaction,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,74800004,Brass-founders' fever,C0264453,Brass-founders' fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,201136006,Alopecia febrilis,C0406466,Alopecia febrilis,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,433083002,Complex febrile seizure,C0751057,"Seizure, Febrile, Complex",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,402747005,Sweet's disease caused by drug,C1274194,Sweet's disease caused by drug,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279698005,Relapsing fever caused by Borrelia caucasica,C5817841,Relapsing fever caused by Borrelia caucasica,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1237338002,Exercise-induced malignant hyperthermia,C5700399,Exercise-induced malignant hyperthermia,exclude,,O,FEVER,AESI
+Fever,SNOMEDCT_US,54962007,AIDS with fever,C0276574,AIDS with fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,87769005,AIDS with pyrexia,C0276574,AIDS with fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206598002,Relapsing fever of Southwest U.S. AND/OR Mexico,C1279518,Relapsing fever of Southwest U.S. AND/OR Mexico,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,60589001,Relapsing fever of Southwest United States AND/OR Mexico,C1279518,Relapsing fever of Southwest U.S. AND/OR Mexico,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,23891001,Febrile proteinuria,C0232874,Febrile proteinuria,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279695008,Relapsing fever caused by Borrelia persica,C5817838,Relapsing fever caused by Borrelia persica,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,10151000132103,Viral fever,C1655732,Viral fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,58428007,"Febrile agglutinins panel typhoid O and H, paratyphoid A and B, Brucella and Proteus OX-19",C0201313,"Febrile agglutinins panel typhoid O and H, paratyphoid A and B, Brucella and Proteus OX-19",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,52715007,Pel Ebstein fever,C0221101,Pel Ebstein fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,784372002,Familial mesial temporal lobe epilepsy with febrile seizures,C5191318,Familial mesial temporal lobe epilepsy with febrile seizures,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,113054006,"Febrile agglutinins, quantitative",C0201315,"Febrile agglutinins, quantitative",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,7288006,"Febrile agglutinins, qualitative",C0201314,"Febrile agglutinins, qualitative",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1254886004,Acute febrile neutrophilic dermatosis of hand,C5768646,Acute febrile neutrophilic dermatosis of hand,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,698579002,Post diphtheria vaccination fever,C3697836,Post diphtheria vaccination fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,725413002,Febrile infection-related epilepsy syndrome,C4049262,Febrile infection related epilepsy syndrome,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,367181007,Cough with fever,C1277295,Cough with fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,366956000,Cough with fever,C1277295,Cough with fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,135883003,Cough with fever,C1277295,Cough with fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,31120005,Infection by Borrelia persica,C0275768,Relapsing fever of Asia and Africa,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,366946004,Feverish cold,C1277294,Feverish cold,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,135882008,Feverish cold,C1277294,Feverish cold,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,367171008,Feverish cold,C1277294,Feverish cold,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1078287008,Recurrent fever,C3714772,Recurrent fevers,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,212941006,"Heat exhaustion, unspecified",C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,95868006,Heat exhaustion,C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,269277006,Heat exhaustion,C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,241971009,Heat prostration NOS,C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,157726006,Heat exhaustion,C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,155444003,Kawasaki's disease,C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,195349001,Acute febrile mucocutaneous lymph node syndrome NOS,C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,75053002,Acute febrile mucocutaneous lymph node syndrome,C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,195348009,Kawasaki's disease,C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,52635002,Infection by Borrelia hispanica,C0275769,Relapsing fever of Iberian Peninsula and Northwest Africa,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,158161008,Pyrexia [D],C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,367493005,Increased body temperature,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,50177009,Body temperature above reference range,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,64882008,Fever,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,386661006,Fever,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206762007,[D]Fever NOS,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248425001,Febrile,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,274234009,[D]Pyrexia,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279691004,Relapsing fever caused by Borrelia parkeri,C5817831,Relapsing fever caused by Borrelia parkeri,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248426000,Pyrexia symptoms,C0424755,Fever symptoms (finding),narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248427009,Fever symptoms,C0424755,Fever symptoms (finding),narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,161850008,Temperature symptoms,C0424755,Fever symptoms (finding),narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,43626008,Infection by Borrelia duttonii,C0275770,Relapsing fever of Central and South Africa,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,10301003,Tick-borne relapsing fever,C0035022,Tick-borne relapsing fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,186821005,Tick-borne relapsing fever NOS,C0035022,Tick-borne relapsing fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,186822003,Relapsing fever NOS,C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,46107006,Recurrent fever,C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,187374004,"[X]Relapsing fever, unspecified",C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,186820006,Relapsing fever,C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,420079008,Recurrent fever,C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,74873003,Infection by Borrelia venezuelensis,C0275772,Relapsing fever of Central and South America,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,699688008,Genetic epilepsy with febrile seizures plus,C3502809,Generalized Epilepsy with Febrile Seizures Plus,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,719398004,Malignant hyperthermia with arthrogryposis and torticollis syndrome,C4304748,Malignant hyperthermia with arthrogryposis and torticollis syndrome,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,73301000,Febrile transfusion reaction,C0149993,Febrile transfusion reaction,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,95627000,Fever of newborn,C0235839,Fever of the newborn,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279687009,Relapsing fever caused by Borrelia hispanica,C5817827,Relapsing fever caused by Borrelia hispanica,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,361200005,Familial febrile urticaria,C0342612,Familial febrile urticaria,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,190924006,Familial febrile urticaria,C0342612,Familial febrile urticaria,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,403216007,Sweet's disease following infection,C1274612,Sweet's disease following infection,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279689007,Relapsing fever caused by Borrelia duttonii,C5817829,Relapsing fever caused by Borrelia duttonii,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,200279006,Puerperal pyrexia of unknown origin unspecified,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,267365008,Puerperal puo NOS,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,200278003,Puerperal pyrexia of unknown origin,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,200277008,Puerperal pyrexia of unknown origin,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,95908009,Drug fever,C1320835,Drug Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,405543000,Drug-induced hyperpyrexia,C1320835,Drug Fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1251367000,Acute febrile neutrophilic dermatosis due to neoplastic disease,C5768259,Acute febrile neutrophilic dermatosis due to neoplastic disease,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,409089005,Febrile neutropenia,C0746883,Febrile Neutropenia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,433681000124102,"Complex febrile seizure, non-intractable",C3536629,"Complex febrile seizure, non-refractory",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,18615009,Sunstroke,C0038819,Sunstroke,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,269423005,Sunstroke,C0038819,Sunstroke,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,157723003,Sunstroke,C0038819,Sunstroke,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,31803008,Polymer fume fever,C0238385,Polymer fume fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,200280009,Puerperal pyrexia of unknown origin - delivered with postnatal complication,C0405277,Puerperal pyrexia of unknown origin - delivered with postnatal complication,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,200281008,Puerperal pyrexia of unknown origin with postnatal complication,C0405276,Puerperal pyrexia of unknown origin with postnatal complication,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,58827009,Infection by Borrelia mazzottii,C0275777,"Relapsing fever of Southern U.S., Mexico, Central and South America",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,444451000124106,"Generalized epilepsy with febrile seizures plus, non-intractable",C3853172,"Generalized epilepsy with febrile seizures plus, non-refractory",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,698580004,Post tetanus vaccination fever,C3696934,Post tetanus vaccination fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,444441000124109,"Generalized epilepsy with febrile seizures plus, intractable",C3853173,"Generalized epilepsy with febrile seizures plus, refractory",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,248453001,Malignant hyperthermia,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,405501007,Malignant hyperthermia,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,12579009,Familial Mediterranean fever,C0031069,Familial Mediterranean Fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,735190001,Heat exhaustion co-occurrent and due to anhidrosis,C0274288,Heat exhaustion co-occurrent and due to anhidrosis,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,16209006,Anhidrotic heat exhaustion,C0274288,Heat exhaustion co-occurrent and due to anhidrosis,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,27578005,Infection by Borrelia caucasica,C0275773,Relapsing fever of the Caucasus,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,209516003,Relapsing fever of North Africa,C0275774,Relapsing fever of North Africa,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,71150007,Relapsing fever of North Africa,C0275774,Relapsing fever of North Africa,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,39002001,Infection by Borrelia parkeri,C0275775,Relapsing fever of Western United States,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,402860008,Febrile ulceronecrotic pityriasis lichenoides acuta,C1274297,Febrile Ulceronecrotic Mucha-Habermann disease,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,88808006,Infection by Borrelia latyschewii,C0275776,Relapsing fever of Iran and Central Asia,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,77957000,Intermittent fever,C0277799,Intermittent fever (finding),narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,233773006,Toxic inhalation-induced febrile illness,C0340204,Toxic inhalation-induced febrile illness,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,233774000,Humidifier fever,C0340205,Humidifier fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,698581000,Post pertussis vaccination fever,C3697296,Post pertussis vaccination fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1208726006,Fever-associated acute infantile liver failure syndrome,C5681094,Fever-associated acute infantile liver failure syndrome,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279680006,Relapsing fever caused by Borrelia venezuelensis,C5817816,Relapsing fever caused by Borrelia venezuelensis,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,240822009,Bancroftian filarial fever,C0344006,Bancroftian filarial fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279682003,Relapsing fever caused by Borrelia mazzottii,C5817818,Relapsing fever caused by Borrelia mazzottii,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,307200007,Recurrent febrile convulsion,C0585108,Recurrent febrile convulsion,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,119751000146104,Fever caused by SARS-CoV-2,C5397034,Fever caused by SARS-CoV-2,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,72163003,Metal fever,C0238276,Metal fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,449129007,Paraneoplastic fever,C3165180,Paraneoplastic fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,402790006,Hereditary periodic fever,C0751422,Hereditary Autoinflammatory Diseases,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,16025471000119107,Aneurysm of coronary artery due to and following acute febrile mucocutaneous lymph node syndrome,C4706729,Aneurysm of coronary artery due to and following acute febrile mucocutaneous lymph node syndrome,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,698578005,"Post diphtheria, tetanus and pertussis vaccination fever",C3697977,"Post diphtheria, tetanus and pertussis vaccination fever",narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,8554002,Brazilian purpuric fever,C0275703,Brazilian purpuric fever,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,186427002,Brazilian purpuric fever,C0275703,Brazilian purpuric fever,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,1279678000,Relapsing fever caused by Borrelia hermsii,C5817814,Relapsing fever caused by Borrelia hermsii,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,30571006,Environmentally-induced hyperthermia in newborn,C0270258,Environmentally-induced hyperthermia in newborn,exclude,,O,FEVER,AESI
+Fever,SNOMEDCT_US,206545000,Newborn environmental pyrexia,C0270258,Environmentally-induced hyperthermia in newborn,exclude,,O,FEVER,AESI
+Fever,SNOMEDCT_US,49513005,Dehydration fever in newborn,C0270257,Dehydration fever in newborn,narrow,,O,FEVER,AESI
+Fever,SNOMEDCT_US,139112009,Temperature symptom NOS,C0424747,Temperature symptoms,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,139106004,Temperature symptoms,C0424747,Temperature symptoms,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,161856002,Temperature symptom NOS,C0424747,Temperature symptoms,possible,,O,FEVER,AESI
+Fever,SNOMEDCT_US,271399003,Temperature symptoms,C0424747,Temperature symptoms,possible,,O,FEVER,AESI
+Fever,MDR,10042666,Sweating fever,C0038992,Sweating fever,narrow,,O,FEVER,AESI
+Fever,MDR,10067783,Tumor necrosis factor receptor-associated periodic syndrome,C1275126,TNF receptor-associated periodic fever syndrome (TRAPS),narrow,,O,FEVER,AESI
+Fever,MDR,10067774,Tumour necrosis factor receptor-associated periodic syndrome,C1275126,TNF receptor-associated periodic fever syndrome (TRAPS),narrow,,O,FEVER,AESI
+Fever,MDR,10019333,Heat exhaustion due to salt depletion,C0152144,Heat exhaustion due to salt depletion,possible,,O,FEVER,AESI
+Fever,MDR,10079681,Masked fever,C4523892,Masked fever,narrow,,O,FEVER,AESI
+Fever,MDR,10070596,"Syndrome of periodic fever, aphthous stomatitis, pharyngitis, cervical adenitis",C4082167,"Periodic Fever, Aphthous Stomatitis, Pharyngitis, Adenitis Syndrome",narrow,,O,FEVER,AESI
+Fever,MDR,10070594,PFAPA syndrome,C4082167,"Periodic Fever, Aphthous Stomatitis, Pharyngitis, Adenitis Syndrome",,,O,FEVER,AESI
+Fever,MDR,10082521,Low grade fever,C0239574,Low grade fever,narrow,,O,FEVER,AESI
+Fever,MDR,10081058,TAFRO syndrome,C4552543,TAFRO syndrome,possible,,O,FEVER,AESI
+Fever,MDR,10053213,Febrile bone marrow aplasia,C1095923,Febrile bone marrow aplasia,narrow,,O,FEVER,AESI
+Fever,MDR,10076426,Simple febrile convulsion,C0149886,"Seizure, Febrile, Simple",narrow,,O,FEVER,AESI
+Fever,MDR,10051432,Febrile urine,C0278037,Febrile urine,narrow,,O,FEVER,AESI
+Fever,MDR,10037290,Puerperal fever,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,MDR,10037667,Pyrexia puerperal,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,MDR,10036421,Postpartum pyrexia,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,MDR,10037294,Puerperal pyrexia,C1331543,Puerperal pyrexia,narrow,,O,FEVER,AESI
+Fever,MDR,10019345,Heat stroke,C0018843,Heat Stroke,possible,,O,FEVER,AESI
+Fever,MDR,10067355,Thermoplegia,C0018843,Heat Stroke,possible,,O,FEVER,AESI
+Fever,MDR,10066565,Chronic fever,C0743971,Chronic fever,exclude,,O,FEVER,AESI
+Fever,MDR,10016563,Fever of unknown origin,C0015970,Fever of Unknown Origin,narrow,,O,FEVER,AESI
+Fever,MDR,10037664,Pyrexia of unknown origin,C0015970,Fever of Unknown Origin,narrow,,O,FEVER,AESI
+Fever,MDR,10078387,Severe fever with thrombocytopenia syndrome,C4284413,Severe Fever with Thrombocytopenia Syndrome,narrow,,O,FEVER,AESI
+Fever,MDR,10088364,Post vaccination fever,C2349672,Post vaccination fever,narrow,,O,FEVER,AESI
+Fever,MDR,10020741,Hyperpyrexia,C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,MDR,10020743,Hyperpyrexia NOS,C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,MDR,10020744,Hyperpyrexial,C0392676,Hyperpyrexia,narrow,,O,FEVER,AESI
+Fever,MDR,10069528,Atypical febrile seizure,C1719636,Atypical febrile seizure,narrow,,O,FEVER,AESI
+Fever,MDR,10051998,Febrile infection,C0948233,Febrile infection,narrow,,O,FEVER,AESI
+Fever,MDR,10000748,Acute febrile neutrophilic dermatosis,C0085077,Sweet Syndrome,narrow,,O,FEVER,AESI
+Fever,MDR,10042673,Sweet's syndrome,C0085077,Sweet Syndrome,narrow,,O,FEVER,AESI
+Fever,MDR,10042672,Sweet syndrome,C0085077,Sweet Syndrome,narrow,,O,FEVER,AESI
+Fever,MDR,10008532,Chills & fever,C0085594,Fever with chills,narrow,,O,FEVER,AESI
+Fever,MDR,10008533,Chills and fever,C0085594,Fever with chills,narrow,,O,FEVER,AESI
+Fever,MDR,10016559,Fever chills,C0085594,Fever with chills,narrow,,O,FEVER,AESI
+Fever,MDR,10050087,Postoperative fever,C0424786,Postoperative fever,narrow,,O,FEVER,AESI
+Fever,MDR,10072803,Acute febrile illness,C0743842,Acute febrile illness,narrow,,O,FEVER,AESI
+Fever,MDR,10016286,Febrile disorders,C0743841,Disorder characterized by fever,narrow,,O,FEVER,AESI
+Fever,MDR,10026936,"Maternal pyrexia during labour, unspecified",C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,MDR,10026935,"Maternal pyrexia during labor, unspecified",C0341973,Maternal pyrexia in labor,narrow,,O,FEVER,AESI
+Fever,MDR,10041523,Spiking temperature,C0424781,Spiking temperature,possible,,O,FEVER,AESI
+Fever,MDR,10016285,Febrile convulsion seizure,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,MDR,10016560,Fever convulsions,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,MDR,10016284,Febrile convulsion,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,MDR,10016287,Febrile fits,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,MDR,10010908,Convulsion febrile,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,MDR,10016290,Febrile seizure,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,MDR,10037670,Pyrexial fit,C0009952,Febrile Convulsions,narrow,,O,FEVER,AESI
+Fever,MDR,10020843,Hyperthermia,C5232927,Hyperthermia,possible,,O,FEVER,AESI
+Fever,MDR,10076425,Complex febrile convulsion,C0751057,"Seizure, Febrile, Complex",narrow,,O,FEVER,AESI
+Fever,MDR,10088916,Fever hallucinations,C5780527,Fever hallucinations,narrow,,O,FEVER,AESI
+Fever,MDR,10016283,Febrile cold (excl flu like illness),C0856226,Febrile cold (excl flu like illness),narrow,,O,FEVER,AESI
+Fever,MDR,10076948,"Acute encephalitis with refractory, repetitive partial seizures",C4049262,Febrile infection related epilepsy syndrome,narrow,,O,FEVER,AESI
+Fever,MDR,10079438,Febrile infection-related epilepsy syndrome,C4049262,Febrile infection related epilepsy syndrome,narrow,,O,FEVER,AESI
+Fever,MDR,10019342,Heat prostration,C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,MDR,10019332,Heat exhaustion,C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,MDR,10019335,"Heat exhaustion, unspecified",C0018839,Heat Exhaustion,possible,,O,FEVER,AESI
+Fever,MDR,10000747,Acute febrile mucocutaneous lymph node syndrome (MCLS),C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,MDR,10023320,Kawasaki's disease,C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,MDR,10028083,Mucocutaneous lymph node syndrome,C0026691,Mucocutaneous Lymph Node Syndrome,possible,,O,FEVER,AESI
+Fever,MDR,10053223,Febrile aplasia,C1096404,Febrile aplasia,narrow,,O,FEVER,AESI
+Fever,MDR,10043204,Temperature elevation,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10037668,Pyrexial,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10020083,High temperature,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10005911,Body temperature increased,C0015967,Fever,possible,,O,FEVER,AESI
+Fever,MDR,10016558,Fever,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10037663,Pyrexia NOS,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10073718,Feverish,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10037660,Pyrexia,C0015967,Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10066183,Febrile nonhaemolytic transfusion reaction,C1739123,Febrile nonhaemolytic transfusion reaction,narrow,,O,FEVER,AESI
+Fever,MDR,10066180,Febrile nonhemolytic transfusion reaction,C1739123,Febrile nonhaemolytic transfusion reaction,narrow,,O,FEVER,AESI
+Fever,MDR,10043843,Tick-borne relapsing fever,C0035022,Tick-borne relapsing fever,narrow,,O,FEVER,AESI
+Fever,MDR,10038302,"Relapsing fever, tick-borne",C0035022,Tick-borne relapsing fever,narrow,,O,FEVER,AESI
+Fever,MDR,10038303,"Relapsing fever, unspecified",C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10038300,Relapsing fever,C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10046134,Unspecified relapsing fever,C0035021,Relapsing Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10016562,Fever neonatal,C0235839,Fever of the newborn,narrow,,O,FEVER,AESI
+Fever,MDR,10037666,Pyrexia of unknown origin during the puerperium,C0157536,Puerperal pyrexia of unknown origin,narrow,,O,FEVER,AESI
+Fever,MDR,10013697,Drug fever,C1320835,Drug Fever,narrow,,O,FEVER,AESI
+Fever,MDR,10016288,Febrile neutropenia,C0746883,Febrile Neutropenia,narrow,,O,FEVER,AESI
+Fever,MDR,10051312,Neutropenic fever,C0746883,Febrile Neutropenia,narrow,,O,FEVER,AESI
+Fever,MDR,10042495,Sun stroke,C0038819,Sunstroke,possible,,O,FEVER,AESI
+Fever,MDR,10042498,Sunstroke,C0038819,Sunstroke,possible,,O,FEVER,AESI
+Fever,MDR,10077266,Polymer fume fever,C0238385,Polymer fume fever,possible,,O,FEVER,AESI
+Fever,MDR,10020742,Hyperpyrexia malignant,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,MDR,10016561,Fever malignant,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,MDR,10025599,Malignant hyperpyrexia,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,MDR,10020844,Hyperthermia malignant,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,MDR,10025606,Malignant hyperthemia,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,MDR,10025607,Malignant hyperthermia,C5779784,Malignant hyperthermia,possible,,O,FEVER,AESI
+Fever,MDR,10016211,Familial recurrent polyserositis,C0031069,Familial Mediterranean Fever,exclude,,O,FEVER,AESI
+Fever,MDR,10016207,Familial mediterranean fever,C0031069,Familial Mediterranean Fever,possible,,O,FEVER,AESI
+Fever,MDR,10019334,"Heat exhaustion, anhydrotic",C0274288,Heat exhaustion co-occurrent and due to anhidrosis,possible,,O,FEVER,AESI
+Fever,MDR,10058698,Intermittent fever,C0277799,Intermittent fever (finding),narrow,,O,FEVER,AESI
+Fever,MDR,10022571,Intermittent pyrexia,C0277799,Intermittent fever (finding),narrow,,O,FEVER,AESI
+Fever,MDR,10066610,Febrile convulsion prophylaxis,C1739412,Febrile convulsion prophylaxis,narrow,,O,FEVER,AESI
+Fever,MDR,10059267,Delirium febrile,C1167705,Delirium febrile,narrow,,O,FEVER,AESI
+Fever,MDR,10087422,Febrile status epilepticus,C5397673,Febrile status epilepticus,narrow,,O,FEVER,AESI
+Fever,MDR,10027438,Metal fume fever,C0238276,Metal fever,possible,,O,FEVER,AESI
+Fever,MDR,10080439,Brazilian purpuric fever,C0275703,Brazilian purpuric fever,narrow,,O,FEVER,AESI
+Fever,ICPC,A03,Fever,C0015967,Fever,narrow,,O,FEVER,AESI

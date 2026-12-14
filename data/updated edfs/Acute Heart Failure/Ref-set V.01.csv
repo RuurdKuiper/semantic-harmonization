@@ -1,0 +1,1253 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Heart failure,ICD10CM,I50.810,"Right heart failure, unspecified",C4509230,"Right heart failure, unspecified",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.1,"Left ventricular failure, unspecified",C1956414,Cardiac asthma,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.812,Chronic right heart failure,C4509234,Chronic right heart failure,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.811,Acute isolated right heart failure,C4509232,Acute isolated right heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I31.4,Cardiac tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.813,Acute on chronic right heart failure,C4509238,Acute on chronic isolated right heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I11.9,Hypertensive heart disease NOS,C2882075,Hypertensive heart disease without heart failure,possible,,C,HF,AESI
+Heart failure,ICD10CM,I11.0,Hypertensive heart disease with heart failure,C0264652,Hypertensive heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.02,Saddle embolus of pulmonary artery with acute cor pulmonale,C3264366,Saddle embolus of pulmonary artery with acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.92,Saddle embolus of pulmonary artery without acute cor pulmonale,C3264367,Saddle embolus of pulmonary artery without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.2,Systolic (congestive) heart failure,C4509224,Systolic left ventricular heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.99,Other thrombotic pulmonary embolism without acute cor pulmonale,C5926915,Other thrombotic pulmonary embolism without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.09,Other pulmonary embolism with acute cor pulmonale,C5926914,Other thrombotic pulmonary embolism with acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.4,Combined systolic and diastolic (congestive) hrt fail,C4509227,Combined systolic and diastolic left ventricular heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.3,Heart failure with normal ejection fraction,C4509225,Diastolic left ventricular heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.8,Other heart failure,C4509229,Other heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.83,High output heart failure,-,-,narrow,Desc: code I50.8,C,HF,AESI
+Heart failure,ICD10CM,I50.89,Other heart failure,C4509229,Other heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,J81.1,Chronic pulmonary edema,C0264518,Chronic pulmonary edema,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.84,Stage D heart failure,C1868938,End stage cardiac failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,R09.2,Cardiorespiratory failure,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.21,Acute systolic (congestive) heart failure,C4083073,Acute systolic (congestive) heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.81,Right heart failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I13.0,"Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",C2882081,"Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I13.1,Hypertensive heart and chronic kidney disease without heart failure,C2882082,Hypertensive heart and chronic kidney disease without heart failure,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I13.11,"Hypertensive heart and chronic kidney disease without heart failure, with stage 5 chronic kidney disease, or end stage renal disease",C2882085,"Hypertensive heart and chronic kidney disease without heart failure, with stage 5 chronic kidney disease, or end stage renal disease",exclude,,C,HF,AESI
+Heart failure,ICD10CM,I13.2,"Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or end stage renal disease",C2882086,"Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or end stage renal disease",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I12,hypertensive nephropathy,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I12.0,Hypertensive chronic kidney disease with stage 5 chronic kidney disease or end stage renal disease,-,-,exclude,Desc: code I12,C,HF,AESI
+Heart failure,ICD10CM,I12.9,Hypertensive renal disease NOS,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I13.10,"Hypertensive heart and chronic kidney disease without heart failure, with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",C2882084,"Hypertensive heart and chronic kidney disease without heart failure, with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease",exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.23,Acute on chronic systolic (congestive) heart failure,C2733492,Acute on chronic systolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,T86.22,Heart transplant failure,C0340531,Cardiac transplant failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.31,Acute diastolic (congestive) heart failure,C2215111,Acute diastolic (congestive) heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.40,Unspecified combined systolic (congestive) and diastolic (congestive) heart failure,C2882273,Unspecified combined systolic (congestive) and diastolic (congestive) heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I11,Hypertensive heart disease,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,ICD10CM,I50.43,Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure,C2882276,Acute on chronic combined systolic and diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.9,Congestive heart disease,C2882277,"Cardiac, heart or myocardial failure NOS",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I27.81,Cor pulmonale NOS,C0034072,Cor pulmonale,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I27.9,Chronic cardiopulmonary disease,C0034072,Cor pulmonale,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.41,Acute combined systolic (congestive) and diastolic (congestive) heart failure,C2882274,Acute combined systolic and diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.42,Chronic combined systolic (congestive) and diastolic (congestive) heart failure,C2882275,Chronic combined systolic and diastolic heart failure,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I26.03,Cement embolism of pulmonary artery with acute cor pulmonale,C5926684,Cement embolism of pulmonary artery with acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.96,Fat embolism of pulmonary artery without acute cor pulmonale,C5926687,Fat embolism of pulmonary artery without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.95,Cement embolism of pulmonary artery without acute cor pulmonale,C5926686,Cement embolism of pulmonary artery without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.04,Fat embolism of pulmonary artery with acute cor pulmonale,C5926685,Fat embolism of pulmonary artery with acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,J81,Pulmonary edema,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I13,cardiorenal disease,C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,ICD10CM,I26.0,Pulmonary embolism with acute cor pulmonale,C1396324,"embolism; pulmonary, with acute cor pulmonale",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50,Heart failure,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I51.7,Ventricular dilatation,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.32,Chronic diastolic (congestive) heart failure,C2711480,Chronic diastolic heart failure,exclude,,C,HF,AESI
+Heart failure,ICD10CM,T86.32,Heart-lung transplant failure,C1404114,Heart-lung transplant failure,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.33,Acute on chronic diastolic (congestive) heart failure,C2732749,Acute on chronic diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,T81.11XS,"Postprocedural cardiogenic shock, sequela",C3263899,"Postprocedural cardiogenic shock, sequela",possible,,C,HF,AESI
+Heart failure,ICD10CM,T81.11XD,"Postprocedural cardiogenic shock, subsequent encounter",C3263898,"Postprocedural cardiogenic shock, subsequent encounter",possible,,C,HF,AESI
+Heart failure,ICD10CM,T81.11XA,"Postprocedural cardiogenic shock, initial encounter",C3263897,"Postprocedural cardiogenic shock, initial encounter",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.20,Unspecified systolic (congestive) heart failure,C1135191,"Heart Failure, Systolic",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.22,Chronic systolic (congestive) heart failure,C1135194,Chronic systolic heart failure,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I50.82,Biventricular heart failure,C0685095,Biventricular congestive heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.30,Unspecified diastolic (congestive) heart failure,C1135196,"Heart Failure, Diastolic",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.90,Septic pulmonary embolism without acute cor pulmonale,C2882220,Septic pulmonary embolism without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.819,Other heart failure,C0000000,Unassociated custom codes,narrow,,C,HF,AESI
+Heart failure,ICD10CM,Y62.5,Failure of sterile precautions during heart catheterization,C0497083,Injury due to failure of sterile precautions during heart catheterization,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I26.94,Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale,C5189729,Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,P09.5,Neonatal congenital heart disease screening failure,C5539365,Neonatal congenital heart disease screening failure,exclude,,C,HF,AESI
+Heart failure,ICD10CM,J80,Acute respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,ICD10CM,D73.2,Chronic congestive splenomegaly,C0398661,Chronic congestive splenomegaly,exclude,,C,HF,AESI
+Heart failure,ICD10CM,P29.0,Neonatal cardiac failure,C0455993,Neonatal cardiac failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I46,Cardiac arrest,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I46.2,Cardiac arrest due to underlying cardiac condition,-,-,exclude,Desc: code I46,C,HF,AESI
+Heart failure,ICD10CM,I46.8,Cardiac arrest due to other underlying condition,-,-,exclude,Desc: code I46,C,HF,AESI
+Heart failure,ICD10CM,I46.9,"Cardiac arrest, cause unspecified",-,-,exclude,Desc: code I46,C,HF,AESI
+Heart failure,ICD10CM,I26.93,Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale,C5140808,Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I09.9,"Rheumatic heart disease, unspecified",C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,ICD10CM,I42.0,Dilated cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,ICD10CM,J81.0,Acute pulmonary edema,C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,ICD10CM,I26.9,Pulmonary embolism without acute cor pulmonale,C2882219,Pulmonary embolism without acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I26.01,Septic pulmonary embolism with acute cor pulmonale,C2882217,Septic pulmonary embolism with acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICD10CM,R57.0,Cardiogenic shock,C0036980,"Shock, Cardiogenic",narrow,,C,HF,AESI
+Heart failure,ICD10CM,I50.814,Right heart failure due to left heart failure,C4509242,Right heart failure due to left heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I97.13,Postprocedural heart failure,C2887330,Postprocedural heart failure,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I97.130,Postprocedural heart failure following cardiac surgery,C2887331,Postprocedural heart failure following cardiac surgery,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I97.131,Postprocedural heart failure following other surgery,C2887332,Postprocedural heart failure following other surgery,narrow,,C,HF,AESI
+Heart failure,ICD10CM,I09.81,Rheumatic heart failure,C0155582,Congestive rheumatic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,423.3,Cardiac tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,ICD9CM,998.01,"Postoperative shock, cardiogenic",C3161135,"Postoperative shock, cardiogenic",exclude,,C,HF,AESI
+Heart failure,ICD9CM,415,Acute pulmonary heart disease,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,ICD9CM,415.1,Pulmonary embolism and infarction,-,-,narrow,Desc: code 415,C,HF,AESI
+Heart failure,ICD9CM,415.11,Iatrogenic pulmonary embolism and infarction,-,-,narrow,Desc: code 415,C,HF,AESI
+Heart failure,ICD9CM,415.12,Septic pulmonary embolism,-,-,narrow,Desc: code 415,C,HF,AESI
+Heart failure,ICD9CM,415.13,Saddle embolus of pulmonary artery,-,-,narrow,Desc: code 415,C,HF,AESI
+Heart failure,ICD9CM,415.19,Other pulmonary embolism and infarction,-,-,narrow,Desc: code 415,C,HF,AESI
+Heart failure,ICD9CM,415.0,Acute cor pulmonale,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,ICD9CM,799.1,Respiratory arrest,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,ICD9CM,404.03,"Hypertensive heart and chronic kidney disease, malignant, with heart failure and with chronic kidney disease stage V or end stage renal disease",C1719467,"Hypertensive heart and chronic kidney disease, malignant, with heart failure and with chronic kidney disease stage V or end stage renal disease",narrow,,C,HF,AESI
+Heart failure,ICD9CM,404.02,"Hypertensive heart and chronic kidney disease, malignant, without heart failure and with chronic kidney disease stage V or end stage renal disease",C1719466,"Hypertensive heart and chronic kidney disease, malignant, without heart failure and with chronic kidney disease stage V or end stage renal disease",exclude,,C,HF,AESI
+Heart failure,ICD9CM,404.01,"Hypertensive heart and chronic kidney disease, malignant, with heart failure and with chronic kidney disease stage I through stage IV, or unspecified",C1719465,"Hypertensive heart and chronic kidney disease, malignant, with heart failure and with chronic kidney disease stage I through stage IV, or unspecified",narrow,,C,HF,AESI
+Heart failure,ICD9CM,404.00,"Hypertensive heart and chronic kidney disease, malignant, without heart failure and with chronic kidney disease stage I through stage IV, or unspecified",C1719464,"Hypertensive heart and chronic kidney disease, malignant, without heart failure and with chronic kidney disease stage I through stage IV, or unspecified",exclude,,C,HF,AESI
+Heart failure,ICD9CM,403.9,"Hypertensive renal disease, unspecified",C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,ICD9CM,403.90,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage I through stage IV, or unspecified",-,-,exclude,Desc: code 403.9,C,HF,AESI
+Heart failure,ICD9CM,403.91,"Hypertensive chronic kidney disease, unspecified, with chronic kidney disease stage V or end stage renal disease",-,-,exclude,Desc: code 403.9,C,HF,AESI
+Heart failure,ICD9CM,428.23,Acute on chronic systolic heart failure,C2733492,Acute on chronic systolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,404.90,"Hypertensive heart and chronic kidney disease, unspecified, without heart failure and with chronic kidney disease stage I through stage IV, or unspecified",C0155612,"Hypertensive heart and chronic kidney disease, unspecified, without heart failure and with chronic kidney disease stage I through stage IV, or unspecified",exclude,,C,HF,AESI
+Heart failure,ICD9CM,404.13,"Hypertensive heart and chronic kidney disease, benign, with heart failure and chronic kidney disease stage V or end stage renal disease",C0155611,"Hypertensive heart and chronic kidney disease, benign, with heart failure and chronic kidney disease stage V or end stage renal disease",narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.4,Combined systolic and diastolic heart failure,C2882273,Unspecified combined systolic (congestive) and diastolic (congestive) heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.40,"Combined systolic and diastolic heart failure, unspecified",C2882273,Unspecified combined systolic (congestive) and diastolic (congestive) heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,404.12,"Hypertensive heart and chronic kidney disease, benign, without heart failure and with chronic kidney disease stage V or end stage renal disease",C0155610,"Hypertensive heart and chronic kidney disease, benign, without heart failure and with chronic kidney disease stage V or end stage renal disease",exclude,,C,HF,AESI
+Heart failure,ICD9CM,402.9,Unspecified hypertensive heart disease,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,ICD9CM,402,Hypertensive heart disease,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,ICD9CM,402.0,Malignant hypertensive heart disease,-,-,possible,Desc: code 402,C,HF,AESI
+Heart failure,ICD9CM,402.1,Benign hypertensive heart disease,-,-,possible,Desc: code 402,C,HF,AESI
+Heart failure,ICD9CM,428.43,Acute on chronic combined systolic and diastolic heart failure,C2882276,Acute on chronic combined systolic and diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.41,Acute combined systolic and diastolic heart failure,C2882274,Acute combined systolic and diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.42,Chronic combined systolic and diastolic heart failure,C2882275,Chronic combined systolic and diastolic heart failure,exclude,,C,HF,AESI
+Heart failure,ICD9CM,404.11,"Hypertensive heart and chronic kidney disease, benign, with heart failure and with chronic kidney disease stage I through stage IV, or unspecified",C0155609,"Hypertensive heart and chronic kidney disease, benign, with heart failure and with chronic kidney disease stage I through stage IV, or unspecified",narrow,,C,HF,AESI
+Heart failure,ICD9CM,404.10,"Hypertensive heart and chronic kidney disease, benign, without heart failure and with chronic kidney disease stage I through stage IV, or unspecified",C0155608,"Hypertensive heart and chronic kidney disease, benign, without heart failure and with chronic kidney disease stage I through stage IV, or unspecified",exclude,,C,HF,AESI
+Heart failure,ICD9CM,404.1,"Hypertensive heart and renal disease, benign",C0155607,Benign hypertensive heart AND renal disease,possible,,C,HF,AESI
+Heart failure,ICD9CM,404.93,"Hypertensive heart and chronic kidney disease, unspecified, with heart failure and chronic kidney disease stage V or end stage renal disease",C0494576,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,404.9,"Hypertensive heart and renal disease, unspecified",C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,ICD9CM,404.92,"Hypertensive heart and chronic kidney disease, unspecified, without heart failure and with chronic kidney disease stage V or end stage renal disease",-,-,possible,Desc: code 404.9,C,HF,AESI
+Heart failure,ICD9CM,428.31,Acute diastolic heart failure,C2732951,Acute diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.9,"Heart failure, unspecified",C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,428,Heart failure,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,429.3,Cardiomegaly,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,ICD9CM,428.32,Chronic diastolic heart failure,C2711480,Chronic diastolic heart failure,exclude,,C,HF,AESI
+Heart failure,ICD9CM,402.01,Malignant hypertensive heart disease with heart failure,C1135329,Malignant hypertensive heart disease with heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,402.00,Malignant hypertensive heart disease without heart failure,C1135328,Malignant hypertensive heart disease without heart failure,exclude,,C,HF,AESI
+Heart failure,ICD9CM,428.33,Acute on chronic diastolic heart failure,C2732749,Acute on chronic diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.21,Acute systolic heart failure,C2732748,Acute systolic heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.0,"Congestive heart failure, unspecified",C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,402.90,Unspecified hypertensive heart disease without heart failure,C1135332,Unspecified hypertensive heart disease without heart failure,exclude,,C,HF,AESI
+Heart failure,ICD9CM,402.11,Benign hypertensive heart disease with heart failure,C1135331,Benign hypertensive heart disease with heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,402.91,Unspecified hypertensive heart disease with heart failure,C1135333,Unspecified hypertensive heart disease with heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,402.10,Benign hypertensive heart disease without heart failure,C1135330,Benign hypertensive heart disease without heart failure,exclude,,C,HF,AESI
+Heart failure,ICD9CM,428.20,"Systolic heart failure, unspecified",C1135191,"Heart Failure, Systolic",narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.2,Systolic heart failure,C1135191,"Heart Failure, Systolic",narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.22,Chronic systolic heart failure,C1135194,Chronic systolic heart failure,exclude,,C,HF,AESI
+Heart failure,ICD9CM,428.30,"Diastolic heart failure, unspecified",C1135196,"Heart Failure, Diastolic",narrow,,C,HF,AESI
+Heart failure,ICD9CM,428.3,Diastolic heart failure,C1135196,"Heart Failure, Diastolic",narrow,,C,HF,AESI
+Heart failure,ICD9CM,E872.6,Failure of sterile precautions during heart catheterization,C0497083,Injury due to failure of sterile precautions during heart catheterization,exclude,,C,HF,AESI
+Heart failure,ICD9CM,289.51,Chronic congestive splenomegaly,C0398661,Chronic congestive splenomegaly,exclude,,C,HF,AESI
+Heart failure,ICD9CM,416.9,"Chronic pulmonary heart disease, unspecified",C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,ICD9CM,416,Chronic pulmonary heart disease,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,ICD9CM,416.0,Primary pulmonary hypertension,-,-,exclude,Desc: code 416,C,HF,AESI
+Heart failure,ICD9CM,416.1,Kyphoscoliotic heart disease,-,-,exclude,Desc: code 416,C,HF,AESI
+Heart failure,ICD9CM,416.2,Chronic pulmonary embolism,-,-,exclude,Desc: code 416,C,HF,AESI
+Heart failure,ICD9CM,416.8,Other chronic pulmonary heart diseases,-,-,exclude,Desc: code 416,C,HF,AESI
+Heart failure,ICD9CM,428.1,Left heart failure,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,404.91,"Hypertensive heart and chronic kidney disease, unspecified, with heart failure and with chronic kidney disease stage I through stage IV, or unspecified",C3665458,Hypertensive heart AND chronic kidney disease with congestive heart failure,narrow,,C,HF,AESI
+Heart failure,ICD9CM,427.5,Cardiac arrest,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,ICD9CM,398.90,"Rheumatic heart disease, unspecified",C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,ICD9CM,997.1,"Cardiac complications, not elsewhere classified",C0549147,"Cardiac complications, NEC in ICD9CM",possible,,C,HF,AESI
+Heart failure,ICD9CM,518.4,"Acute edema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,ICD9CM,514,Pulmonary congestion and hypostasis,C0155910,Pulmonary congestion and hypostasis,exclude,,C,HF,AESI
+Heart failure,ICD9CM,785.51,Cardiogenic shock,C0036980,"Shock, Cardiogenic",narrow,,C,HF,AESI
+Heart failure,ICD9CM,E874.5,Mechanical failure of instrument or apparatus during heart catheterization,C0261559,Mechanical failure of instrument or apparatus during heart catheterization,exclude,,C,HF,AESI
+Heart failure,ICD9CM,398.91,Rheumatic heart failure (congestive),C0155582,Congestive rheumatic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,403298007,Red half-moon nail in congestive heart failure,C1274674,Red half-moon nail in congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,71892000,Cardiac asthma,C1956414,Cardiac asthma,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195113008,Asthma - cardiac,C1956414,Cardiac asthma,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155341007,Cardiac tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,35304003,Cardiac tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1230407004,Postoperative cardiac tamponade,-,-,narrow,Desc: code 35304003,C,HF,AESI
+Heart failure,SNOMEDCT_US,266295005,Cardiac tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194975004,Cardiac tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,67599009,Pulmonary congestion,C0242073,Pulmonary congestion,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,63841001,Chronic pulmonary congestion,-,-,exclude,Desc: code 67599009,C,HF,AESI
+Heart failure,SNOMEDCT_US,196118009,Pulmonary congestion,C0242073,Pulmonary congestion,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266408001,Congestion - lung,C0242073,Pulmonary congestion,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,46113002,Hypertensive heart failure,C0264652,Hypertensive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,83105008,Malignant hypertensive heart disease with congestive heart failure,-,-,narrow,Desc: code 46113002,C,HF,AESI
+Heart failure,SNOMEDCT_US,194771003,Hypertensive heart disease NOS with congestive cardiac failure,C0264650,Hypertensive heart disease with congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,5148006,Hypertensive heart disease with congestive heart failure,C0264650,Hypertensive heart disease with congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,428163005,Hypertensive left ventricular hypertrophy,C1997092,Hypertensive left ventricular hypertrophy,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,15964701000119109,Saddle embolus of pulmonary artery with acute cor pulmonale,C3264366,Saddle embolus of pulmonary artery with acute cor pulmonale,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,206586007,Congenital cardiac failure,C0410933,Congenital cardiac failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,91529004,Rheumatic heart valve failure,C0264762,Rheumatic heart valve failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,16855001,Rheumatic tricuspid valve failure,-,-,exclude,Desc: code 91529004,C,HF,AESI
+Heart failure,SNOMEDCT_US,40023000,Rheumatic mitral valve failure,-,-,exclude,Desc: code 91529004,C,HF,AESI
+Heart failure,SNOMEDCT_US,52048004,Rheumatic pulmonary valve failure,-,-,exclude,Desc: code 91529004,C,HF,AESI
+Heart failure,SNOMEDCT_US,737430008,Congestive heart failure clinical management plan,C4303907,Congestive heart failure clinical management plan,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,720700006,Congestive heart failure clinical management plan,C4303907,Congestive heart failure clinical management plan,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,407605008,New York Heart Association classification - class I,C1319793,New York Heart Association Classification - Class I,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,420300004,New York Heart Association Classification - Class I,C1319793,New York Heart Association Classification - Class I,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,7391000175102,Reduced ejection fraction co-occurrent and due to acute heart failure,C4280933,Reduced ejection fraction co-occurrent and due to acute heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,407606009,New York Heart Association classification - class II,C1319794,New York Heart Association Classification - Class II,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,421704003,New York Heart Association Classification - Class II,C1319794,New York Heart Association Classification - Class II,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,7381000175100,Reduced ejection fraction co-occurrent and due to chronic heart failure,C4280934,Reduced ejection fraction co-occurrent and due to chronic heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,407607000,New York Heart Association classification - class III,C1319795,New York Heart Association Classification - Class III,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,420913000,New York Heart Association Classification - Class III,C1319795,New York Heart Association Classification - Class III,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,7371000175103,Reduced ejection fraction co-occurrent and due to acute on chronic heart failure,C4280935,Reduced ejection fraction co-occurrent and due to acute on chronic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,407608005,New York Heart Association classification - class IV,C1319796,New York Heart Association Classification - Class IV,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,422293003,New York Heart Association Classification - Class IV,C1319796,New York Heart Association Classification - Class IV,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,113901000052102,Heart failure following administration of antineoplastic agent,C5924972,Heart failure following administration of antineoplastic agent,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233928007,Myocardial dysfunction,C0340515,Myocardial dysfunction,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,134401001,Left ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,194849004,Generalized ischemic myocardial dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,266252006,Mitral papillary muscle dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,281091000,Ischemic myocardial dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,281092007,Stunned myocardium,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,281093002,Hibernating myocardium,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,395704004,Left ventricular diastolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,416158002,Right ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,416610007,Right ventricular diastolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,426856002,Ischemic congestive cardiomyopathy,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,429589006,Left ventricular cardiac dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,430396006,Chronic systolic dysfunction of left ventricle,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,471890009,Dilated cardiomyopathy with genetic marker,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,472100003,Ischemic dilated cardiomyopathy due to coronary artery disease,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,472773007,Fetal ventricular dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,472774001,Fetal right ventricular dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,472775000,Fetal left ventricular dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,472776004,Fetal biventricular dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,472784000,Right ventricular dysfunction due to disorder of left ventricle,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,473365008,Dysfunction of right cardiac ventricle,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,52029003,Primary familial dilated cardiomyopathy,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,698592004,Asymptomatic left ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,941881000124100,Mild right ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,942081000124103,Moderate right ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,942091000124100,Severe right ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,971000124108,Mild left ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,981000124106,Moderate left ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,991000124109,Severe left ventricular systolic dysfunction,-,-,possible,Desc: code 233928007,C,HF,AESI
+Heart failure,SNOMEDCT_US,46847001,Chronic pulmonary edema,C0264518,Chronic pulmonary edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,213214001,Cardiac insufficiency as a complication of care,C0340510,Heart failure as a complication of care,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233924009,Heart failure as a complication of care,C0340510,Heart failure as a complication of care,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,269299003,Cardiac insufficiency as a complication of care,C0340510,Heart failure as a complication of care,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,15629541000119106,Congestive heart failure stage C due to ischemic cardiomyopathy,C4303698,Congestive heart failure stage C due to ischemic cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1208843003,Right ventricular failure due to valvular heart disease,C5687680,Right ventricular failure due to valvular heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195130005,Post cardiac operation functional disturbance,C0340511,Post cardiac operation functional disturbance,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,15629591000119103,Congestive heart failure stage B due to ischemic cardiomyopathy,C4303699,Congestive heart failure stage B due to ischemic cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,84114007,Myocardial failure,C1959583,Myocardial Failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,10091002,High output heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,10335000,Chronic right-sided heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,111283005,Chronic left-sided heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204200007,Left ventricular failure with normal ejection fraction due to valvular heart disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204203009,Left ventricular failure with normal ejection fraction due to coronary artery disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204204003,Left ventricular failure with normal ejection fraction due to myocarditis,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204206001,Left ventricular failure with normal ejection fraction due to cardiomyopathy,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204460007,Myocardial dysfunction with sepsis,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204462004,Left ventricular failure with sepsis,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204468000,Right ventricular failure with sepsis,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1208846006,Right ventricular failure due to pulmonary disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1208848007,Right ventricular failure due to pulmonary vascular disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,1208850004,Right ventricular failure due to right ventricular infarction,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,16253001,Dilated peripartum cardiomyopathy,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,16838951000119100,Acute on chronic right-sided congestive heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,23341000119109,Congestive heart failure with right heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,24841007,Cardiorespiratory failure during AND/OR resulting from a procedure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,314206003,Refractory heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,33644002,Postvalvulotomy syndrome,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,359617009,Acute right-sided heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,426263006,Congestive heart failure due to left ventricular systolic dysfunction,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,44313006,Right heart failure secondary to left heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,445236007,Cardiorenal syndrome,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,45650007,Kyphoscoliotic heart disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,471880001,Heart failure due to end stage congenital heart disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,5375005,Chronic left-sided congestive heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,609507007,Induced termination of pregnancy complicated by cardiac failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,62377009,Postpartum cardiomyopathy,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,66989003,Chronic right-sided congestive heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,698296002,Acute exacerbation of chronic congestive heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,698594003,Symptomatic congestive heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,703272007,Heart failure with reduced ejection fraction,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,703273002,Heart failure with reduced ejection fraction due to coronary artery disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,703274008,Heart failure with reduced ejection fraction due to myocarditis,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,703275009,Heart failure with reduced ejection fraction due to cardiomyopathy,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,703276005,Heart failure with reduced ejection fraction due to heart valve disease,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,722095005,Acute kidney injury due to circulatory failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,722919003,Neonatal cardiac failure due to decreased left ventricular output,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,724550005,Neonatal cardiac failure due to pulmonary overperfusion,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,78862003,Ayerza's syndrome,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,788950000,Heart failure with mid range ejection fraction,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,80479009,Acute right-sided congestive heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,871617000,Low output heart failure due to and following Fontan operation,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,898208007,Heart failure due to thyrotoxicosis,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,96311000119109,Exacerbation of congestive heart failure,-,-,narrow,Desc: code 84114007,C,HF,AESI
+Heart failure,SNOMEDCT_US,67451000119104,Congestive heart failure stage B,C3536548,Congestive heart failure stage B,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,717840005,Congestive heart failure stage B,C3536548,Congestive heart failure stage B,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,120871000119108,Systolic heart failure stage B,C3536669,Systolic heart failure stage B,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,120901000119108,Diastolic heart failure stage B,C3536668,Diastolic heart failure stage B,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1287376009,Minnesota Living with Heart Failure Questionnaire,C4319726,Minnesota Living with Heart Failure Questionnaire (MLHFQ),exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155324005,Acute pulmonary heart disease,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155325006,Acute cor pulmonale,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194884000,Acute pulmonary heart disease NOS,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,67189007,Acute pulmonary heart disease,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,49584005,Acute cor pulmonale,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194881008,Acute cor pulmonale,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194880009,Acute pulmonary heart disease,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,87317003,Respiratory arrest,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,181869007,Neonatal cardiorespiratory arrest,-,-,exclude,Desc: code 87317003,C,HF,AESI
+Heart failure,SNOMEDCT_US,276259003,Respiratory arrest preceding cardiac arrest,-,-,exclude,Desc: code 87317003,C,HF,AESI
+Heart failure,SNOMEDCT_US,410430005,Cardiorespiratory arrest,-,-,exclude,Desc: code 87317003,C,HF,AESI
+Heart failure,SNOMEDCT_US,698504006,Postoperative cardiopulmonary failure,-,-,exclude,Desc: code 87317003,C,HF,AESI
+Heart failure,SNOMEDCT_US,699748007,Cardiorespiratory arrest with successful resuscitation,-,-,exclude,Desc: code 87317003,C,HF,AESI
+Heart failure,SNOMEDCT_US,713419002,Intraoperative cardiorespiratory arrest,-,-,exclude,Desc: code 87317003,C,HF,AESI
+Heart failure,SNOMEDCT_US,95634003,Neonatal respiratory arrest,-,-,exclude,Desc: code 87317003,C,HF,AESI
+Heart failure,SNOMEDCT_US,158733009,Respiratory arrest [D],C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,274270007,Respiratory arrest [D],C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,207554006,[D]Respiratory arrest,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,773587008,"X-linked intellectual disability, cardiomegaly, congestive heart failure syndrome",C4751008,"X-linked intellectual disability, cardiomegaly, congestive heart failure syndrome",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155375008,Right heart failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266308000,Right heart failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,367363000,Right ventricular failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,128404006,Right heart failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233925005,RHF - Right heart failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195108009,Biventricular failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1367975005,Chronic heart failure excluded,C6010460,Chronic heart failure excluded,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,162970000,O/E - pulmonary edema,C0347837,O/E - pulmonary edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,140185007,O/E - pulmonary edema,C0347837,O/E - pulmonary edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,462175008,Fetal heart failure with redistribution of cardiac output,C3532174,Fetal heart failure with redistribution of cardiac output,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194773000,Hypertensive nephropathy,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266230002,Hypertensive renal disease NOS,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194775007,Hypertensive renal disease NOS,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,38481006,Hypertensive renal disease,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,104931000119100,Chronic kidney disease due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,10757401000119104,Pre-existing hypertensive heart and chronic kidney disease in mother complicating childbirth,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,10757481000119107,Pre-existing hypertensive heart and chronic kidney disease in mother complicating pregnancy,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,111411000119103,End stage renal disease due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,117681000119102,Chronic kidney disease stage 1 due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,118781000119108,Pre-existing hypertensive chronic kidney disease in mother complicating pregnancy,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,120261000119101,Benign hypertensive heart disease and chronic renal disease stage 5,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,129151000119102,Chronic kidney disease stage 4 due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,129161000119100,Chronic kidney disease stage 5 due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,129171000119106,Chronic kidney disease stage 3 due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,129181000119109,Chronic kidney disease stage 2 due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,1474004,Hypertensive heart AND renal disease complicating AND/OR reason for care during childbirth,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,14973001,Renal sclerosis with hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,153851000119106,Malignant hypertensive chronic kidney disease stage 5,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,153891000119101,End stage renal disease on dialysis due to hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,193003,Benign hypertensive renal disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,194780003,Hypertensive heart and renal disease with renal failure,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,199007008,"Pre-existing hypertensive heart and renal disease complicating pregnancy, childbirth and the puerperium",-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,22966008,Hypertensive heart AND renal disease complicating AND/OR reason for care during pregnancy,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,284961000119106,Chronic kidney disease due to benign hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,284971000119100,Chronic kidney disease stage 1 due to benign hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,284981000119102,Chronic kidney disease stage 2 due to benign hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,284991000119104,Chronic kidney disease stage 3 due to benign hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285001000119105,Chronic kidney disease stage 4 due to benign hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285011000119108,Chronic kidney disease stage 5 due to benign hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285041000119107,Benign hypertensive heart disease and chronic renal disease stage 1,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285061000119106,Benign hypertensive heart disease and chronic renal disease stage 2,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285081000119102,Benign hypertensive heart disease and chronic renal disease stage 3,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285101000119109,Benign hypertensive heart disease and chronic renal disease stage 4,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285831000119108,Malignant hypertensive chronic kidney disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285841000119104,Malignant hypertensive end stage renal disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285851000119102,Malignant hypertensive chronic kidney disease stage 1,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285861000119100,Malignant hypertensive chronic kidney disease stage 2,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285871000119106,Malignant hypertensive chronic kidney disease stage 3,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285881000119109,Malignant hypertensive chronic kidney disease stage 4,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285911000119109,Malignant hypertensive heart disease and chronic renal disease stage 3,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,285921000119102,Malignant hypertensive heart disease and chronic renal disease stage 4,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,286371000119107,Malignant hypertensive end stage renal disease on dialysis,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,31881008,Cardiovascular renal disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,449631000124102,Benign hypertensive heart disease and chronic renal disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,473392002,Hypertensive nephrosclerosis,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,49102001,Hypertensive heart AND renal disease in obstetric context,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,49171007,Hypertensive renal disease complicating AND/OR reason for care during childbirth,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,49220004,Hypertensive renal failure,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,57873008,Hypertensive renal disease complicating AND/OR reason for care during puerperium,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,62240004,Benign arteriolar nephrosclerosis,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,65443008,Malignant hypertensive renal disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,66610008,Malignant hypertensive heart AND renal disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,66709007,Hypertensive renal disease complicating AND/OR reason for care during pregnancy,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,698591006,Benign hypertensive renal disease with renal failure,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,703310005,Autosomal dominant progressive nephropathy with hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,712487000,End stage renal disease due to benign hypertension,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,73030000,Hypertensive renal disease in obstetric context,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,78544004,Chronic hypertensive uremia,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,81363003,Malignant arteriolar nephrosclerosis,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,8501000119104,Hypertensive heart and chronic kidney disease,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,96701000119107,Hypertensive heart AND chronic kidney disease on dialysis,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,96711000119105,Hypertensive heart AND chronic kidney disease stage 5,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,96721000119103,Hypertensive heart AND chronic kidney disease stage 4,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,96731000119100,Hypertensive heart AND chronic kidney disease stage 3,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,96741000119109,Hypertensive heart AND chronic kidney disease stage 2,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,96751000119106,Hypertensive heart AND chronic kidney disease stage 1,-,-,exclude,Desc: code 38481006,C,HF,AESI
+Heart failure,SNOMEDCT_US,462174007,Fetal heart failure with myocardial hypertrophy,C3532173,Fetal heart failure with myocardial hypertrophy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,416683003,Emergency hospital admission for heart failure,C1563075,Emergency hospital admission for heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,462172006,Fetal heart failure,C3532172,Fetal heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,89555002,Cardiac edema,C0013608,"Edema, Cardiac",possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,704097008,Referral to heart failure exercise program declined,C3875278,Referral to heart failure exercise program declined,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,89819002,Cardiac insufficiency during AND/OR resulting from a procedure,C0274379,Cardiac insufficiency during AND/OR resulting from a procedure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,443253003,Acute on chronic systolic heart failure,C2733492,Acute on chronic systolic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195111005,Decompensated cardiac failure,C0581377,Decompensated cardiac failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233934000,Cardiac transplant failure,C0340531,Cardiac transplant failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195112003,Compensated cardiac failure,C0581376,Compensated cardiac failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,446221000,Heart failure with normal ejection fraction,C2960127,Heart failure with normal ejection fraction,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,64715009,Hypertensive heart disease,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,10757441000119102,Pre-existing hypertensive heart disease in mother complicating childbirth,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,10759031000119106,Pre-existing hypertensive heart disease in mother complicating pregnancy,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,108701000119102,Cardiomyopathy due to hypertension,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,199006004,"Pre-existing hypertensive heart disease complicating pregnancy, childbirth and the puerperium",-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,20753005,Hypertensive heart disease complicating AND/OR reason for care during pregnancy,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,275516004,Cardiomegaly due to hypertension,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,34273003,Hypertensive heart disease complicating AND/OR reason for care during puerperium,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,36221001,Benign hypertensive heart disease,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,36315003,Malignant hypertensive heart disease without congestive heart failure,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,54225002,Malignant hypertensive heart disease,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,59733002,Hypertensive heart disease complicating AND/OR reason for care during childbirth,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,60899001,Hypertensive heart disease without congestive heart failure,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,77970009,Benign hypertensive heart disease without congestive heart failure,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,79355007,Hypertensive heart disease in obstetric context,-,-,possible,Desc: code 64715009,C,HF,AESI
+Heart failure,SNOMEDCT_US,194772005,Hypertensive heart disease NOS,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155297007,Hypertensive heart disease,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194769003,Hypertensive heart disease NOS,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,153951000119103,Acute on chronic combined systolic and diastolic heart failure,C2882276,Acute on chronic combined systolic and diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155351008,Congestive obstructive cardiomyopathy,C0340418,Congestive obstructive cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266301006,Congestive obstructive cardiomyopathy,C0340418,Congestive obstructive cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233871002,Congestive obstructive cardiomyopathy,C0340418,Congestive obstructive cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195018001,Congestive obstructive cardiomyopathy,C0340418,Congestive obstructive cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,50781000119109,Nutrition therapy for congestive heart failure,C3495092,Nutrition therapy for congestive heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155323004,Pulmonary heart disease,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155329000,Chronic cor pulmonale,C0034072,Cor pulmonale,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266294009,Chronic cor pulmonale,C0034072,Cor pulmonale,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,274096000,Pulmonary heart disease,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,286952009,Pulmonary heart disease NOS,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,83291003,Cor pulmonale,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194879006,Heart disease - pulmonary,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,426012001,Right heart failure due to pulmonary hypertension,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,153931000119109,Acute combined systolic and diastolic heart failure,C2882274,Acute combined systolic and diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,153941000119100,Chronic combined systolic and diastolic heart failure,C2882275,Chronic combined systolic and diastolic heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,433305001,Family history of congestive heart failure,C2315232,Family history of congestive heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,389385008,Left ventricular ejection fraction,C0428772,Left ventricular ejection fraction,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,250908004,Left ventricular ejection fraction,C0428772,Left ventricular ejection fraction,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,5041000175101,Estimated lower limit of left ventricular ejection fraction,-,-,exclude,Desc: code 250908004,C,HF,AESI
+Heart failure,SNOMEDCT_US,5051000175104,Estimated upper limit of left ventricular ejection fraction,-,-,exclude,Desc: code 250908004,C,HF,AESI
+Heart failure,SNOMEDCT_US,390116000,Left ventricular ejection fraction,C0428772,Left ventricular ejection fraction,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,704095000,Referral to heart failure exercise program,C3875300,Referral to heart failure exercise program,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,392733008,Heart failure excluded,C1271080,Heart failure excluded,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,394927007,Heart failure excluded,C1271080,Heart failure excluded,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,393688008,Heart failure excluded,C1271080,Heart failure excluded,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,196119001,Pulmonary edema NOS,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,19242006,Pulmonary edema,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,10674871000119105,Pulmonary edema caused by chemical fumes,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,11468004,Postoperative pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,120639003,Hantavirus pulmonary syndrome,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,196151000,Pulmonary insufficiency following shock,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,196152007,Pulmonary insufficiency following surgery,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,196153002,Pulmonary insufficiency following trauma,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233705000,Neurogenic pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233706004,Drug-induced acute pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233707008,High altitude pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233708003,Post-upper airway obstruction pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233709006,Toxic pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233710001,Chemical-induced pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233711002,Oxygen-induced pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,233712009,Fluid overload pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,240629003,Malarial shock lung,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,276637009,Hemorrhagic pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,352269591000119107,Acute respiratory distress syndrome due to vaping,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,370658281000119103,Acute respiratory distress syndrome due to dabbing,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,405276000,Negative pressure pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,674814021000119106,Acute respiratory distress syndrome due to COVID-19,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,698638005,Pregnancy induced hypertension with pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,698640000,Hypertension in the puerperium with pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,700458001,Pulmonary edema due to hypoproteinemia,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,840521002,Acute pulmonary edema caused by fume,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,840522009,Acute pulmonary edema caused by vapor,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,89687005,Postimmersion-submersion syndrome,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,95437004,Non-cardiogenic pulmonary edema,-,-,exclude,Desc: code 19242006,C,HF,AESI
+Heart failure,SNOMEDCT_US,194779001,Hypertensive heart and renal disease with (congestive) heart failure,C0494575,Hypertensive heart and renal disease with (congestive) heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194778009,Benign hypertensive heart and renal disease,C0155607,Benign hypertensive heart AND renal disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,66052004,Benign hypertensive heart AND renal disease,C0155607,Benign hypertensive heart AND renal disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,713678009,CHA2DS2-VASc score,C4049268,CHA2DS2-VASc score,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155383002,Ventricular hypertrophy,C0149721,Left Ventricular Hypertrophy,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195127003,Ventricular hypertrophy,C0149721,Left Ventricular Hypertrophy,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,55827005,Left ventricular hypertrophy,C0149721,Left Ventricular Hypertrophy,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,840303004,Mild left ventricular hypertrophy,-,-,possible,Desc: code 55827005,C,HF,AESI
+Heart failure,SNOMEDCT_US,840304005,Moderate left ventricular hypertrophy,-,-,possible,Desc: code 55827005,C,HF,AESI
+Heart failure,SNOMEDCT_US,840305006,Severe left ventricular hypertrophy,-,-,possible,Desc: code 55827005,C,HF,AESI
+Heart failure,SNOMEDCT_US,880052005,Acquired hypertrophy of left cardiac ventricle,-,-,possible,Desc: code 55827005,C,HF,AESI
+Heart failure,SNOMEDCT_US,266310003,Ventricular hypertrophy,C0149721,Left Ventricular Hypertrophy,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194781004,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure,C0494576,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,86234004,Hypertensive heart AND renal disease,C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155299005,Hypertensive heart and renal disease,C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194776008,Hypertensive heart and renal disease,C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194782006,Hypertensive heart and renal disease NOS,C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,443343001,Acute diastolic heart failure,C2732951,Acute diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,708018005,"Assessment using congestive heart failure, hypertension, age 2, diabetes mellitus, stroke 2 - vascular disease, age, sex category score",C3872824,"Assessment using congestive heart failure, hypertension, age 2, diabetes mellitus, stroke 2 - vascular disease, age, sex category score",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,735258002,"CHA2DS2-VASc (congestive heart failure, hypertension, age 2, diabetes mellitus, stroke 2, vascular disease, age, sex category) score",C4543635,"CHA2DS2-VASc (congestive heart failure, hypertension, age 2, diabetes mellitus, stroke 2, vascular disease, age, sex category) score",possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,417146007,Referral to heart failure nurse,C1563256,Referral to heart failure nurse,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,735259005,"CHA2DS2-VASc (congestive heart failure, hypertension, age 2, diabetes mellitus, stroke 2, vascular disease, age, sex category) stroke risk score",C4543636,"CHA2DS2-VASc (congestive heart failure, hypertension, age 2, diabetes mellitus, stroke 2, vascular disease, age, sex category) stroke risk score",possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,22959007,Cardiac arrest AND/OR heart failure following molar AND/OR ectopic pregnancy,C0269335,Cardiac arrest or heart failure following molar or ectopic pregnancy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155374007,Heart failure,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266248006,Heart failure NOS,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155377000,Heart failure NOS,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195117009,Cardiac failure NOS,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,8186001,Cardiomegaly,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,443414005,Cor bovinum,-,-,exclude,Desc: code 8186001,C,HF,AESI
+Heart failure,SNOMEDCT_US,443762000,Hypertrophic cardiomegaly,-,-,exclude,Desc: code 8186001,C,HF,AESI
+Heart failure,SNOMEDCT_US,462171004,Fetal cardiomegaly,-,-,exclude,Desc: code 8186001,C,HF,AESI
+Heart failure,SNOMEDCT_US,48121000,Congenital cardiomegaly,-,-,exclude,Desc: code 8186001,C,HF,AESI
+Heart failure,SNOMEDCT_US,71932004,Cardiac dilatation,-,-,exclude,Desc: code 8186001,C,HF,AESI
+Heart failure,SNOMEDCT_US,195122009,Cardiomegaly,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195129000,Cardiomegaly NOS,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233880002,Chronic myocardial disorder caused by chemical or external agent,C0340437,Chronic myocardial disorder due to chemical/external agent,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,442304009,Combined systolic and diastolic dysfunction,C2711489,Combined systolic and diastolic dysfunction,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,11321000175108,Heart failure education declined,C5396299,Heart failure education declined,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,424404003,Decompensated chronic heart failure,C1827266,Decompensated chronic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,423475008,Heart failure education,C1828111,Heart failure education,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233874005,Secondary dilated cardiomyopathy,C0264795,Secondary dilated cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,20529002,Secondary dilated cardiomyopathy,C0264795,Secondary dilated cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,11104006,Dilated cardiomyopathy due to phytanic acid storage disease,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,111285003,Dilated cardiomyopathy due to metabolic disorder,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1149109001,Dilated cardiomyopathy due to electrolyte imbalance,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1153452008,Dilated cardiomyopathy due to parasitic myocarditis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1177176009,Intermediate epidermolysis bullosa simplex with cardiomyopathy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1234750000,Alcoholic cardiomyopathy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,12563008,Dilated cardiomyopathy caused by radiation,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1264404009,Dilated cardiomyopathy due to scleroderma,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,165468981000119105,Toxic dilated cardiomyopathy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,21430002,Dilated cardiomyopathy due to rheumatoid arthritis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,2816000,Dilated cardiomyopathy due to myotonic dystrophy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,28869005,Dilated cardiomyopathy due to muscular dystrophy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,30496006,Dilated cardiomyopathy due to viral myocarditis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,35719004,Dilated cardiomyopathy due to systemic sclerosis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,36471000,Dilated cardiomyopathy due to systemic lupus erythematosus,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,39693003,Dilated cardiomyopathy due to granuloma,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,40532006,Dilated cardiomyopathy due to protozoan myocarditis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,413995009,Dilated cardiomyopathy due to taurine deficiency,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,44630002,Dilated cardiomyopathy due to fungal myocarditis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,46696008,Dilated cardiomyopathy due to dermatomyositis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,50270004,Dilated cardiomyopathy due to Friedreich's ataxia,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,54830008,Dilated cardiomyopathy due to bacterial myocarditis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,58629009,Dilated cardiomyopathy due to amyloidosis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,58911001,Dilated cardiomyopathy due to glycogen storage disease,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,6022005,Dilated cardiomyopathy due to sarcoidosis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,60514000,Dilated cardiomyopathy due to familial storage disease,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,699668009,Secondary nonischemic congestive cardiomyopathy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,725416005,Cirrhotic cardiomyopathy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,72972005,Dilated cardiomyopathy caused by drug,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,74249003,Dilated cardiomyopathy due to malignancy,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,79152002,Dilated cardiomyopathy due to neuromuscular disorder,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,8209004,Dilated cardiomyopathy due to hemochromatosis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,84733009,Dilated cardiomyopathy due to nutritional deficiency,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,86194008,Dilated cardiomyopathy due to infectious disease,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,86995005,Dilated cardiomyopathy due to mucopolysaccharidosis,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,871639003,Dilated cardiomyopathy due to mitochondrial disease,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,880014009,Dilated cardiomyopathy due to carnitine deficiency,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,880038008,Dilated cardiomyopathy due to lysosomal storage disease,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,880042006,Dilated cardiomyopathy caused by anthracycline,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,91604001,Dilated cardiomyopathy due to polyarteritis nodosa,-,-,exclude,Desc: code 20529002,C,HF,AESI
+Heart failure,SNOMEDCT_US,195035002,Secondary dilated cardiomyopathy,C0264795,Secondary dilated cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,441530006,Chronic diastolic heart failure,C2711480,Chronic diastolic heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,443344007,Acute on chronic diastolic heart failure,C2732749,Acute on chronic diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,443254009,Acute systolic heart failure,C2732748,Acute systolic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,721974000,Lowry MacLean syndrome,C0796020,Lowry Maclean syndrome,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,42343007,Congestive heart failure,C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,718287008,Provision of written information about heart failure,C4273448,Provision of written information about heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1367834002,Acute heart failure excluded,C6010384,Acute heart failure excluded,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,426611007,Congestive heart failure due to valvular disease,C1960707,Congestive heart failure due to valvular disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,43736008,Rheumatic left ventricular failure,C0264785,Rheumatic left ventricular failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194753005,Rheumatic left ventricular failure,C0264785,Rheumatic left ventricular failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,609389009,"At high risk of heart failure, stage B",C3662013,"At high risk of heart failure, stage B",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,161520009,H/O: Heart failure in last year,C0587124,H/O: Heart failure in last year,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,309634009,H/O: Heart failure in last year,C0587124,H/O: Heart failure in last year,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,138789008,H/O: Heart failure in last year,C0587124,H/O: Heart failure in last year,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,397912004,Cardiorespiratory failure,C1444565,Cardiorespiratory failure,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,30298009,Cardiorespiratory failure,C1444565,Cardiorespiratory failure,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,207553000,[D]Cardiorespiratory failure,C1444565,Cardiorespiratory failure,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,410431009,Cardiorespiratory failure,C1444565,Cardiorespiratory failure,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,158732004,[D]Cardiorespiratory failure,C1444565,Cardiorespiratory failure,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194890001,Chronic cor pulmonale,C1535090,Cor pulmonale (chronic),exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,715621003,Heart failure education not done,C4275081,Heart failure education not done,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,609556008,Systolic heart failure stage A,C3662026,Systolic heart failure stage A,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,44088000,Low cardiac output syndrome,C0600177,Low Cardiac Output Syndrome,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,609555007,Diastolic heart failure stage A,C3662024,Diastolic heart failure stage A,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,704096004,Referral to heart failure exercise program not indicated,C3875346,Referral to heart failure exercise program not indicated,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,11016261000119104,Nutritional therapy for congestive heart failure done,C4041295,Nutritional therapy for congestive heart failure done,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,429959009,Family history of heart failure,C2317056,Family history of heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,417996009,Systolic heart failure,C1135191,"Heart Failure, Systolic",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,441481004,Chronic systolic heart failure,C1135194,Chronic systolic heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,432991000124103,Documentation of heart failure medication action plan,C3495064,Documentation of heart failure medication action plan,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,92506005,Biventricular congestive heart failure,C0685095,Biventricular congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,418304008,Diastolic heart failure,C1135196,"Heart Failure, Diastolic",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,609388001,At high risk for heart failure stage A,C3662279,At high risk for heart failure stage A,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,216949005,Failure of sterile precautions during heart catheterization,C0497083,Injury due to failure of sterile precautions during heart catheterization,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,223181008,[X]Failure of sterile precautions during heart catheterisation,C0497083,Injury due to failure of sterile precautions during heart catheterization,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1296659009,Acute exacerbation of chronic heart failure,C4087508,Acute exacerbation of chronic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,389898006,Heart failure screen,C1272198,Heart failure screen,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,390630006,Heart failure screen,C1272198,Heart failure screen,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,390868005,Heart failure screen,C1272198,Heart failure screen,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,206281003,Respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,67782005,Acute respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,196154008,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155627006,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,196150004,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266411000,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,55565007,Heart failure following obstetric procedure,C0269926,Heart failure following obstetric procedure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,424372002,Edema of extremity,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,102560000,Edema of forearm,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102562008,Edema of elbow,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102563003,Edema of wrist,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102564009,Edema of hand,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102565005,Edema of finger,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102566006,Edema of thumb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102572006,Edema of lower extremity,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102573001,Edema of thigh,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102575008,Edema of knee,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,102576009,Edema of foot,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,10650831000119101,Venous stasis ulcer with edema of left lower leg,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,10652791000119106,Venous stasis ulcer with edema of right lower leg,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1172685001,"Macrothrombocytopenia, lymphedema, developmental delay, facial dysmorphism, camptodactyly syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1186725001,"Warts, immunodeficiency, lymphedema, anogenital dysplasia syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,11995641000119101,Edema of amputation stump of left upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,11995691000119109,Edema of amputation stump of left lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,11995741000119106,Edema of amputation stump of right upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,11995791000119103,Edema of amputation stump of right lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1204421005,"Lymphedema, posterior choanal atresia syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1217009002,Primary lymphedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1217248006,Primary lymphedema with systemic and visceral involvement,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1217249003,Primary lymphedema with systemic involvement,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1217250003,Primary lymphedema with visceral involvement,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1217251004,Syndromic primary lymphedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1222666002,EPHB4-related lymphatic-related hydrops fetalis,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1222667006,PIEZO1-related generalized lymphatic dysplasia with non-immune hydrops fetalis,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1222668001,CELSR1-related late-onset primary lymphedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1222669009,Congenital primary lymphedema of Gordon,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1222670005,GJC2-related late-onset primary lymphedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,12275121000119109,Postmastectomy lymphedema syndrome of bilateral upper limbs,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,12275171000119105,Postmastectomy lymphedema syndrome of right upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,12275221000119100,Postmastectomy lymphedema syndrome of left upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1254892005,Lipedema of lower extremity,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1255168008,Edema of amputation stump of upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1304270007,Edema of left thigh,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1304271006,Edema of right thigh,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,1304272004,Bilateral thigh edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15637871000119106,Lymphedema of right lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15637921000119102,Lymphedema of left lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15637971000119101,Lymphedema of bilateral lower limbs,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15638021000119100,Lymphedema of right upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15638071000119104,Lymphedema of left upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15638121000119104,Lymphedema of bilateral upper limbs,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15929861000119106,Venous stasis edema of bilateral lower limbs,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15929941000119103,Venous stasis edema of right lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,15930061000119106,Venous stasis edema of left lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,205385004,Constriction ring of lower limb with lymphedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,234146006,Hennekam syndrome,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,251490001,Lymphedematous hyperkeratosis,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,254199006,Hereditary lymphedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,26237000,Ankle edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,268264007,Constriction ring of upper limb with lymphedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,28724005,"Cholestasis-edema syndrome, Norwegian type",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,300981003,Gravitational edema of leg,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,33129002,Postmastectomy lymphedema syndrome,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,399889006,Hereditary lymphedema type I,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,400040008,Hereditary lymphedema type II,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,400158000,Primary lymphedema tardum,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,400211001,Hereditary lymphedema and yellow nails,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,402465005,Circumscribed nodular and tuberous pretibial myxedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,402466006,Diffuse pretibial myxedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,402467002,Elephantiasic pretibial myxedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,402670007,"Lymphedema of limbs due to immobility, chronic dependency and/or venous insufficiency",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,403385000,Lymphedema of lower extremity,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,439500002,Lymphedema of limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,442511009,"Progressive encephalopathy with edema, hypsarrhythmia and optic atrophy syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,443110007,Edema of upper arm,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,443111006,Edema of calf,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,443339000,Edema of palm of hand,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,443514008,Edema of shoulder,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,443710002,Edema of dorsum of hand,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,444956007,Edema of all toes,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,445011005,Edema of sole of foot,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,445124008,Edema of dorsum of foot,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,445126005,Edema of entire limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,445256008,Edema of buttock,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,445471005,Edema of extremity with extension to trunk,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,449620005,Lymphedema of upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,449621009,Lymphedema of upper arm,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,449707004,Edema of lower leg,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,479003,Graves' disease with pretibial myxedema AND with thyrotoxic crisis,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,60268006,Toxic diffuse goiter with pretibial myxedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,609376003,Acquired lymphedema of lower extremity,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,698975002,Edema of extremity of sudden onset,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,700057001,Emberger syndrome,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,706913006,Varicose veins of lower limb co-occurrent with edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,720986005,"Anhidrotic ectodermal dysplasia, immunodeficiency, osteopetrosis, lymphedema syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,721083007,Lymphedema hypoparathyroidism syndrome,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,721978002,"Lymphedema, atrial septal defect, facial changes syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,721979005,Lymphedema and cerebral arteriovenous anomaly syndrome,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,723363009,"Hypotrichosis, lymphedema, telangiectasia, renal defect syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,733037000,German syndrome,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,770678005,"Progressive encephalopathy with edema, hypsarrhythmia, and optic atrophy-like syndrome",-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,77123007,Lymphedema praecox,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,78146007,Pretibial myxedema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816179007,Edema of left lower leg,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816180005,Edema of right lower leg,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816181009,Bilateral lower limb edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816182002,Edema of left lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816183007,Edema of right lower limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816184001,Edema of left upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816185000,Edema of right upper limb,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816186004,Bilateral upper limb edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816190002,Bilateral lower leg edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816194006,Edema of left upper arm,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816195007,Edema of right upper arm,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,816196008,Bilateral upper arm edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,829986000,Bilateral feet edema,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,83011000119100,Venous stasis ulcer co-occurrent with edema of lower leg,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,8634009,Distichiasis-lymphedema syndrome,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,890183008,Lymphedema due to podoconiosis,-,-,exclude,Desc: code 424372002,C,HF,AESI
+Heart failure,SNOMEDCT_US,271809000,Peripheral edema,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,206893004,[D]Peripheral edema,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,82014009,Peripheral edema,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,158246003,[D]Peripheral edema,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,609386002,At increased risk for heart failure,C3662281,At increased risk for heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,609387006,At high risk for heart failure,-,-,exclude,Desc: code 609386002,C,HF,AESI
+Heart failure,SNOMEDCT_US,285211000119102,Congestive heart failure as post-operative complication of cardiac surgery,C4047979,Congestive heart failure as post-operative complication of cardiac surgery,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,15964661000119102,Acute cor pulmonale due to septic pulmonary embolism,C5438216,Acute cor pulmonale due to septic pulmonary embolism,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,762994006,New York Heart Association Classification class,C4706232,New York Heart Association Classification class,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,417359009,Seen by community heart failure nurse,C1562135,Seen by community heart failure nurse,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,416717003,Seen in heart failure clinic,C1563224,Seen in heart failure clinic,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1264003007,Postcardiotomy acute right ventricular failure,C5788228,Postcardiotomy acute right ventricular failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,142256001,Impaired left ventricular function,C0242698,"Ventricular Dysfunction, Left",possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,165086001,Impaired left ventricular function,C0242698,"Ventricular Dysfunction, Left",possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,275514001,Impaired left ventricular function,C0242698,"Ventricular Dysfunction, Left",possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,371862006,Depression of left ventricular systolic function,-,-,possible,Desc: code 275514001,C,HF,AESI
+Heart failure,SNOMEDCT_US,440589006,Knowledge level about heart failure management,C2585901,Knowledge level about heart failure management,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,138777006,H/O: heart failure,C0455531,H/O: heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,161505003,H/O: heart failure,C0455531,H/O: heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,101281000119107,Congestive heart failure due to cardiomyopathy,C3697706,Congestive heart failure due to cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,285221000119109,Congestive heart failure as post-operative complication of non-cardiac surgery,C4047981,Congestive heart failure as post-operative complication of non-cardiac surgery,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,15629741000119102,Systolic heart failure stage C due to ischemic cardiomyopathy,C4303722,Systolic heart failure stage C due to ischemic cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,15629641000119107,Systolic heart failure stage B due to ischemic cardiomyopathy,C4303723,Systolic heart failure stage B due to ischemic cardiomyopathy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,85232009,Acute edema of lung with heart disease,C1306063,Acute left ventricular failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195114002,Acute left ventricular failure,C1306063,Acute left ventricular failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,62657007,Cardiac arrest AND/OR failure following anesthesia AND/OR sedation in labor AND/OR delivery,C0269917,Cardiac arrest AND/OR failure following anesthesia AND/OR sedation in labor AND/OR delivery,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,308118002,Cardiac failure therapy,C0585944,Cardiac failure therapy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,151157005,Cardiac failure therapy,C0585944,Cardiac failure therapy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,182826002,Cardiac failure therapy,C0585944,Cardiac failure therapy,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,763008007,"CHADS2 (congestive heart failure, hypertension, age 75 years or older, diabetes mellitus and previous stroke or transient ischemic attack) score",C4706244,"CHADS2 (congestive heart failure, hypertension, age 75 years or older, diabetes mellitus and previous stroke or transient ischemic attack) score",possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,763007002,"Assessment using CHADS2 (congestive heart failure, hypertension, age 75 years or older, diabetes mellitus and previous stroke or transient ischemic attack) score",C4706243,"Assessment using CHADS2 (congestive heart failure, hypertension, age 75 years or older, diabetes mellitus and previous stroke or transient ischemic attack) score",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,213151004,Heart transplant failure and rejection,C0348882,Heart transplant failure and rejection,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,213152006,Heart-lung transplant failure and rejection,C0348883,Heart-lung transplant failure and rejection,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,191382009,Chronic congestive splenomegaly,C0398661,Chronic congestive splenomegaly,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194885004,Chronic pulmonary heart disease,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266233000,Chronic pulmonary heart disease NOS,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,79955004,Chronic cor pulmonale,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,87837008,Chronic cardiopulmonary disease,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155327003,Chronic pulmonary heart disease,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,393703008,Heart failure confirmed,C1271093,Heart failure confirmed,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,395105005,Heart failure confirmed,C1271093,Heart failure confirmed,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,392748002,Heart failure confirmed,C1271093,Heart failure confirmed,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,390884006,Heart failure follow-up,C1272214,Heart failure follow-up,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,390671000,Heart failure follow-up,C1272214,Heart failure follow-up,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,389937002,Heart failure follow-up,C1272214,Heart failure follow-up,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,389838008,Heart failure annual review,C1272215,Heart failure annual review,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,390885007,Heart failure annual review,C1272215,Heart failure annual review,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,390570006,Heart failure annual review,C1272215,Heart failure annual review,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,82608003,Atrial dilatation,C0264734,Atrial dilatation,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,253347007,Right atrial appendage aneurysm,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253350005,Right atrial dilatation,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253351009,Giant right atrium,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253358003,Left atrial appendage aneurysm,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253361002,Left atrial dilatation,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253362009,Giant left atrium,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253364005,Foramen ovale valvar aneurysm,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,36665001,Atrial aneurysm,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,459180002,Aneurysm of patch of atrioventricular septal defect,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,472772002,Fetal right atrial dilatation,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,716773002,Familial idiopathic dilatation of right atrium,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,770432008,Ectasia of left atrial appendage,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,770433003,Ectasia of right atrial appendage,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,93051009,Congenital dilatation of atrium,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,95440004,Atrial septal aneurysm,-,-,possible,Desc: code 82608003,C,HF,AESI
+Heart failure,SNOMEDCT_US,195123004,Atrial dilatation,C0264734,Atrial dilatation,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195124005,Ventricular dilatation,C0264733,Ventricular dilatation (disorder),exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,6210001,Cardiac ventricular dilatation,C0264733,Ventricular dilatation (disorder),exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1268523009,Acquired dilatation of right cardiac ventricle,-,-,exclude,Desc: code 6210001,C,HF,AESI
+Heart failure,SNOMEDCT_US,253522006,Right cardiac ventricular dilatation,-,-,exclude,Desc: code 6210001,C,HF,AESI
+Heart failure,SNOMEDCT_US,253541009,Left cardiac ventricular dilatation,-,-,exclude,Desc: code 6210001,C,HF,AESI
+Heart failure,SNOMEDCT_US,880002001,Acquired dilatation of left cardiac ventricle,-,-,exclude,Desc: code 6210001,C,HF,AESI
+Heart failure,SNOMEDCT_US,93053007,Congenital dilatation of cardiac ventricle,-,-,exclude,Desc: code 6210001,C,HF,AESI
+Heart failure,SNOMEDCT_US,60856006,Cardiac insufficiency following cardiac surgery,C0264730,Cardiac insufficiency following cardiac surgery,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,5053004,Cardiac insufficiency due to prosthesis,C0264731,Cardiac insufficiency due to prosthesis,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,7411000175102,Chronic heart failure co-occurrent with normal ejection fraction,C4280902,Chronic heart failure co-occurrent with normal ejection fraction,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,7421000175106,Acute heart failure co-occurrent with normal ejection fraction,C4280903,Acute heart failure co-occurrent with normal ejection fraction,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,103331000119103,Toxic cardiomyopathy,C5243783,Toxic cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,16228931000119102,Cardiomyopathy caused by drug,-,-,exclude,Desc: code 103331000119103,C,HF,AESI
+Heart failure,SNOMEDCT_US,155376009,Left ventricular failure,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,7401000175100,Acute on chronic heart failure co-occurrent with normal ejection fraction,C4280904,Acute on chronic heart failure co-occurrent with normal ejection fraction,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,276514007,Neonatal cardiac failure,C0455993,Neonatal cardiac failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,206594000,Neonatal cardiac failure,C0455993,Neonatal cardiac failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,15781000119107,Hypertensive heart AND chronic kidney disease with congestive heart failure,C3665458,Hypertensive heart AND chronic kidney disease with congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,360371003,Acute cardiac pulmonary edema,C0398350,Acute cardiac pulmonary edema,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,233704001,Acute cardiac pulmonary edema,C0398350,Acute cardiac pulmonary edema,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,426300009,Tachycardia-induced cardiomyopathy,C1960445,Tachycardia-induced cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,13839000,Bernheim's syndrome,C0264729,Bernheim's syndrome,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,25544003,Low output heart failure,C0264728,Low output heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,102559005,Edema of arm,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,102558002,Edema of the upper extremity,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,88805009,Chronic congestive heart failure,C0264722,Chronic congestive heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195110006,Chronic congestive heart failure,C0264722,Chronic congestive heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,364006,Acute left-sided heart failure,C0264725,Acute left-sided heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,309810002,"Cardiac arrest, unspecified",C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,397829000,Asystole,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,251189000,Asystole,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195090009,"Cardiac arrest, unspecified",C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,410429000,Cardiac arrest,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,10745231000119102,Cardiac arrest due to administration of anesthesia in pregnancy,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,10750641000119101,Cardiac arrest due to failed attempted abortion,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,10760181000119109,Cardiac arrest due to miscarriage,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,10811961000119109,Cardiac arrest due to incomplete miscarriage,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,1149361009,Cardiac arrest due to procedure,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,1149362002,Cardiac arrest during procedure,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,1264229001,Fetal cardiac arrest,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,15964501000119104,Cardiac arrest during cardiac surgery,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,15964581000119107,Cardiac arrest following cardiac surgery,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,16574001,Cardiac arrest following obstetric procedure,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,180906006,Neonatal cardiac arrest,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,195083004,Ventricular fibrillation and flutter,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,233915000,Paroxysmal familial ventricular fibrillation,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,233927002,Cardiac arrest with successful resuscitation,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,234172002,Pulseless electrical activity,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,261195002,Circulatory arrest,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,309809007,Pulseless electrical activity with successful resuscitation,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,422970001,Cardiac arrest due to trauma,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,423168004,Cardiac arrest due to respiratory disorder,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,423191000,Cardiac arrest due to cardiac disorder,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,424571008,Cardiac arrest due to drowning,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,429243003,Sustained ventricular fibrillation,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,5561000124105,Idiopathic cardiac arrest,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,609506003,Induced termination of pregnancy complicated by cardiac arrest,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,703162001,Bradycardic cardiac arrest,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,716050002,Cardiac arrest during surgery,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,71908006,Ventricular fibrillation,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,723866006,Idiopathic ventricular fibrillation not Brugada type,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,78240009,Cardiac arrest due to pacemaker failure,-,-,exclude,Desc: code 410429000,C,HF,AESI
+Heart failure,SNOMEDCT_US,195085006,Asystole,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,155372006,Cardiac arrest,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,74960003,Acute left-sided congestive heart failure,C0264721,Acute left-sided congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,23685000,Rheumatic heart disease,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1148765006,Chronic rheumatic carditis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,1149066008,Chronic rheumatic pancarditis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,1155719000,Rheumatic mitral valve obstruction,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,1155721005,Rheumatic aortic valve obstruction,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,12023003,Rheumatic disease of aortic valve,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,16063004,Rheumatic disease of heart valve,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,16440002,Rheumatic disease of mitral AND aortic valves,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,17759006,Rheumatic aortic stenosis with regurgitation,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,18687009,Rheumatic disease of pulmonary valve,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,19036004,Rheumatic heart valve stenosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,194741006,Rheumatic tricuspid stenosis and insufficiency,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,250999000,Rheumatic mitral valve leaflet changes,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,28284007,Rheumatic heart valve stenosis with insufficiency,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,286011000119101,Rheumatic mitral valve annular calcification,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,286031000119106,Rheumatic mitral valve prolapse,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,286947004,Chronic rheumatic mitral valvulitis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,31085000,Rheumatic mitral regurgitation,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,34126003,Rheumatic pulmonary valve insufficiency,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,370141003,Rheumatic mitral AND aortic valve obstruction,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,429347004,Rheumatic aortic valve sclerosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,43121002,Rheumatic heart valve regurgitation,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,44993000,Rheumatic mitral valve and aortic valve stenosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,46165000,Chronic rheumatic endocarditis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,49699002,Rheumatic disease of tricuspid valve,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,59464004,Rheumatic mitral AND aortic valve regurgitation,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,61012002,Chronic rheumatic myocarditis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,67696008,Rheumatic tricuspid valve regurgitation,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,71799002,Rheumatic mitral valve stenosis AND aortic valve insufficiency,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,72011007,Rheumatic aortic stenosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,756003,Chronic rheumatic myopericarditis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,78031003,Rheumatic aortic regurgitation,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,78069008,Chronic rheumatic pericarditis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,787001,Rheumatic mitral stenosis with regurgitation,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,81552002,Rheumatic mitral valve insufficiency and aortic valve stenosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,83014000,MacCallum's patch,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,83898004,Rheumatic disease of mitral valve,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,85971001,Rheumatic pulmonary valve stenosis with insufficiency,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,86466006,Rheumatic mitral stenosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,88318005,Rheumatic tricuspid valve stenosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,89456004,Chronic rheumatic valvulitis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,90453003,Chronic rheumatic mediastinopericarditis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,91442002,Rheumatic pulmonary valve stenosis,-,-,exclude,Desc: code 23685000,C,HF,AESI
+Heart failure,SNOMEDCT_US,155293006,Rheumatic heart disease NOS,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,201793007,Rheumatic carditis,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194752000,Rheumatic heart disease unspecified,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266286002,Rheumatic heart disease NOS,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,389995008,Congestive cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195021004,Primary dilated cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,53043001,Primary idiopathic dilated cardiomyopathy,-,-,exclude,Desc: code 195021004,C,HF,AESI
+Heart failure,SNOMEDCT_US,74368002,CCM - Congestive cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,399020009,Dilated cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,111000119104,Nonischemic congestive cardiomyopathy,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,1179293006,Erythrokeratodermia cardiomyopathy syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,413994008,Dilated cardiomyopathy with connective tissue disorder,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,472327008,Fetal dilated cardiomyopathy,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,64749001,Dilated cardiomyopathy due to infiltration,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,702424003,Dilated cardiomyopathy 3B,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,719380003,Microcephalus cardiomyopathy syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,719451006,Dilated cardiomyopathy with hypergonadotropic hypogonadism syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,719824001,Vici syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,719835006,Wooly hair and palmoplantar keratoderma with dilated cardiomyopathy syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,719839000,Tubular renal disease with cardiomyopathy syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,720609003,Cardiomyopathy with cataract and hip spine disease syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,721014007,Heart-hand syndrome Slovenian type,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,723993005,Sensorineural deafness with dilated cardiomyopathy syndrome,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,766883006,Familial dilated cardiomyopathy with conduction defect due to LMNA mutation,-,-,exclude,Desc: code 399020009,C,HF,AESI
+Heart failure,SNOMEDCT_US,195109001,Acute congestive heart failure,C0264719,Acute congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,10633002,Acute congestive heart failure,C0264719,Acute congestive heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,48447003,Chronic heart failure,C0264716,Chronic heart failure,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,134440006,Referral to heart failure clinic,C1277209,Referral to heart failure clinic,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,366890008,Referral to heart failure clinic,C1277209,Referral to heart failure clinic,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,366810007,Referral to heart failure clinic,C1277209,Referral to heart failure clinic,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,196148007,"Acute edema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,40541001,Acute pulmonary edema,C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,123262009,"Acute edema of lung, NOS",C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,196149004,Acute pulmonary edema NOS,C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,SNOMEDCT_US,266249003,Ventricular hypertrophy,C0340279,Ventricular hypertrophy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,1268734005,Acquired hypertrophy of right cardiac ventricle,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,204306007,Pentalogy of Fallot,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,204351007,Fallot's trilogy,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253512000,Tetralogy of Fallot with pulmonary stenosis,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253513005,Tetralogy of Fallot with atresia of pulmonary valve,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253514004,Dextraposition of aorta in Fallot's tetralogy,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,253515003,Ventricular septal defect in Fallot's tetralogy,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,399228007,Tetralogy of Fallot with absent pulmonary valve,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,723336008,Fallot complex with intellectual disability and growth delay syndrome,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,762433009,Tetralogy of Fallot with pulmonary atresia and systemic-to-pulmonary collateral artery,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,766976003,"Pulmonary valve agenesis, tetralogy of Fallot, absence of ductus arteriosus syndrome",-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,86299006,Tetralogy of Fallot,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,93078006,Congenital hypertrophy of cardiac ventricle,-,-,exclude,Desc: code 266249003,C,HF,AESI
+Heart failure,SNOMEDCT_US,56675007,Acute heart failure,C0264714,Acute heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,195116000,Acute heart failure,C0264714,Acute heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,196115007,Pulmonary congestion and hypostasis,C0155910,Pulmonary congestion and hypostasis,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,196120007,Pulmonary congestion and hypostasis NOS,C0155910,Pulmonary congestion and hypostasis,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,120891000119109,Diastolic heart failure stage C,C3531731,Diastolic heart failure stage C,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,120881000119106,Diastolic heart failure stage D,C3531730,Diastolic heart failure stage D,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,89792004,Right ventricular hypertrophy,C0162770,Right Ventricular Hypertrophy,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,72481000119103,Congestive heart failure as early postoperative complication,C3697987,Congestive heart failure as early postoperative complication,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,207027002,[D]Cardiogenic shock,C0036980,"Shock, Cardiogenic",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,158355003,[D]Cardiogenic shock,C0036980,"Shock, Cardiogenic",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,89138009,Cardiogenic shock,C0036980,"Shock, Cardiogenic",narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,328851000119107,Cardiogenic shock following procedure,-,-,narrow,Desc: code 89138009,C,HF,AESI
+Heart failure,SNOMEDCT_US,216989004,Mechanical failure of instrument or apparatus during heart catheterization,C0261559,Mechanical failure of instrument or apparatus during heart catheterization,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,702843005,Congestive heart failure clinic,C3838757,Congestive heart failure clinic,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,77737007,Benign hypertensive heart disease with congestive heart failure,C0155589,Benign hypertensive heart disease with congestive cardiac failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,194767001,Benign hypertensive heart disease with congestive cardiac failure,C0155589,Benign hypertensive heart disease with congestive cardiac failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,82523003,Congestive rheumatic heart failure,C0155582,Congestive rheumatic heart failure,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,704242009,Fetal heart failure due to extracardiac disease,C3875353,Fetal heart failure due to extracardiac disease,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,81236001,Hemosiderin-laden macrophage,C0333633,Hemosiderin-laden macrophage,exclude,,C,HF,AESI
+Heart failure,SNOMEDCT_US,120861000119102,Systolic heart failure stage C,C3531729,Systolic heart failure stage C,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,120851000119104,Systolic heart failure stage D,C3531728,Systolic heart failure stage D,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,67441000119101,Congestive heart failure stage C,C3532937,Congestive heart failure stage C,narrow,,C,HF,AESI
+Heart failure,SNOMEDCT_US,67431000119105,Congestive heart failure stage D,C3532936,Congestive heart failure stage D,narrow,,C,HF,AESI
+Heart failure,MDR,10007522,Cardiac asthma,C1956414,Cardiac asthma,narrow,,C,HF,AESI
+Heart failure,MDR,10003556,Asthma cardiac,C1956414,Cardiac asthma,narrow,,C,HF,AESI
+Heart failure,MDR,10043113,Tamponade cardiac,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,MDR,10053565,Pericardial tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,MDR,10007610,Cardiac tamponade,C0007177,Cardiac Tamponade,narrow,,C,HF,AESI
+Heart failure,MDR,10037368,Pulmonary congestion,C0242073,Pulmonary congestion,exclude,,C,HF,AESI
+Heart failure,MDR,10008467,Chest congestion,C0242073,Pulmonary congestion,exclude,,C,HF,AESI
+Heart failure,MDR,10010680,Congestion pulmonary,C0242073,Pulmonary congestion,exclude,,C,HF,AESI
+Heart failure,MDR,10025079,Lung congestion,C0242073,Pulmonary congestion,exclude,,C,HF,AESI
+Heart failure,MDR,10086379,Chronic rheumatic heart disease,C0175708,Chronic rheumatic heart disease,exclude,,C,HF,AESI
+Heart failure,MDR,10001030,Acute pulmonary oedema due to fumes and vapours,C0155895,Acute pulmonary edema due to fumes and vapors,exclude,,C,HF,AESI
+Heart failure,MDR,10001025,Acute pulmonary edema due to fumes and vapors,C0155895,Acute pulmonary edema due to fumes and vapors,exclude,,C,HF,AESI
+Heart failure,MDR,10029537,Non-cardiogenic pulmonary edema,C3241936,Non-cardiogenic pulmonary edema,exclude,,C,HF,AESI
+Heart failure,MDR,10029538,Non-cardiogenic pulmonary oedema,C3241936,Non-cardiogenic pulmonary edema,exclude,,C,HF,AESI
+Heart failure,MDR,10045917,Unspecified hypertensive heart disease with congestive heart failure,C0264650,Hypertensive heart disease with congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10070760,Acute bi-ventricular heart failure,C2939049,Acute bi-ventricular heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10048858,Ischaemic cardiomyopathy,C0349782,Ischemic cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,MDR,10055217,Ischemic cardiomyopathy,C0349782,Ischemic cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,MDR,10020818,"Hypertensive heart and renal disease, unspec, w/o ment of congestive heart failure or renal failure",C0859775,"Hypertensive heart and renal disease, unspec, w/o ment of congestive heart failure or renal failure",narrow,,C,HF,AESI
+Heart failure,MDR,10069140,Myocardial depression,C0340515,Myocardial dysfunction,possible,,C,HF,AESI
+Heart failure,MDR,10067051,End stage cardiac failure,C1868938,End stage cardiac failure,narrow,,C,HF,AESI
+Heart failure,MDR,10001026,Acute pulmonary heart disease,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,MDR,10010969,Cor pulmonale acute,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,MDR,10000697,Acute cor pulmonale,C0155671,Acute pulmonary heart disease,narrow,,C,HF,AESI
+Heart failure,MDR,10038669,Respiratory arrest,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10003115,Arrest respiratory,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10003114,Arrest pulmonary,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10037323,Pulmonary arrest,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10006337,Breathing arrested,C0162297,Respiratory arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10007563,Cardiac failure right,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,MDR,10016163,Failure right heart,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,MDR,10039152,Right heart failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,MDR,10039163,Right ventricular failure,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,MDR,10060947,Right ventricular insufficiency,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,MDR,10039164,Right ventricular failures,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,MDR,10023508,Kyphoscoliotic heart disease,-,-,narrow,Desc: code 10039164,C,HF,AESI
+Heart failure,MDR,10049633,Shoshin beriberi,-,-,narrow,Desc: code 10039164,C,HF,AESI
+Heart failure,MDR,10063082,Acute right ventricular failure,-,-,narrow,Desc: code 10039164,C,HF,AESI
+Heart failure,MDR,10063084,Chronic right ventricular failure,-,-,narrow,Desc: code 10039164,C,HF,AESI
+Heart failure,MDR,10063561,Pulmonary artery wall hypertrophy,-,-,narrow,Desc: code 10039164,C,HF,AESI
+Heart failure,MDR,10090763,Post pulmonary embolism syndrome,-,-,narrow,Desc: code 10039164,C,HF,AESI
+Heart failure,MDR,10039340,RVF,C0235527,"Heart Failure, Right-Sided",narrow,,C,HF,AESI
+Heart failure,MDR,10020829,Hypertensive renal disease NOS,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,MDR,10020836,"Hypertensive renal disease, unspecified",C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,MDR,10020828,Hypertensive renal disease,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,MDR,10055171,Hypertensive nephropathy,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,MDR,10029153,Nephropathy hypertensive,C0848548,hypertensive nephropathy,exclude,,C,HF,AESI
+Heart failure,MDR,10054489,Edema due to cardiac disease,C0013608,"Edema, Cardiac",possible,,C,HF,AESI
+Heart failure,MDR,10049640,Cardiac induced oedema,C0013608,"Edema, Cardiac",possible,,C,HF,AESI
+Heart failure,MDR,10049641,Cardiac induced edema,C0013608,"Edema, Cardiac",possible,,C,HF,AESI
+Heart failure,MDR,10049632,Oedema due to cardiac disease,C0013608,"Edema, Cardiac",possible,,C,HF,AESI
+Heart failure,MDR,10066159,Decompensated heart failure,C0581377,Decompensated cardiac failure,narrow,,C,HF,AESI
+Heart failure,MDR,10087136,Heart transplant failure,C0340531,Cardiac transplant failure,narrow,,C,HF,AESI
+Heart failure,MDR,10076396,Heart failure with preserved ejection fraction,C2960127,Heart failure with normal ejection fraction,narrow,,C,HF,AESI
+Heart failure,MDR,10020810,"Hypertensive heart and renal disease, benign, with congestive heart failure and renal failure",C0155611,"Hypertensive heart and chronic kidney disease, benign, with heart failure and chronic kidney disease stage V or end stage renal disease",narrow,,C,HF,AESI
+Heart failure,MDR,10020811,"Hypertensive heart and renal disease, benign, with renal failure",C0155610,"Hypertensive heart and chronic kidney disease, benign, without heart failure and with chronic kidney disease stage V or end stage renal disease",exclude,,C,HF,AESI
+Heart failure,MDR,10020827,"Hypertensive heart disease, unspecified",C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10020823,Hypertensive heart disease,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10020824,Hypertensive heart disease NOS,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10045916,Unspecified hypertensive heart disease,C0152105,Hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10013106,Disease heart pulmonary,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,MDR,10010971,Cor pulmonale NOS,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,MDR,10010968,Cor pulmonale,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,MDR,10019275,Heart disease pulmonary,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,MDR,10069170,Left ventricular ejection fraction,C0428772,Left ventricular ejection fraction,exclude,,C,HF,AESI
+Heart failure,MDR,10091535,Neurogenic pulmonary oedema,C0340098,Neurogenic pulmonary edema,exclude,,C,HF,AESI
+Heart failure,MDR,10091544,Neurogenic pulmonary edema,C0340098,Neurogenic pulmonary edema,exclude,,C,HF,AESI
+Heart failure,MDR,10064079,Heart failure NYHA class I,C1536130,Heart failure NYHA class I,narrow,,C,HF,AESI
+Heart failure,MDR,10087191,Ischemic heart failure,C5577977,Ischaemic heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10087192,Ischaemic heart failure,C5577977,Ischaemic heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10064080,Heart failure NYHA class II,C1536131,Heart failure NYHA class II,narrow,,C,HF,AESI
+Heart failure,MDR,10064081,Heart failure NYHA class III,C1536132,Heart failure NYHA class III,narrow,,C,HF,AESI
+Heart failure,MDR,10069501,Left ventricular systolic dysfunction,C1277187,Left ventricular systolic dysfunction,possible,,C,HF,AESI
+Heart failure,MDR,10064082,Heart failure NYHA class IV,C1536133,Heart failure NYHA class IV,narrow,,C,HF,AESI
+Heart failure,MDR,10014253,Edema pulmonary,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10037424,Pulmonary oedemas,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10037427,Pulmonary oedema post fume inhalation,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10050459,Pulmonary oedema neonatal,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10052235,Transfusion-related acute lung injury,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10064715,Reexpansion pulmonary oedema,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10069351,Acute lung injury,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10074608,Leukostasis syndrome,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10077266,Polymer fume fever,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10080589,Negative pressure pulmonary oedema,-,-,exclude,Desc: code 10037424,C,HF,AESI
+Heart failure,MDR,10030126,Oedema pulmonary,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10037423,Pulmonary oedema,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10014233,Edema lung,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10037426,Pulmonary oedema NOS,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10025112,Lung oedema,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10037375,Pulmonary edema,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10025084,Lung edema,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10055929,Oedema lung,C0034063,Pulmonary Edema,exclude,,C,HF,AESI
+Heart failure,MDR,10020809,"Hypertensive heart and renal disease, benign, with congestive heart failure",C0155609,"Hypertensive heart and chronic kidney disease, benign, with heart failure and with chronic kidney disease stage I through stage IV, or unspecified",narrow,,C,HF,AESI
+Heart failure,MDR,10020820,"Hypertensive heart and renal disease, unspecified, with congestive heart failure",C0494575,Hypertensive heart and renal disease with (congestive) heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10020808,"Hypertensive heart and renal disease, benign",C0155607,Benign hypertensive heart AND renal disease,possible,,C,HF,AESI
+Heart failure,MDR,10078289,Heart failure with reduced ejection fraction,C3839346,Heart failure with reduced ejection fraction,narrow,,C,HF,AESI
+Heart failure,MDR,10076965,CHA2DS2-VASc-score,C4049268,CHA2DS2-VASc score,exclude,,C,HF,AESI
+Heart failure,MDR,10049773,Left ventricular hypertrophy,C0149721,Left Ventricular Hypertrophy,possible,,C,HF,AESI
+Heart failure,MDR,10050581,Left ventricular enlargement,C0149721,Left Ventricular Hypertrophy,possible,,C,HF,AESI
+Heart failure,MDR,10025164,LVH,C0149721,Left Ventricular Hypertrophy,possible,,C,HF,AESI
+Heart failure,MDR,10020816,"Hypertensive heart and renal disease, malignant, with congestive heart failure and renal failure",C0155606,"Hypertensive heart and renal disease, malignant, with congestive heart failure and renal failure",narrow,,C,HF,AESI
+Heart failure,MDR,10088172,Familial dilated cardiomyopathy,C0340427,Familial dilated cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,MDR,10020821,"Hypertensive heart and renal disease, unspecified, with congestive heart failure and renal failure",C0494576,Hypertensive heart and renal disease with both (congestive) heart failure and renal failure,narrow,,C,HF,AESI
+Heart failure,MDR,10020807,Hypertensive heart and renal disease NOS,C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,MDR,10020819,"Hypertensive heart and renal disease, unspecified",C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,MDR,10020806,Hypertensive heart and renal disease,C0155601,Hypertensive heart and renal disease,possible,,C,HF,AESI
+Heart failure,MDR,10080288,Acute diastolic heart failure,C2732951,Acute diastolic heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10020817,"Hypertensive heart and renal disease, malignant, with renal failure",C0155605,"Hypertensive heart and renal disease, malignant, with renal failure",possible,,C,HF,AESI
+Heart failure,MDR,10020815,"Hypertensive heart and renal disease, malignant, with congestive heart failure",C0155604,"Hypertensive heart and renal disease, malignant, with congestive heart failure",narrow,,C,HF,AESI
+Heart failure,MDR,10025602,Malignant hypertensive heart and renal disease,C0155602,Malignant hypertensive heart AND renal disease,possible,,C,HF,AESI
+Heart failure,MDR,10020814,"Hypertensive heart and renal disease, malignant",C0155602,Malignant hypertensive heart AND renal disease,possible,,C,HF,AESI
+Heart failure,MDR,10019279,Heart failure,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10016145,Failure heart,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10019282,Heart failure (NOS),C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10019290,Heart insufficiency,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007569,Cardiac function failure,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10019280,Heart failures,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10003445,Ascites,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10018713,Gravitational oedema,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10018723,Grey syndrome neonatal,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10020919,Hypervolaemia,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10048959,Peripheral swelling,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10048961,Localised oedema,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10049779,Peripheral oedema neonatal,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10049874,Cardio-respiratory distress,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10051448,Hepatojugular reflux,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10054936,Cardiac cirrhosis,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10060953,Ventricular failure,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10063083,Chronic left ventricular failure,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10063181,Propofol infusion syndrome,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10066174,Transfusion-related circulatory overload,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10068230,Cardiorenal syndrome,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10073708,Obstructive shock,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10076203,Radiation associated cardiac failure,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10076916,Kidney congestion,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10082480,Cardiohepatic syndrome,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10084058,Congestive hepatopathy,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10085364,Pulmonary venous hypertension,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10090665,Pericardial decompression syndrome,-,-,narrow,Desc: code 10019280,C,HF,AESI
+Heart failure,MDR,10019285,"Heart failure, unspecified",C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007562,Cardiac failure NOS,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007568,Cardiac function failed,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007555,Cardiac failure (NOS),C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007554,Cardiac failure,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10022462,Insufficiency cardiac,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007582,Cardiac insufficiency,C0018801,Heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10019278,Heart enlarged,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,MDR,10007634,Cardiomegaly NOS,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,MDR,10007632,Cardiomegaly,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,MDR,10027132,Megalocardia,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,MDR,10014846,Enlargement heart,C0018800,Cardiomegaly,exclude,,C,HF,AESI
+Heart failure,MDR,10045663,Unspecified circulatory system disorder,C0728936,Disorder of circulatory system,exclude,,C,HF,AESI
+Heart failure,MDR,10013205,Disorder circulatory system,C0728936,Disorder of circulatory system,exclude,,C,HF,AESI
+Heart failure,MDR,10009198,Circulatory system disorder (NOS),C0728936,Disorder of circulatory system,exclude,,C,HF,AESI
+Heart failure,MDR,10020812,"Hypertensive heart and renal disease, benign, without mention of congestive heart or renal failure",C0859765,"Hypertensive heart and renal disease, benign, without mention of congestive heart or renal failure",possible,,C,HF,AESI
+Heart failure,MDR,10081783,Chronic diastolic heart failure,C2711480,Chronic diastolic heart failure,exclude,,C,HF,AESI
+Heart failure,MDR,10087137,Heart-lung transplant failure,C1404114,Heart-lung transplant failure,exclude,,C,HF,AESI
+Heart failure,MDR,10077979,Acute systolic heart failure,C2732748,Acute systolic heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007564,"Cardiac failure, congestive",C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10010684,Congestive heart failure,C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10016146,Failure heart congestive,C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10008502,CHF,C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10010682,Congestive cardiac failure,C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007836,CCF,C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007559,Cardiac failure congestive,C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10019284,"Heart failure, congestive",C0018802,Congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007560,Cardiac failure high output,C0221045,High output heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10020080,High output heart failure,C0221045,High output heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10051093,Cardiopulmonary failure,C1444565,Cardiorespiratory failure,possible,,C,HF,AESI
+Heart failure,MDR,10049125,Cardio-respiratory failure,C1444565,Cardiorespiratory failure,possible,,C,HF,AESI
+Heart failure,MDR,10064652,ADHF,C1609524,ADHF,narrow,,C,HF,AESI
+Heart failure,MDR,10064653,Acute decompensated heart failure,C1609524,ADHF,narrow,,C,HF,AESI
+Heart failure,MDR,10052337,Diastolic dysfunction,C0520863,Diastolic dysfunction,possible,,C,HF,AESI
+Heart failure,MDR,10024899,Low cardiac output syndrome,C0600177,Low Cardiac Output Syndrome,possible,,C,HF,AESI
+Heart failure,MDR,10074631,Systolic heart failure,C1135191,"Heart Failure, Systolic",narrow,,C,HF,AESI
+Heart failure,MDR,10077980,Chronic systolic heart failure,C1135194,Chronic systolic heart failure,exclude,,C,HF,AESI
+Heart failure,MDR,10007650,Cardiovascular disorder NOS,C0007222,Cardiovascular Diseases,exclude,,C,HF,AESI
+Heart failure,MDR,10007649,Cardiovascular disorder,C0007222,Cardiovascular Diseases,exclude,,C,HF,AESI
+Heart failure,MDR,10013200,Disorder cardiovascular (NOS),C0007222,Cardiovascular Diseases,exclude,,C,HF,AESI
+Heart failure,MDR,10048496,Cardiovascular disorder (NOS),C0007222,Cardiovascular Diseases,exclude,,C,HF,AESI
+Heart failure,MDR,10007648,"Cardiovascular disease, unspecified",C0007222,Cardiovascular Diseases,exclude,,C,HF,AESI
+Heart failure,MDR,10025605,Malignant hypertensive heart disease without congestive heart failure,C0392463,Malignant hypertensive heart disease without congestive heart failure,exclude,,C,HF,AESI
+Heart failure,MDR,10070909,Metabolic cardiomyopathy,C0264802,Dilated cardiomyopathy secondary to metabolic disorder,exclude,,C,HF,AESI
+Heart failure,MDR,10004275,Benign hypertensive heart disease without congestive heart failure,C0392462,Benign hypertensive heart disease without congestive heart failure,exclude,,C,HF,AESI
+Heart failure,MDR,10069211,Diastolic heart failure,C1135196,"Heart Failure, Diastolic",narrow,,C,HF,AESI
+Heart failure,MDR,10077981,Acute on chronic heart failure,C4087508,Acute exacerbation of chronic heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10091698,High-altitude pulmonary edema,C0340100,High altitude pulmonary edema,exclude,,C,HF,AESI
+Heart failure,MDR,10091697,High-altitude pulmonary oedema,C0340100,High altitude pulmonary edema,exclude,,C,HF,AESI
+Heart failure,MDR,10001407,Adult RDS,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10001408,Adult respiratory distress syndr,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10001409,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10042787,Syndrome adult respiratory distress,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10042786,Syndrome adult respiratory,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10001410,Adult respiratory stress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10000036,A.R.D.S.,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10040579,Shock lung,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10013493,Distress respiratory syndrome adults,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10038691,Respiratory distress syndrome adult,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10042839,Syndrome respiratory distress adult,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10001052,Acute respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10038689,Respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10003083,ARDS,C0035222,"Respiratory Distress Syndrome, Adult",exclude,,C,HF,AESI
+Heart failure,MDR,10020822,"Hypertensive heart and renal disease, unspecified, with renal failure",C0348879,Hypertensive heart and renal disease with renal failure,possible,,C,HF,AESI
+Heart failure,MDR,10034611,Peripheral oedema,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10014251,Edema peripheral,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10014220,Edema extremities,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10030115,Oedema of extremities,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10030124,Oedema peripheral,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10034570,Peripheral edema,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10050068,Edema limbs,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10014236,Edema of extremities,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10060442,Oedema limbs,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10055917,Oedema extremities,C0085649,Peripheral edema,exclude,,C,HF,AESI
+Heart failure,MDR,10049694,Left ventricular dysfunction,C0242698,"Ventricular Dysfunction, Left",possible,,C,HF,AESI
+Heart failure,MDR,10063081,Acute left ventricular failure,C1306063,Acute left ventricular failure,narrow,,C,HF,AESI
+Heart failure,MDR,10008848,Chronic congestive splenomegaly,C0398661,Chronic congestive splenomegaly,exclude,,C,HF,AESI
+Heart failure,MDR,10009112,Chronic pulmonary heart disease,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,MDR,10010970,Cor pulmonale chronic,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,MDR,10009113,Chronic pulmonary heart disease unspecified,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,MDR,10009114,"Chronic pulmonary heart disease, unspecified",C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,MDR,10008851,Chronic cor pulmonale,C0238074,Chronic pulmonary heart disease,exclude,,C,HF,AESI
+Heart failure,MDR,10001057,"Acute rheumatic heart disease, unspecified",C0035440,Acute rheumatic heart disease,exclude,,C,HF,AESI
+Heart failure,MDR,10086980,Congestive heart failure with acute exacerbation,C0742743,Congestive heart failure with acute exacerbation,narrow,,C,HF,AESI
+Heart failure,MDR,10013002,Dilatation atrial,C0264734,Atrial dilatation,possible,,C,HF,AESI
+Heart failure,MDR,10013012,Dilatation ventricular,C0264733,Ventricular dilatation (disorder),exclude,,C,HF,AESI
+Heart failure,MDR,10083657,Toxic cardiomyopathy,C5243783,Toxic cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,MDR,10024119,Left ventricular failure,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10024106,Left heart failure,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007561,Cardiac failure left,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10024102,Left cardiac failure,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10016147,Failure heart left,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10037425,Pulmonary oedema cardiac cause,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10037376,Pulmonary edema cardiac cause,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10024120,Left ventricular failures,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10025163,LVF,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10016151,Failure left heart,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10060948,Left ventricular insufficiency,C0023212,Left-Sided Heart Failure,narrow,,C,HF,AESI
+Heart failure,MDR,10049780,Neonatal cardiac failure,C0455993,Neonatal cardiac failure,narrow,,C,HF,AESI
+Heart failure,MDR,10075448,Cardiogenic pulmonary edema,C0398350,Acute cardiac pulmonary edema,narrow,,C,HF,AESI
+Heart failure,MDR,10075435,Cardiogenic pulmonary oedema,C0398350,Acute cardiac pulmonary edema,narrow,,C,HF,AESI
+Heart failure,MDR,10074269,Tachycardia induced cardiomyopathy,C1960445,Tachycardia-induced cardiomyopathy,exclude,,C,HF,AESI
+Heart failure,MDR,10007572,Cardiac hypertrophy,C1383860,Cardiac Hypertrophy,exclude,,C,HF,AESI
+Heart failure,MDR,10030132,Oedema upper limb,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10054683,Upper limb edema,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10014214,Edema arms,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10014259,Edema upper limb,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10054505,Edema upper extremities,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10049905,Oedema upper extremities,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10030096,Oedema arms,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10048384,Upper limb oedema,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10055918,Oedema extremity upper,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10050063,Edema extremity upper,C0522035,Edema of the upper extremity,exclude,,C,HF,AESI
+Heart failure,MDR,10019249,Heart arrest,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10003586,Asystole,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10082515,Ventricular arrest,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10047285,Ventricular asystolia,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10003587,Asystolia,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10047284,Ventricular asystole,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10007515,Cardiac arrest,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10003589,Asystolic,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10003109,Arrest cardiac,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10041914,Standstill cardiac,C0018790,Cardiac Arrest,exclude,,C,HF,AESI
+Heart failure,MDR,10046148,Unspecified rheumatic heart disease,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,MDR,10039061,"Rheumatic heart disease, unspecified",C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,MDR,10039059,Rheumatic heart disease NOS,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,MDR,10039032,RHD,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,MDR,10062110,Rheumatic heart disease,C0035439,Rheumatic Heart Disease,exclude,,C,HF,AESI
+Heart failure,MDR,10001616,Alcoholic cardiomyopathy,C0007192,"Cardiomyopathy, Alcoholic",exclude,,C,HF,AESI
+Heart failure,MDR,10001595,Alcohol induced heart muscle disease,C0007192,"Cardiomyopathy, Alcoholic",exclude,,C,HF,AESI
+Heart failure,MDR,10007637,Cardiomyopathy alcoholic,C0007192,"Cardiomyopathy, Alcoholic",exclude,,C,HF,AESI
+Heart failure,MDR,10010681,Congestive (dilated) cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,MDR,10056370,Congestive cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,MDR,10056419,Dilated cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,MDR,10009836,COCM Congestive (dilated) cardiomyopathy,C0007193,"Cardiomyopathy, Dilated",exclude,,C,HF,AESI
+Heart failure,MDR,10008908,Chronic heart failure,C0264716,Chronic heart failure,exclude,,C,HF,AESI
+Heart failure,MDR,10007558,Cardiac failure chronic,C0264716,Chronic heart failure,exclude,,C,HF,AESI
+Heart failure,MDR,10000728,"Acute edema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,MDR,10000948,"Acute oedema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,MDR,10001024,Acute pulmonary edema,C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,MDR,10001029,Acute pulmonary oedema,C0155919,Acute pulmonary edema,possible,,C,HF,AESI
+Heart failure,MDR,10047295,Ventricular hypertrophy,C0340279,Ventricular hypertrophy,exclude,,C,HF,AESI
+Heart failure,MDR,10000803,Acute heart failure,C0264714,Acute heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10007556,Cardiac failure acute,C0264714,Acute heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10066332,Acute cardiac insufficiency,C0264714,Acute heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10037369,Pulmonary congestion and hypostasis,C0155910,Pulmonary congestion and hypostasis,exclude,,C,HF,AESI
+Heart failure,MDR,10045918,Unspecified hypertensive heart disease without congestive heart failure,C0155591,Hypertensive heart disease NOS without congestive cardiac failure,possible,,C,HF,AESI
+Heart failure,MDR,10050326,Right ventricular hypertrophy,C0162770,Right Ventricular Hypertrophy,exclude,,C,HF,AESI
+Heart failure,MDR,10050582,Right ventricular enlargement,C0162770,Right Ventricular Hypertrophy,exclude,,C,HF,AESI
+Heart failure,MDR,10039341,RVH,C0162770,Right Ventricular Hypertrophy,exclude,,C,HF,AESI
+Heart failure,MDR,10086366,Heart failure with midrange ejection fraction,C5554355,Heart failure with midrange ejection fraction,narrow,,C,HF,AESI
+Heart failure,MDR,10040563,Shock cardiogenic,C0036980,"Shock, Cardiogenic",narrow,,C,HF,AESI
+Heart failure,MDR,10007625,Cardiogenic shock,C0036980,"Shock, Cardiogenic",narrow,,C,HF,AESI
+Heart failure,MDR,10019281,Heart failures NEC,C1328273,Heart failures NEC,narrow,,C,HF,AESI
+Heart failure,MDR,10004274,Benign hypertensive heart disease with congestive heart failure,C0155589,Benign hypertensive heart disease with congestive cardiac failure,narrow,,C,HF,AESI
+Heart failure,MDR,10004273,Benign hypertensive heart disease,C0155587,Benign hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10020825,"Hypertensive heart disease, benign",C0155587,Benign hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10071436,Systolic dysfunction,C0749225,Systolic dysfunction,possible,,C,HF,AESI
+Heart failure,MDR,10039062,Rheumatic heart failure (congestive),C0155582,Congestive rheumatic heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10025604,Malignant hypertensive heart disease with congestive heart failure,C0155586,Malignant hypertensive heart disease with congestive heart failure,narrow,,C,HF,AESI
+Heart failure,MDR,10025603,Malignant hypertensive heart disease,C0155584,Malignant hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10020826,"Hypertensive heart disease, malignant",C0155584,Malignant hypertensive heart disease,possible,,C,HF,AESI
+Heart failure,MDR,10074568,Left ventricular diastolic dysfunction,C1273070,Left ventricular diastolic dysfunction,possible,,C,HF,AESI
+Heart failure,MDR,10019283,Heart failure signs and symptoms,C0851638,Heart failure signs and symptoms,exclude,,C,HF,AESI
+Heart failure,ICPC,K82,Pulmonary heart disease,C0034072,Cor pulmonale,narrow,,C,HF,AESI
+Heart failure,ICPC,K77,Heart failure,C0018801,Heart failure,narrow,,C,HF,AESI

@@ -117,6 +117,7 @@ class EventRequest(BaseModel):
 class Batch(EventRequest):
     candidates: list[Candidate] = Field(min_length=1, max_length=20)
     use_possible_category: bool = False
+    model_choice: Literal["paper", "latest"] | None = None
 
     @model_validator(mode="after")
     def validate_candidates(self):
@@ -209,9 +210,16 @@ def terminology_asset(asset_path: str):
 
 def classify_batch(batch: Batch, review: bool):
     provider = "openai" if review else os.getenv("PIPELINE_CLASSIFIER_PROVIDER", "jev")
+    model = os.getenv("PIPELINE_REVIEW_MODEL" if review else "PIPELINE_CLASSIFIER_MODEL") or default_model_for(provider)
+    # Explicit browser choices are a fixed allowlist. Omitted choices preserve
+    # server configuration for older clients. Paper validation maps to 1.13.0
+    # by run date (8 October, before 1.14); later paper runs used the same
+    # moving alias after 1.14 launched. See web/README.md for the evidence.
+    if batch.model_choice is not None:
+        provider = "openai" if review else "jev"
+        model = "gpt-6-luna" if review else {"paper": "jev-1.13.0", "latest": "jev-1.14.0"}[batch.model_choice]
     if provider not in {"jev", "openai", "anthropic", "google"}:
         raise HTTPException(503, "The classification provider is not configured correctly.")
-    model = os.getenv("PIPELINE_REVIEW_MODEL" if review else "PIPELINE_CLASSIFIER_MODEL") or default_model_for(provider)
     try:
         records = llm_classify(
             batch.candidates, EventDefinitionForm(name="browser-edf", **batch.edf),
@@ -231,7 +239,8 @@ def classify_batch(batch: Batch, review: bool):
         for row in records
     ):
         raise HTTPException(502, "The model returned an incomplete or invalid batch. Retry to continue.")
-    return {"decisions": [asdict(row) for row in records], "provider": provider, "model": model}
+    return {"decisions": [asdict(row) for row in records], "provider": provider, "model": model,
+            "model_choice": batch.model_choice}
 
 
 @app.post("/api/classify", dependencies=[Depends(authorize), Depends(model_rate_limit)])

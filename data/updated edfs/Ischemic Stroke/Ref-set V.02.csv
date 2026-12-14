@@ -1,0 +1,808 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Ischemic stroke,ICD10CM,G43.60,"Persistent migraine aura w cerebral infarction, not ntrct",C3264011,"Persistent migraine aura with cerebral infarction, without refractory migraine",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.61,"Persistent migraine aura w cerebral infarction, intractable",C3264012,"Persistent migraine aura with cerebral infarction, with refractory migraine",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.51,"Persistent migraine aura without cerebral infarction, with refractory migraine",C3264010,"Persistent migraine aura without cerebral infarction, with refractory migraine",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.6,Pure sensory lacunar syndrome,C0393958,Pure sensory lacunar infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.3,Wallenberg syndrome,C0043019,Lateral Medullary Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.5,Pure motor lacunar syndrome,C0393957,Pure motor lacunar infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.50,"Persistent migraine aura without cerebral infarction, without refractory migraine",C3264009,"Persistent migraine aura without cerebral infarction, without refractory migraine",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,Z86.73,"Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",C1955570,"Encounter due to personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.541,Cerebral infarction due to unspecified occlusion or stenosis of right cerebellar artery,C2882412,Cerebral infarction due to unspecified occlusion or stenosis of right cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.542,Cerebral infarction due to unspecified occlusion or stenosis of left cerebellar artery,C2882413,Cerebral infarction due to unspecified occlusion or stenosis of left cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.539,Cerebral infarction due to unspecified occlusion or stenosis of unspecified posterior cerebral artery,C2882410,Cerebral infarction due to unspecified occlusion or stenosis of unspecified posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.54,Cereb infrc due to unsp occls or stenosis of cereblr artery,C2882411,Cerebral infarction due to unspecified occlusion or stenosis of cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.549,Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebellar artery,C2882414,Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.59,Cerebral infarction due to unspecified occlusion or stenosis of other cerebral artery,C2882415,Cerebral infarction due to unspecified occlusion or stenosis of other cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.512,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery,C2882401,Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.519,Cerebral infarction due to unspecified occlusion or stenosis of unspecified middle cerebral artery,C2882402,Cerebral infarction due to unspecified occlusion or stenosis of unspecified middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.511,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery,C2882400,Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.81,Lacunar infarction,C0333559,"Infarction, Lacunar",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.522,Cerebral infarction due to unspecified occlusion or stenosis of left anterior cerebral artery,C2882405,Cerebral infarction due to unspecified occlusion or stenosis of left anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.529,Cerebral infarction due to unspecified occlusion or stenosis of unspecified anterior cerebral artery,C2882406,Cerebral infarction due to unspecified occlusion or stenosis of unspecified anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.52,Cereb infrc due to unsp occls or stenos of ant cereb artery,C2882403,Cerebral infarction due to unspecified occlusion or stenosis of anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.521,Cerebral infarction due to unspecified occlusion or stenosis of right anterior cerebral artery,C2882404,Cerebral infarction due to unspecified occlusion or stenosis of right anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.532,Cerebral infarction due to unspecified occlusion or stenosis of left posterior cerebral artery,C2882409,Cerebral infarction due to unspecified occlusion or stenosis of left posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.53,Cereb infrc due to unsp occls or stenos of post cereb artery,C2882407,Cerebral infarction due to unspecified occlusion or stenosis of posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.531,Cerebral infarction due to unspecified occlusion or stenosis of right posterior cerebral artery,C2882408,Cerebral infarction due to unspecified occlusion or stenosis of right posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.619,"Persistent migraine aura with cerebral infarction, intractable, without status migrainosus",C2875171,"Persistent migraine aura with cerebral infarction, intractable, without status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.611,"Persistent migraine aura with cerebral infarction, intractable, with status migrainosus",C2875170,"Persistent migraine aura with cerebral infarction, intractable, with status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,D83.9,"Common variable immunodeficiency, unspecified",C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,D83,Common variable immunodeficiency,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.8,Other vascular syndromes of brain in cerebrovascular diseases,C0477377,Other vascular syndromes of brain in cerebrovascular diseases,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.7,Other lacunar syndromes,C0477376,Other lacunar syndromes,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.6,Persistent migraine aura with cerebral infarction,C2349471,Persistent migraine aura with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I66.2,Occlusion and stenosis of posterior cerebral artery,C0348835,Occlusion and stenosis of posterior cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I66.3,Occlusion and stenosis of cerebellar arteries,C0348836,Occlusion and stenosis of cerebellar arteries,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I66,embolism of cerebral artery,C0348832,"Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I66.0,Occlusion and stenosis of middle cerebral artery,C0348833,Occlusion and stenosis of middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I66.1,Occlusion and stenosis of anterior cerebral artery,C0348834,Occlusion and stenosis of anterior cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.509,"Persistent migraine aura without cerebral infarction, not intractable, without status migrainosus",C2349465,Persistent migraine aura without cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.5,Persistent migraine aura without cerebral infarction,C2349465,Persistent migraine aura without cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.390,Apraxia following cerebral infarction,C2882600,Apraxia following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.392,Facial weakness following cerebral infarction,C2882603,Facial weakness following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.393,Ataxia following cerebral infarction,C2882604,Ataxia following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.391,Dysphagia following cerebral infarction,C2882601,Dysphagia following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.398,Other sequelae of cerebral infarction,C2882605,Alteration of sensation following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I97.810,Intraoperative cerebrovascular infarction during cardiac surgery,C2887360,Intraoperative cerebrovascular infarction during cardiac surgery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I97.811,Intraoperative cerebrovascular infarction during other surgery,C2887361,Intraoperative cerebrovascular infarction during other surgery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I97.82,Postprocedural cerebrovascular infarction,C2887362,Postprocedural cerebrovascular infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I97.81,Intraoperative cerebrovascular infarction,C2887359,Intraoperative cerebrovascular infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I97.820,Postprocedural cerebrovascular infarction following cardiac surgery,C4268568,Postprocedural cerebrovascular infarction following cardiac surgery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I97.821,Postprocedural cerebrovascular infarction following other surgery,C4268569,Postprocedural cerebrovascular infarction following other surgery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G45.9,"Transient cerebral ischemic attack, unspecified",C0917805,Transient Cerebral Ischemia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.501,"Persistent migraine aura without cerebral infarction, not intractable, with status migrainosus",C2875161,"Persistent migraine aura without cerebral infarction, not intractable, with status migrainosus",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.609,"Persistent migraine aura with cerebral infarction, not intractable, without status migrainosus",C2875168,"Persistent migraine aura with cerebral infarction, not intractable, without status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.519,"Persistent migraine aura without cerebral infarction, intractable, without status migrainosus",C2875165,"Persistent migraine aura without cerebral infarction, intractable, without status migrainosus",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.511,"Persistent migraine aura without cerebral infarction, intractable, with status migrainosus",C2875164,"Persistent migraine aura without cerebral infarction, intractable, with status migrainosus",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G43.601,"Persistent migraine aura with cerebral infarction, not intractable, with status migrainosus",C2875167,"Persistent migraine aura with cerebral infarction, not intractable, with status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.0,Cerebral infarction due to thrombosis of precerb arteries,C0494609,Cerebral infarction due to thrombosis of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63,Cerebral infarction,C4290145,"occlusion and stenosis of cerebral and precerebral arteries, resulting in cerebral infarction",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I65,narrowing of precerebral artery,C0494611,"Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction",possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.033,Cerebral infarction due to thrombosis of bilateral carotid arteries,C4268476,Cerebral infarction due to thrombosis of bilateral carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.113,Cerebral infarction due to embolism of bilateral vertebral arteries,C4268477,Cerebral infarction due to embolism of bilateral vertebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.9,"Cerebral infarction, unspecified",C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.133,Cerebral infarction due to embolism of bilateral carotid arteries,C4268478,Cerebral infarction due to embolism of bilateral carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.213,Cerebral infarction due to unspecified occlusion or stenosis of bilateral vertebral arteries,C4268479,Cerebral infarction due to unspecified occlusion or stenosis of bilateral vertebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.013,Cerebral infarction due to thrombosis of bilateral vertebral arteries,C4268475,Cerebral infarction due to thrombosis of bilateral vertebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.433,Cerebral infarction due to embolism of bilateral posterior cerebral arteries,C4268487,Cerebral infarction due to embolism of bilateral posterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.443,Cerebral infarction due to embolism of bilateral cerebellar arteries,C4268488,Cerebral infarction due to embolism of bilateral cerebellar arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.513,Cerebral infarction due to unspecified occlusion or stenosis of bilateral middle cerebral arteries,C4268489,Cerebral infarction due to unspecified occlusion or stenosis of bilateral middle cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.233,Cerebral infarction due to unspecified occlusion or stenosis of bilateral carotid arteries,C4268480,Cerebral infarction due to unspecified occlusion or stenosis of bilateral carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.313,Cerebral infarction due to thrombosis of bilateral middle cerebral arteries,C4268481,Cerebral infarction due to thrombosis of bilateral middle cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.323,Cerebral infarction due to thrombosis of bilateral anterior cerebral arteries,C4268482,Cerebral infarction due to thrombosis of bilateral anterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.333,Cerebral infarction due to thrombosis of bilateral posterior cerebral arteries,C4268483,Cerebral infarction due to thrombosis of bilateral posterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.343,Cerebral infarction due to thrombosis of bilateral cerebellar arteries,C4268484,Cerebral infarction due to thrombosis of bilateral cerebellar arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.413,Cerebral infarction due to embolism of bilateral middle cerebral arteries,C4268485,Cerebral infarction due to embolism of bilateral middle cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.423,Cerebral infarction due to embolism of bilateral anterior cerebral arteries,C4268486,Cerebral infarction due to embolism of bilateral anterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.523,Cerebral infarction due to unspecified occlusion or stenosis of bilateral anterior cerebral arteries,C4268490,Cerebral infarction due to unspecified occlusion or stenosis of bilateral anterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.533,Cerebral infarction due to unspecified occlusion or stenosis of bilateral posterior cerebral arteries,C4268491,Cerebral infarction due to unspecified occlusion or stenosis of bilateral posterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.543,Cerebral infarction due to unspecified occlusion or stenosis of bilateral cerebellar arteries,C4268492,Cerebral infarction due to unspecified occlusion or stenosis of bilateral cerebellar arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,P91.82,Neonatal cerebral infarction,C5385308,Perinatal cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.3,Sequelae of cerebral infarction,C0451677,Sequelae of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.6,"Cerebral infarction due to cerebral venous thrombosis, nonpyogenic",C0451676,"Cerebral infarction due to cerebral venous thrombosis, non-pyogenic",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.431,Cerebral infarction due to embolism of right posterior cerebral artery,C2882390,Cerebral infarction due to embolism of right posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.4,Cerebral infarction due to embolism of cerebral arteries,C0451675,Cerebral infarction due to embolism of cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.3,Cerebral infarction due to thrombosis of cerebral arteries,C0451674,Cerebral infarction due to thrombosis of cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.44,Cerebral infarction due to embolism of cerebellar artery,C2882393,Cerebral infarction due to embolism of cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69,Sequelae of cerebrovascular disease,C0155732,Late effects of cerebrovascular disease,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.441,Cerebral infarction due to embolism of right cerebellar artery,C2882394,Cerebral infarction due to embolism of right cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.432,Cerebral infarction due to embolism of left posterior cerebral artery,C2882391,Cerebral infarction due to embolism of left posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.439,Cerebral infarction due to embolism of unspecified posterior cerebral artery,C2882392,Cerebral infarction due to embolism of unspecified posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.49,Cerebral infarction due to embolism of other cerebral artery,C2882397,Cerebral infarction due to embolism of other cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.50,Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebral artery,C2882398,Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.442,Cerebral infarction due to embolism of left cerebellar artery,C2882395,Cerebral infarction due to embolism of left cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.449,Cerebral infarction due to embolism of unspecified cerebellar artery,C2882396,Cerebral infarction due to embolism of unspecified cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.51,Cereb infrc due to unsp occls or stenos of middle cereb art,C2882399,Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.1,Cerebral infarction due to embolism of precerebral arteries,C0451673,Cerebral infarction due to embolism of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.4,Cerebellar stroke syndrome,C0451672,Cerebellar stroke syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I77.74,Dissection of vertebral artery,C0338586,Vertebral Artery Dissection,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.310,Attention and concentration deficit following cerebral infarction,C4268519,Attention and concentration deficit following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.411,Cerebral infarction due to embolism of right middle cerebral artery,C2882382,Cerebral infarction due to embolism of right middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.412,Cerebral infarction due to embolism of left middle cerebral artery,C2882383,Cerebral infarction due to embolism of left middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.40,Cerebral infarction due to embolism of unspecified cerebral artery,C2882380,Cerebral infarction due to embolism of unspecified cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.41,Cerebral infarction due to embolism of middle cerebral artery,C2882381,Cerebral infarction due to embolism of middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I60-I69,Cerebrovascular diseases (I60-I69),C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I67.9,"Cerebrovascular disease, unspecified",C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.421,Cerebral infarction due to embolism of right anterior cerebral artery,C2882386,Cerebral infarction due to embolism of right anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.422,Cerebral infarction due to embolism of left anterior cerebral artery,C2882387,Cerebral infarction due to embolism of left anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.419,Cerebral infarction due to embolism of unspecified middle cerebral artery,C2882384,Cerebral infarction due to embolism of unspecified middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.42,Cerebral infarction due to embolism of anterior cerebral artery,C2882385,Cerebral infarction due to embolism of anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.429,Cerebral infarction due to embolism of unspecified anterior cerebral artery,C2882388,Cerebral infarction due to embolism of unspecified anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.43,Cerebral infarction due to embolism of posterior cerebral artery,C2882389,Cerebral infarction due to embolism of posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I65.1,Occlusion and stenosis of basilar artery,C0265098,Basilar artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.2,Posterior cerebral artery syndrome,C0451681,Posterior Cerebral Artery Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,G46.1,Anterior cerebral artery syndrome,C0451680,Anterior Cerebral Artery Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.311,Memory deficit following cerebral infarction,C4268520,Memory deficit following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.312,Visuospatial deficit and spatial neglect following cerebral infarction,C4268521,Visuospatial deficit and spatial neglect following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.313,Psychomotor deficit following cerebral infarction,C4268522,Psychomotor deficit following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.314,Frontal lobe and executive function deficit following cerebral infarction,C4268523,Frontal lobe and executive function deficit following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.315,Cognitive social or emotional deficit following cerebral infarction,C4268524,Cognitive social or emotional deficit following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.318,Other symptoms and signs involving cognitive functions following cerebral infarction,C4268525,Other symptoms and signs involving cognitive functions following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.319,Unspecified symptoms and signs involving cognitive functions following cerebral infarction,C4268526,Unspecified symptoms and signs involving cognitive functions following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.323,Fluency disorder following cerebral infarction,C4268527,Stuttering following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.359,Hemiplegia and hemiparesis following cerebral infarction affecting unspecified side,C2882591,Hemiplegia and hemiparesis following cerebral infarction affecting unspecified side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.19,Cerebral infarction due to embolism of other precerebral artery,C2882350,Cerebral infarction due to embolism of other precerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.36,Other paralytic syndrome following cerebral infarction,C2882592,Other paralytic syndrome following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.354,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side,C2882590,Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.211,Cerebral infarction due to unspecified occlusion or stenosis of right vertebral artery,C2882353,Cerebral infarction due to unspecified occlusion or stenosis of right vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.363,Other paralytic syndrome following cerebral infarction affecting right non-dominant side,C2882595,Other paralytic syndrome following cerebral infarction affecting right non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.212,Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery,C2882354,Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.364,Other paralytic syndrome following cerebral infarction affecting left non-dominant side,C2882596,Other paralytic syndrome following cerebral infarction affecting left non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.20,Cerebral infarction due to unspecified occlusion or stenosis of unspecified precerebral arteries,C2882351,Cerebral infarction due to unspecified occlusion or stenosis of unspecified precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.361,Other paralytic syndrome following cerebral infarction affecting right dominant side,C2882593,Other paralytic syndrome following cerebral infarction affecting right dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.21,Cerebral infarction due to unspecified occlusion or stenosis of vertebral arteries,C2882352,Cerebral infarction due to unspecified occlusion or stenosis of vertebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.362,Other paralytic syndrome following cerebral infarction affecting left dominant side,C2882594,Other paralytic syndrome following cerebral infarction affecting left dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.23,Cerebral infarction due to unspecified occlusion or stenosis of carotid arteries,C2882357,Cerebral infarction due to unspecified occlusion or stenosis of carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.39,Other sequelae of cerebral infarction,C2882599,Other sequelae of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.231,Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries,C2882358,Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.219,Cerebral infarction due to unspecified occlusion or stenosis of unspecified vertebral artery,C2882355,Cerebral infarction due to unspecified occlusion or stenosis of unspecified vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.365,"Other paralytic syndrome following cerebral infarction, bilateral",C2882597,"Other paralytic syndrome following cerebral infarction, bilateral",possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.22,Cerebral infarction due to unspecified occlusion or stenosis of basilar artery,C2882356,Cerebral infarction due to unspecified occlusion or stenosis of basilar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.369,Other paralytic syndrome following cerebral infarction affecting unspecified side,C2882598,Other paralytic syndrome following cerebral infarction affecting unspecified side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.232,Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries,C2882359,Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.34,Monoplegia of lower limb following cerebral infarction,C2882580,Monoplegia of lower limb following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.341,Monoplegia of lower limb following cerebral infarction affecting right dominant side,C2882581,Monoplegia of lower limb following cerebral infarction affecting right dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.111,Cerebral infarction due to embolism of right vertebral artery,C2882342,Cerebral infarction due to embolism of right vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.344,Monoplegia of lower limb following cerebral infarction affecting left non-dominant side,C2882584,Monoplegia of lower limb following cerebral infarction affecting left non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.112,Cerebral infarction due to embolism of left vertebral artery,C2882343,Cerebral infarction due to embolism of left vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.349,Monoplegia of lower limb following cerebral infarction affecting unspecified side,C2882585,Monoplegia of lower limb following cerebral infarction affecting unspecified side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.10,Cerebral infarction due to embolism of unspecified precerebral artery,C2882340,Cerebral infarction due to embolism of unspecified precerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.342,Monoplegia of lower limb following cerebral infarction affecting left dominant side,C2882582,Monoplegia of lower limb following cerebral infarction affecting left dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.11,Cerebral infarction due to embolism of vertebral artery,C2882341,Cerebral infarction due to embolism of vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.343,Monoplegia of lower limb following cerebral infarction affecting right non-dominant side,C2882583,Monoplegia of lower limb following cerebral infarction affecting right non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.13,Cerebral infarction due to embolism of carotid artery,C2882346,Cerebral infarction due to embolism of carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.352,Hemiplegia and hemiparesis following cerebral infarction affecting left dominant side,C2882588,Hemiplegia and hemiparesis following cerebral infarction affecting left dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.131,Cerebral infarction due to embolism of right carotid artery,C2882347,Cerebral infarction due to embolism of right carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.353,Hemiplegia and hemiparesis following cerebral infarction affecting right non-dominant side,C2882589,Hemiplegia and hemiparesis following cerebral infarction affecting right non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.119,Cerebral infarction due to embolism of unspecified vertebral artery,C2882344,Cerebral infarction due to embolism of unspecified vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.35,Hemiplegia and hemiparesis following cerebral infarction,C2882586,Hemiplegia and hemiparesis following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.12,Cerebral infarction due to embolism of basilar artery,C2882345,Cerebral infarction due to embolism of basilar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.351,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side,C2882587,Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.132,Cerebral infarction due to embolism of left carotid artery,C2882348,Cerebral infarction due to embolism of left carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.139,Cerebral infarction due to embolism of unspecified carotid artery,C2882349,Cerebral infarction due to embolism of unspecified carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.33,Cerebral infarction due to thrombosis of posterior cerebral artery,C2882371,Cerebral infarction due to thrombosis of posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.331,Cerebral infarction due to thrombosis of right posterior cerebral artery,C2882372,Cerebral infarction due to thrombosis of right posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.329,Cerebral infarction due to thrombosis of unspecified anterior cerebral artery,C2882370,Cerebral infarction due to thrombosis of unspecified anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.34,Cerebral infarction due to thrombosis of cerebellar artery,C2882375,Cerebral infarction due to thrombosis of cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.341,Cerebral infarction due to thrombosis of right cerebellar artery,C2882376,Cerebral infarction due to thrombosis of right cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.332,Cerebral infarction due to thrombosis of left posterior cerebral artery,C2882373,Cerebral infarction due to thrombosis of left posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.339,Cerebral infarction due to thrombosis of unspecified posterior cerebral artery,C2882374,Cerebral infarction due to thrombosis of unspecified posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.39,Cerebral infarction due to thrombosis of other cerebral artery,C2882379,Cerebral infarction due to thrombosis of other cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.342,Cerebral infarction due to thrombosis of left cerebellar artery,C2882377,Cerebral infarction due to thrombosis of left cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.349,Cerebral infarction due to thrombosis of unspecified cerebellar artery,C2882378,Cerebral infarction due to thrombosis of unspecified cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.5,Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,C0348635,Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.89,Other cerebral infarction,C0348636,Other cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.8,Other cerebral infarction,C0348636,Other cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,F01,multi-infarct dementia,C0011263,Multi-infarct dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.239,Cerebral infarction due to unspecified occlusion or stenosis of unspecified carotid artery,C2882360,Cerebral infarction due to unspecified occlusion or stenosis of unspecified carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.311,Cerebral infarction due to thrombosis of right middle cerebral artery,C2882364,Cerebral infarction due to thrombosis of right middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.312,Cerebral infarction due to thrombosis of left middle cerebral artery,C2882365,Cerebral infarction due to thrombosis of left middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.30,Cerebral infarction due to thrombosis of unspecified cerebral artery,C2882362,Cerebral infarction due to thrombosis of unspecified cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.31,Cerebral infarction due to thrombosis of middle cerebral artery,C2882363,Cerebral infarction due to thrombosis of middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.321,Cerebral infarction due to thrombosis of right anterior cerebral artery,C2882368,Cerebral infarction due to thrombosis of right anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.322,Cerebral infarction due to thrombosis of left anterior cerebral artery,C2882369,Cerebral infarction due to thrombosis of left anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.319,Cerebral infarction due to thrombosis of unspecified middle cerebral artery,C2882366,Cerebral infarction due to thrombosis of unspecified middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.32,Cerebral infarction due to thrombosis of anterior cerebral artery,C2882367,Cerebral infarction due to thrombosis of anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.2,Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,C0348647,Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.29,Cerebral infarction due to unspecified occlusion or stenosis of other precerebral arteries,C0348647,Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,P91.829,"Neonatal cerebral infarction, unspecified side",C5384813,"Neonatal cerebral infarction, unspecified side",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,P91.823,"Neonatal cerebral infarction, bilateral",C5384812,"Neonatal cerebral infarction, bilateral",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,P91.822,"Neonatal cerebral infarction, left side of brain",C5384811,"Neonatal cerebral infarction, left side of brain",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,P91.821,"Neonatal cerebral infarction, right side of brain",C5384810,"Neonatal cerebral infarction, right side of brain",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,O22.5,Cerebral venous thrombosis in pregnancy,C0348786,Cerebral venous thrombosis in pregnancy,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,O22.50,"Cerebral venous thrombosis in pregnancy, unspecified trimester",C0348786,Cerebral venous thrombosis in pregnancy,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,O87.3,Cerebral venous thrombosis in the puerperium,C0348787,Cerebral venous thrombosis in puerperium,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.321,Dysphasia following cerebral infarction,C2882570,Dysphasia following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.011,Cerebral infarction due to thrombosis of right vertebral artery,C2882331,Cerebral infarction due to thrombosis of right vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.328,Other speech and language deficits following cerebral infarction,C2882573,Other speech and language deficits following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.012,Cerebral infarction due to thrombosis of left vertebral artery,C2882332,Cerebral infarction due to thrombosis of left vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.33,Monoplegia of upper limb following cerebral infarction,C2882574,Monoplegia of upper limb following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.322,Dysarthria following cerebral infarction,C2882571,Dysarthria following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.01,Cerebral infarction due to thrombosis of vertebral artery,C2882330,Cerebral infarction due to thrombosis of vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.03,Cerebral infarction due to thrombosis of carotid artery,C2882335,Cerebral infarction due to thrombosis of carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.333,Monoplegia of upper limb following cerebral infarction affecting right non-dominant side,C2882577,Monoplegia of upper limb following cerebral infarction affecting right non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.031,Cerebral infarction due to thrombosis of right carotid artery,C2882336,Cerebral infarction due to thrombosis of right carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.334,Monoplegia of upper limb following cerebral infarction affecting left non-dominant side,C2882578,Monoplegia of upper limb following cerebral infarction affecting left non-dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.019,Cerebral infarction due to thrombosis of unspecified vertebral artery,C2882333,Cerebral infarction due to thrombosis of unspecified vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.331,Monoplegia of upper limb following cerebral infarction affecting right dominant side,C2882575,Monoplegia of upper limb following cerebral infarction affecting right dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.02,Cerebral infarction due to thrombosis of basilar artery,C2882334,Cerebral infarction due to thrombosis of basilar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.332,Monoplegia of upper limb following cerebral infarction affecting left dominant side,C2882576,Monoplegia of upper limb following cerebral infarction affecting left dominant side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.09,Cerebral infarction due to thrombosis of other precerebral artery,C2882339,Cerebral infarction due to thrombosis of other precerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.032,Cerebral infarction due to thrombosis of left carotid artery,C2882337,Cerebral infarction due to thrombosis of left carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.339,Monoplegia of upper limb following cerebral infarction affecting unspecified side,C2882579,Monoplegia of upper limb following cerebral infarction affecting unspecified side,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.039,Cerebral infarction due to thrombosis of unspecified carotid artery,C2882338,Cerebral infarction due to thrombosis of unspecified carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I67.81,Acute cerebrovascular insufficiency,C0265115,Acute cerebrovascular insufficiency,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.30,Unspecified sequelae of cerebral infarction,C2882566,Unspecified sequelae of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.31,Cognitive deficits following cerebral infarction,C2882567,Cognitive deficits following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I63.00,Cerebral infarction due to thrombosis of unspecified precerebral artery,C2882329,Cerebral infarction due to thrombosis of unspecified precerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.32,Speech and language deficits following cerebral infarction,C2882568,Speech and language deficits following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD10CM,I69.320,Aphasia following cerebral infarction,C2882569,Aphasia following cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.31,Occlusion and stenosis of multiple and bilateral precerebral arteries with cerebral infarction,C0375280,Occlusion and stenosis of multiple and bilateral precerebral arteries with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.80,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction,C0375281,Occlusion and stenosis of other specified precerebral artery without mention of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.81,Occlusion and stenosis of other specified precerebral artery with cerebral infarction,C0375282,Occlusion and stenosis of other specified precerebral artery with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.90,Occlusion and stenosis of unspecified precerebral artery without mention of cerebral infarction,C0375283,Occlusion and stenosis of unspecified precerebral artery without mention of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.91,Occlusion and stenosis of unspecified precerebral artery with cerebral infarction,C0375284,Occlusion and stenosis of unspecified precerebral artery with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.00,Cerebral thrombosis without mention of cerebral infarction,C0375285,Cerebral thrombosis without mention of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.01,Cerebral thrombosis with cerebral infarction,C0375286,Cerebral thrombosis with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.10,Cerebral embolism without mention of cerebral infarction,C0375287,Cerebral embolism without mention of cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.11,Cerebral embolism with cerebral infarction,C0375288,Cerebral embolism with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.90,"Cerebral artery occlusion, unspecified without mention of cerebral infarction",C0375290,"Cerebral artery occlusion, unspecified without mention of cerebral infarction",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.91,"Cerebral artery occlusion, unspecified with cerebral infarction",C0375291,"Cerebral artery occlusion, unspecified with cerebral infarction",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,V12.54,"Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",C1955570,"Encounter due to personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.00,Occlusion and stenosis of basilar artery without mention of cerebral infarction,C0375273,Occlusion and stenosis of basilar artery without mention of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.01,Occlusion and stenosis of basilar artery with cerebral infarction,C0375274,Occlusion and stenosis of basilar artery with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.10,Occlusion and stenosis of carotid artery without mention of cerebral infarction,C0375275,Occlusion and stenosis of carotid artery without mention of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.11,Occlusion and stenosis of carotid artery with cerebral infarction,C0375276,Occlusion and stenosis of carotid artery with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.20,Occlusion and stenosis of vertebral artery without mention of cerebral infarction,C0375277,Occlusion and stenosis of vertebral artery without mention of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.21,Occlusion and stenosis of vertebral artery with cerebral infarction,C0375278,Occlusion and stenosis of vertebral artery with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.30,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction,C0375279,Occlusion and stenosis of multiple and bilateral precerebral arteries without mention of cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,279.06,Common variable immunodeficiency,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.63,"Persistent migraine aura with cerebral infarction, with intractable migraine, so stated, with status migrainosus",C2349470,"Persistent migraine aura with cerebral infarction, with intractable migraine, so stated, with status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.6,Persistent migraine aura with cerebral infarction,C2349471,Persistent migraine aura with cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.50,"Persistent migraine aura without cerebral infarction, without mention of intractable migraine without mention of status migrainosus",C2349461,"Persistent migraine aura without cerebral infarction, without mention of intractable migraine without mention of status migrainosus",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.51,"Persistent migraine aura without cerebral infarction, with intractable migraine, so stated, without mention of status migrainosus",C2349462,"Persistent migraine aura without cerebral infarction, with intractable migraine, so stated, without mention of status migrainosus",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.60,"Persistent migraine aura with cerebral infarction, without mention of intractable migraine without mention of status migrainosus",C2349467,"Persistent migraine aura with cerebral infarction, without mention of intractable migraine without mention of status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.61,"Persistent migraine aura with cerebral infarction, with intractable migraine, so stated, without mention of status migrainosus",C2349468,"Persistent migraine aura with cerebral infarction, with intractable migraine, so stated, without mention of status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.62,"Persistent migraine aura with cerebral infarction, without mention of intractable migraine with status migrainosus",C2349469,"Persistent migraine aura with cerebral infarction, without mention of intractable migraine with status migrainosus",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.52,"Persistent migraine aura without cerebral infarction, without mention of intractable migraine with status migrainosus",C2349463,"Persistent migraine aura without cerebral infarction, without mention of intractable migraine with status migrainosus",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.53,"Persistent migraine aura without cerebral infarction, with intractable migraine, so stated, with status migrainosus",C2349464,"Persistent migraine aura without cerebral infarction, with intractable migraine, so stated, with status migrainosus",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,346.5,Persistent migraine aura without cerebral infarction,C2349465,Persistent migraine aura without cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,435.9,Unspecified transient cerebral ischemia,C0917805,Transient Cerebral Ischemia,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,435,Transient cerebral ischemia,C0917805,Transient Cerebral Ischemia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.1,Cerebral embolism,C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434.9,"Cerebral artery occlusion, unspecified",C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,434,Occlusion of cerebral arteries,C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,438.9,Unspecified late effects of cerebrovascular disease,C0155732,Late effects of cerebrovascular disease,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,438,Late effects of cerebrovascular disease,C0155732,Late effects of cerebrovascular disease,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,443.24,Dissection of vertebral artery,C0338586,Vertebral Artery Dissection,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,430-438.99,CEREBROVASCULAR DISEASE,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,437.9,Unspecified cerebrovascular disease,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,433.0,Occlusion and stenosis of basilar artery,C0265098,Basilar artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,290.43,"Vascular dementia, with depressed mood",C0236653,Multi-infarct dementia with depression,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,290.40,"Vascular dementia, uncomplicated",C0236650,"Multi-infarct dementia, uncomplicated",possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,290.41,"Vascular dementia, with delirium",C0236651,"Vascular Dementia, With Delirium",possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICD9CM,290.42,"Vascular dementia, with delusions",C0236652,"Vascular Dementia, With Delusions",possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16644981000119109,Cerebrovascular accident due to occlusion of bilateral posterior communicating arteries,C5920946,Cerebrovascular accident due to occlusion of bilateral posterior communicating arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002071000119104,Right cerebellar artery thrombosis with stroke,C4520261,Right cerebellar artery thrombosis with stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16023911000119108,Cerebrovascular accident due to right carotid artery occlusion,C4273983,Cerebrovascular accident due to right carotid artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16000551000119102,Cerebrovascular accident due to occlusion of right anterior cerebral artery,C4520264,Cerebrovascular accident due to occlusion of right anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,655081461000119101,Cerebrovascular accident due to occlusion of right anterior cerebral artery,C4520264,Cerebrovascular accident due to occlusion of right anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16024231000119109,Cerebrovascular accident due to occlusion of right posterior communicating artery,C4520265,Cerebrovascular accident due to occlusion of right posterior communicating artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,849579281000119106,Cerebrovascular accident due to occlusion of right posterior communicating artery,C4520265,Cerebrovascular accident due to occlusion of right posterior communicating artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16000471000119107,Cerebrovascular accident due to occlusion of left anterior cerebral artery,C4520263,Cerebrovascular accident due to occlusion of left anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,182960891000119101,Cerebrovascular accident due to occlusion of left anterior cerebral artery,C4520263,Cerebrovascular accident due to occlusion of left anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,724779000,White matter disorder co-occurrent and due to cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy,C4511433,White matter disorder co-occurrent and due to cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,239965291000119107,Cerebrovascular accident due to occlusion of basilar artery,C2703075,stroke due to basilar artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195215007,Pure sensory lacunar infarction,C0393958,Pure sensory lacunar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230700009,Pure sensory lacunar infarction,C0393958,Pure sensory lacunar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195193009,Wallenberg syndrome,C0043019,Lateral Medullary Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,78569004,Posterior inferior cerebellar artery syndrome,C0043019,Lateral Medullary Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230701008,Pure sensorimotor lacunar infarction,C0393959,Pure sensorimotor lacunar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,293671000119109,Behavioral disturbance due to multi-infarct dementia,C5687573,Behavioral disturbance due to multi-infarct dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230694003,Total anterior cerebral circulation infarction,C0393954,Total anterior cerebral circulation infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230695002,Partial anterior cerebral circulation infarction,C0393955,Partial anterior cerebral circulation infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230696001,Posterior cerebral circulation infarction,C0393956,Posterior cerebral circulation infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,237701005,Pituitary apoplexy,C0032001,Pituitary Apoplexy,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230699008,Pure motor lacunar infarction,C0393957,Pure motor lacunar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195214006,Pure motor lacunar infarction,C0393957,Pure motor lacunar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195188006,Cerebral infarction,C0393951,CVA - cerebrovascular accident due to cerebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230691006,CVA - cerebrovascular accident due to cerebral artery occlusion,C0393951,CVA - cerebrovascular accident due to cerebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,371041009,Embolic stroke,C0262469,Embolic Stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230692004,Infarction - precerebral,C0393952,Infarction - precerebral,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195179002,Stenosis of precerebral arteries,C0393952,Infarction - precerebral,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230693009,Anterior cerebral circulation infarction,C0393953,Anterior Cerebral Circulation Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195191006,Cerebral infarction NOS,C0236073,Cerebellar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,95460007,Cerebellar infarction,C0236073,Cerebellar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,736251000,Stroke care plan,C4544241,Stroke care plan,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,434881000124100,Multiple and bilateral precerebral arterial occlusion with infarction,C3661906,Multiple and bilateral precerebral arterial occlusion with infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195181000,Carotid artery thrombosis,C0007274,Carotid Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,86003009,Carotid artery thrombosis,C0007274,Carotid Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,60007006,Multifocal infarct,C0333543,Multifocal infarct,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,293831000119105,Cerebral infarction due to stenosis of precerebral artery,C1392253,Cerebral infarction due to stenosis of precerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,64586002,Carotid artery stenosis,C0007282,Carotid Stenosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16218291000119100,Acute cerebral ischemia,C2215101,Acute cerebral ischemia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,81037000,Lacunar infarct,C0333559,"Infarction, Lacunar",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230698000,Lacunar infarction,C0333559,"Infarction, Lacunar",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,436031000124102,Anterior inferior cerebellar artery occlusion with infarction,C3661800,Anterior inferior cerebellar artery occlusion with infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,436021000124100,Carotid artery stenosis without infarction,C3661802,Carotid artery stenosis without infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,422504002,Ischemic stroke,C0948008,Ischemic stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,762005171000119101,Acute cerebrovascular accident due to ischaemia,C5392833,Acute Ischemic Stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,693158221000119105,Acute cerebrovascular accident due to stenosis of right carotid artery,C5437305,Acute cerebrovascular accident due to stenosis of right carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,302213007,Carotid cavernous fistula,C0238045,Carotid-Cavernous Sinus Fistula,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195227005,Caroticocavernous sinus fistula,C0238045,Carotid-Cavernous Sinus Fistula,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,762629007,Occlusion of right middle cerebral artery by embolus,C4546330,Occlusion of right middle cerebral artery by embolus,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,724426006,Cerebral ischemic stroke due to extracranial large artery atherosclerosis,C4510771,Cerebral ischemic stroke due to extracranial large artery atherosclerosis,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,724425005,Cerebral ischemic stroke due to intracranial large artery atherosclerosis,C4510772,Cerebral ischemic stroke due to intracranial large artery atherosclerosis,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,191010004,Common variable immunodeficiency,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,23238000,Common variable hypogammaglobulinaemia,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,454041000124101,Cerebellar infarction due to occlusion of superior cerebellar artery,C4520572,Cerebellar infarction due to occlusion of superior cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,672531000119106,Dysphasia due to and following hemorrhagic cerebrovascular accident,C4543197,Dysphasia due to and following hemorrhagic cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,330791000119108,Cerebrovascular accident due to thrombus of left carotid artery,C4543198,Cerebrovascular accident due to thrombus of left carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329641000119104,Cerebrovascular accident due to thrombus of basilar artery,C4543199,Cerebrovascular accident due to thrombus of basilar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,194497005,[X]Other vascular syndromes of the brain in cerebrovascular diseases,C0477377,Other vascular syndromes of brain in cerebrovascular diseases,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,440697006,Family history of cerebral infarction,C2584725,Family history of cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,106021000119105,Multi-infarct dementia due to atherosclerosis,C4274501,Multi-infarct dementia due to atherosclerosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,194496001,[X]Other lacunar syndromes,C0477376,Other lacunar syndromes,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,672511000119101,Dysarthria due to and following hemorrhagic cerebrovascular accident,C4543191,Dysarthria due to and following hemorrhagic cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,672571000119109,Cognitive deficit due to and following hemorrhagic cerebrovascular accident,C4543192,Cognitive deficit due to and following hemorrhagic cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230715005,Posterior circulation stroke of uncertain pathology,C0393965,Posterior circulation stroke of uncertain pathology,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195234007,Occlusion and stenosis of posterior cerebral artery,C0348835,Occlusion and stenosis of posterior cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230703006,Dysarthria-clumsy hand syndrome,C0393961,Dysarthria-clumsy hand syndrome,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195235008,Occlusion and stenosis of cerebellar arteries,C0348836,Occlusion and stenosis of cerebellar arteries,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230704000,MIS - Multiple infarct state,C0393962,Multi-infarct state,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195236009,Occlusion and stenosis of multiple and bilateral cerebral arteries,C0348837,Occlusion and stenosis of multiple and bilateral cerebral arteries,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230713003,Stroke of uncertain pathology,C0393963,Stroke of uncertain pathology,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230714009,Anterior circulation stroke of uncertain pathology,C0393964,Anterior circulation stroke of uncertain pathology,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230702001,Lacunar ataxic hemiparesis,C0393960,Lacunar ataxic hemiparesis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,429801000124108,Embolism of middle cerebral artery,C3494780,Embolism of middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,699706000,Embolism of middle cerebral artery,C3494780,Embolism of middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195231004,"Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction",C0348832,"Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195232006,Occlusion and stenosis of middle cerebral artery,C0348833,Occlusion and stenosis of middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195195002,Right sided cerebral infarction,C0585630,Right sided cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,307767006,Right sided cerebral infarction,C0585630,Right sided cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195233001,Occlusion and stenosis of anterior cerebral artery,C0348834,Occlusion and stenosis of anterior cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,724424009,Cerebral ischemic stroke due to small artery occlusion,C4510768,Cerebral ischemic stroke due to small artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195194003,Left sided cerebral infarction,C0585629,Left sided cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,307766002,Left sided cerebral infarction,C0585629,Left sided cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,95455008,Thrombosis of cerebral veins,C0151945,Thrombosis of cerebral veins,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,5441000124105,Thrombosis of middle cerebral artery,C0740376,Middle Cerebral Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,705129007,Thrombosis of middle cerebral artery,C0740376,Middle Cerebral Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,384993003,Periventricular hemorrhagic venous infarct,C1300444,Periventricular hemorrhagic venous infarct,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230739000,Spinal cord stroke,C0393971,Spinal cord stroke,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,733199002,Multifocal cerebral infarction due to and following procedure on cardiovascular system,C4518238,Multifocal cerebral infarction due to and following procedure on cardiovascular system,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,652287331000119104,Cerebrovascular accident of brainstem,C5437905,Cerebrovascular accident of brainstem,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195183002,Multiple and bilateral precerebral arterial occlusion,C0340577,Multiple and bilateral precerebral arterial occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,99451000119105,Cerebral infarction due to stenosis of carotid artery,C3662027,Cerebral infarction due to stenosis of carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,9901000119100,Occlusion of cerebral artery with stroke,C3662028,Occlusion of cerebral artery with stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,95830009,Pituitary infarction,C0342405,Pituitary infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16371781000119100,Cerebellar stroke,C2674383,Cerebellar stroke,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,434151000124101,Cerebral infarction due to anterior cerebral artery occlusion,C3536592,Cerebral infarction due to anterior cerebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16703821000119101,Memory deficit due to and following hemorrhagic cerebrovascular accident,C5229721,Memory deficit due to and following hemorrhagic cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,251770561000119107,Cerebrovascular accident due to embolism of left anterior cerebral artery,C5548306,Cerebrovascular accident due to embolism of left anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,849488701000119104,Cerebrovascular accident due to embolism of right anterior cerebral artery,C5548307,Cerebrovascular accident due to embolism of right anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,152148641000119104,Cerebrovascular accident due to embolism of bilateral carotid arteries,C5548308,Cerebrovascular accident due to embolism of bilateral carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,859422751000119101,Cerebrovascular accident due to embolism of left carotid artery,C5548309,Cerebrovascular accident due to embolism of left carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002471000119108,Cerebrovascular accident due to embolus of left carotid artery,C5548309,Cerebrovascular accident due to embolism of left carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1260386000,Hemichorea due to cerebral infarction,C5787909,Hemichorea due to cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,384430101000119103,Cerebrovascular accident due to embolism of right carotid artery,C5548310,Cerebrovascular accident due to embolism of right carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002431000119105,Cerebrovascular accident due to embolus of right carotid artery,C5548310,Cerebrovascular accident due to embolism of right carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,58173271000119101,Cerebrovascular accident due to embolism of bilateral cerebellar arteries,C5548311,Cerebrovascular accident due to embolism of bilateral cerebellar arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,939885431000119109,Cerebrovascular accident due to embolism of bilateral middle cerebral arteries,C5548312,Cerebrovascular accident due to embolism of bilateral middle cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,168747591000119109,Cerebrovascular accident due to embolism of bilateral posterior cerebral arteries,C5548313,Cerebrovascular accident due to embolism of bilateral posterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,33331000119103,Sequela of lacunar stroke,C3662043,Sequela of lacunar stroke,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002271000119109,Cerebrovascular accident due to thrombus of left posterior cerebral artery,C5548314,Cerebrovascular accident due to thrombosis of left posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,851365731000119106,Cerebrovascular accident due to thrombosis of left posterior cerebral artery,C5548314,Cerebrovascular accident due to thrombosis of left posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002231000119106,Cerebrovascular accident due to thrombus of right posterior cerebral artery,C5548315,Cerebrovascular accident due to thrombosis of right posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,38595071000119104,Cerebrovascular accident due to thrombosis of right posterior cerebral artery,C5548315,Cerebrovascular accident due to thrombosis of right posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,720261501000119107,Cerebrovascular accident due to occlusion of bilateral anterior cerebral arteries,C5548317,Cerebrovascular accident due to occlusion of bilateral anterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,188174841000119103,Cerebrovascular accident due to occlusion of bilateral middle cerebral arteries,C5548318,Cerebrovascular accident due to occlusion of bilateral middle cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,724994008,Cerebral ischemic stroke due to stenosis of extracranial large artery,C4510726,Cerebral ischemic stroke due to stenosis of extracranial large artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,86553761000119103,Cerebrovascular accident due to occlusion of bilateral posterior cerebral arteries,C5548319,Cerebrovascular accident due to occlusion of bilateral posterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,724993002,Cerebral ischemic stroke due to occlusion of extracranial large artery,C4510727,Cerebral ischemic stroke due to occlusion of extracranial large artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,87555007,Claude's syndrome,C0271373,Claude Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,430721000124101,Carotid artery occlusion without infarction,C3494866,Carotid artery occlusion without infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,723082006,Silent cerebral infarct,C4302087,Silent cerebral infarct,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155404005,Transient cerebral ischaemia,C0917805,Transient Cerebral Ischemia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195204002,Transient cerebral ischaemia NOS,C0917805,Transient Cerebral Ischemia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266314007,Transient cerebral ischaemia,C0917805,Transient Cerebral Ischemia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,732330391000119107,Cerebrovascular accident due to embolism of bilateral vertebral arteries,C5548322,Cerebrovascular accident due to embolism of bilateral vertebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,517253051000119105,Cerebrovascular accident due to embolism of left vertebral artery,C5548323,Cerebrovascular accident due to embolism of left vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,140911000119109,Ischemic stroke with coma,C3662053,Ischemic stroke with coma,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,898941951000119108,Cerebrovascular accident due to occlusion of bilateral vertebral arteries,C5548325,Cerebrovascular accident due to occlusion of bilateral vertebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,430781000124102,Occlusion and stenosis of middle cerebral artery without infarction,C3494872,Occlusion and stenosis of middle cerebral artery without infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16644681000119102,Cerebrovascular accident due to occlusion of bilateral pontine arteries,C5229706,Cerebrovascular accident due to occlusion of bilateral pontine arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,957319791000119104,Cerebrovascular accident due to thrombosis of left cerebellar artery,C5548326,Cerebrovascular accident due to thrombosis of left cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,496369931000119104,Cerebrovascular accident due to thrombosis of right cerebellar artery,C5548327,Cerebrovascular accident due to thrombosis of right cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,759950981000119101,Cerebrovascular accident due to thrombosis of left vertebral artery,C5548328,Cerebrovascular accident due to thrombosis of left vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,140921000119102,Ischemic stroke without coma,C3662058,Ischemic stroke without coma,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,511452481000119102,Cerebrovascular accident due to thrombosis of right vertebral artery,C5548329,Cerebrovascular accident due to thrombosis of right vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329361000119107,Cerebrovascular accident due to occlusion of right middle cerebral artery by embolus,C4546047,Cerebrovascular accident due to occlusion of right middle cerebral artery by embolus,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329421000119107,Cerebrovascular accident due to occlusion of right posterior cerebral artery by embolus,C4546049,Cerebrovascular accident due to occlusion of right posterior cerebral artery by embolus,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329371000119101,Cerebrovascular accident due to occlusion of left middle cerebral artery by embolus,C4546048,Cerebrovascular accident due to occlusion of left middle cerebral artery by embolus,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,430831000124106,Occlusion and stenosis of posterior cerebral artery without infarction,C3494876,Occlusion and stenosis of posterior cerebral artery without infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,430841000124101,Occlusion and stenosis of anterior cerebral artery without infarction,C3494877,Occlusion and stenosis of anterior cerebral artery without infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,672551000119100,Aphasia due to and following hemorrhagic cerebrovascular accident,C4707946,Aphasia due to and following hemorrhagic cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,149821000119103,Cerebral infarction due to carotid artery occlusion,C3662063,Cerebral infarction due to carotid artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,806161651000119106,Cerebrovascular accident due to embolism of right vertebral artery,C5548453,Cerebrovascular accident due to embolism of right vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195185009,Cerebral infarct due to thrombosis of precerebral arteries,C0494609,Cerebral infarction due to thrombosis of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,46421000119102,Behavior disorder as sequela of cerebral infarction,C3662066,Behavior disorder as sequela of cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329431000119105,Cerebrovascular accident due to occlusion of left posterior cerebral artery by embolus,C4546050,Cerebrovascular accident due to occlusion of left posterior cerebral artery by embolus,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329451000119104,Cerebrovascular accident due to occlusion of right cerebellar artery by embolus,C4546051,Cerebrovascular accident due to occlusion of right cerebellar artery by embolus,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,75543006,Cerebral embolism,C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155402009,Cerebral embolus,C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,309966001,Stroke unit,C0587502,Stroke unit,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266315008,Cerebral infarct,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155405006,Cerebral infarct,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,432504007,Cerebral infarction,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266256009,Cerebral infarction NOS,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,20059004,Cerebral infarct,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195196001,Transient cerebral ischaemia,C0007787,Transient Ischemic Attack,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,38609002,Temporary cerebral vascular dysfunction,C0007787,Transient Ischemic Attack,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,313242003,Transient ischaemic attacks,C0007787,Transient Ischemic Attack,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266257000,Transient cerebral ischemia,C0007787,Transient Ischemic Attack,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195207009,Transient cerebral ischaemia NOS,C0007787,Transient Ischemic Attack,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,89980009,Thrombosis of cavernous venous sinus,C0238454,Cavernous Sinus Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,413758000,Cardioembolic stroke,C1531624,Cardioembolic Stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,426983002,Infarction of medulla oblongata,C1960659,Infarction of medulla oblongata,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195216008,Left sided cerebral hemisphere cerebrovascular accident,C0586325,Left sided cerebral hemisphere cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16891111000119104,Cryptogenic stroke,C5392097,Cryptogenic Ischemic Stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195217004,Right sided cerebral hemisphere cerebrovascular accident,C0586324,Right sided cerebral hemisphere cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,413124000,Stroke / transient ischemic attack referral,C1446238,Stroke / transient ischemic attack referral,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,23671000119107,Sequela of ischemic cerebral infarction,C3662091,Sequela of ischemic cerebral infarction,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,307363008,Multiple lacunar infarcts,C0585229,Multiple lacunar infarcts,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,698970007,Multiple lacunar infarcts,C0585229,Multiple lacunar infarcts,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,413102000,Infarction of basal ganglia,C1446220,Infarction of basal ganglia,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,71444005,Cerebral thrombosis,C0795687,Cerebral arterial thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,595899961000119100,Cerebrovascular accident of basal ganglia,C3160841,Cerebrovascular accident of basal ganglia,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,276219001,Occipital cerebral infarction,C0455714,Occipital cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,276220007,Foville syndrome,C0455716,Foville Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,302904002,Infarction of visual cortex,C0338530,Infarction of visual cortex,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,276222004,Top of basilar syndrome,C0455718,Top of the Basilar Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,710575003,Transient ischemic attack due to embolism,C4039815,Transient ischemic attack due to embolism,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,441526008,Infarct of cerebrum due to iatrogenic cerebrovascular accident,C2711270,Infarct of cerebrum due to iatrogenic cerebrovascular accident,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1142056004,Neonatal ischemic stroke,C5545767,Neonatal ischemic stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230697005,Brainstem infarction NOS,C0521542,Brain Stem Infarctions,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195192004,Brainstem infarction,C0521542,Brain Stem Infarctions,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,95457000,Brain stem infarction,C0521542,Brain Stem Infarctions,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155403004,Cerebral artery occlusion NOS,C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,286956007,Cerebral artery occlusion NOS,C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155400001,Cerebral arterial occlusion,C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266255008,Cerebral arterial occlusion,C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195208004,CVA - Cerebrovascular accident unspecified,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266312006,Cerebrovascular disease,C0038454,Cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,270883006,Stroke and cerebrovascular accident unspecified,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,82797006,Apoplexy,C0038454,Cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155388006,Cerebrovascular disease,C0038454,Cerebrovascular accident,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,313267000,Stroke NOS,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230690007,Cerebrovascular accident,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433807000,History of occlusion of cerebral artery without cerebral infarction,C2316946,History of occlusion of cerebral artery without cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,59751000119108,History of cerebral artery occlusive disease without infarction,C2316946,History of occlusion of cerebral artery without cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,941801000124109,Occlusive thrombus of right cerebellar artery,C6012536,Occlusive thrombus of right cerebellar artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,488408691000119104,Cerebrovascular accident due to thrombosis of bilateral cerebellar arteries,C5817220,Cerebrovascular accident due to thrombosis of bilateral cerebellar arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,233317001,Embolization of intracranial artery,C0190517,Embolization of artery of head,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,88450001,Embolization of artery of head,C0190517,Embolization of artery of head,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,578968971000119100,Cerebrovascular accident due to thrombosis of bilateral vertebral arteries,C5817221,Cerebrovascular accident due to thrombosis of bilateral vertebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16644541000119106,Cerebrovascular accident due to occlusion of bilateral carotid arteries,C5817222,Cerebrovascular accident due to occlusion of bilateral carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16023951000119109,Cerebrovascular accident due to occlusion of left anterior choroidal artery,C5817226,Cerebrovascular accident due to occlusion of left anterior choroidal artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16024071000119102,Cerebrovascular accident due to occlusion of right anterior choroidal artery,C5817227,Cerebrovascular accident due to occlusion of right anterior choroidal artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433891000124100,Cerebral infarction due to cerebral artery occlusion,C1400505,Cerebral infarction due to cerebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,297778421000119102,Cerebrovascular accident due to thrombosis of bilateral posterior cerebral arteries,C5817210,Cerebrovascular accident due to thrombosis of bilateral posterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230717002,Vertebrobasilar territory transient ischemic attack,C0472381,Posterior Circulation Transient Ischemic Attack,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,788882003,Cerebral ischemic stroke due to global hypoperfusion with watershed infarct,C5230184,Cerebral ischemic stroke due to global hypoperfusion with watershed infarct,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,788883008,Cerebral ischemic stroke due to hypercoagulable state,C5230185,Cerebral ischemic stroke due to hypercoagulable state,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,788884002,Cerebral ischemic stroke due to subarachnoid hemorrhage,C5230186,Cerebral ischemic stroke due to subarachnoid hemorrhage,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230721009,Cerebral venous thrombosis of sigmoid sinus,C0338577,Cerebral venous thrombosis of sigmoid sinus,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195243003,Sequelae of cerebral infarction,C0451677,Sequelae of cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195230003,"Cerebral infarction due to cerebral venous thrombosis, non-pyogenic",C0451676,"Cerebral infarction due to cerebral venous thrombosis, non-pyogenic",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195190007,Cerebral infarction due to embolism of cerebral arteries,C0451675,Cerebral infarction due to embolism of cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195189003,Cerebral infarction due to thrombosis of cerebral arteries,C0451674,Cerebral infarction due to thrombosis of cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002151000119107,Nonpyogenic cerebral venous thrombosis with stroke,C4551371,Nonpyogenic cerebral venous thrombosis with stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155411009,Late effects of cerebrovascular disease,C0155732,Late effects of cerebrovascular disease,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195239002,Late effects of cerebrovascular disease,C0155732,Late effects of cerebrovascular disease,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,192759008,Cerebral venous sinus thrombosis,C0338573,Cerebral venous sinus thrombosis,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,72094000,Thrombosis of intracranial venous sinus,C0338573,Cerebral venous sinus thrombosis,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195772021000119105,Cerebrovascular accident due to thrombosis of left anterior cerebral artery,C5817201,Cerebrovascular accident due to thrombosis of left anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,281240008,Extension of cerebrovascular accident,C0460035,Extension of cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002191000119102,Left cerebellar artery thrombosis with stroke,C4551374,Left cerebellar artery thrombosis with stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195186005,Cerebral infarction due to embolism of precerebral arteries,C0451673,Cerebral infarction due to embolism of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,721711931000119105,Cerebrovascular accident due to thrombosis of bilateral anterior cerebral arteries,C5923852,Cerebrovascular accident due to thrombosis of bilateral anterior cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195213000,Cerebellar stroke syndrome,C0451672,Cerebellar stroke syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195212005,Brainstem stroke syndrome,C0451671,Brainstem stroke syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,563789641000119101,Cerebrovascular accident due to thrombosis of bilateral carotid arteries,C5817208,Cerebrovascular accident due to thrombosis of bilateral carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,828066161000119106,Cerebrovascular accident due to thrombosis of right anterior cerebral artery,C5817202,Cerebrovascular accident due to thrombosis of right anterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230707007,Anterior cerebral circulation hemorrhagic infarction,C0472370,Anterior cerebral circulation hemorrhagic infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230708002,Posterior cerebral circulation hemorrhagic infarction,C0472371,Posterior cerebral circulation hemorrhagic infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,788881005,Cerebral ischemic stroke due to aortic arch embolism,C5230183,Cerebral ischemic stroke due to aortic arch embolism,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230706003,Hemorrhagic cerebral infarction,C0472369,Hemorrhagic cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230730001,Dissection of vertebral artery,C0338586,Vertebral Artery Dissection,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230722002,Cerebral venous thrombosis of cortical vein,C0338580,Cerebral venous thrombosis of cortical vein,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,705128004,Cerebral infarction due to embolism of middle cerebral artery,C2882381,Cerebral infarction due to embolism of middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195595007,Cerebrovascular disease,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,62914000,Cerebrovascular disease,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155412002,Cerebrovascular disease NOS,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195249004,Cerebrovascular disease NOS,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,78658006,Basilar artery obstruction,C0265098,Basilar artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155396001,Basilar artery occlusion,C0265098,Basilar artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195180004,Basilar artery occlusion,C0265098,Basilar artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1163482004,Hemorrhagic cerebral infarction caused by Aspergillus,C5567130,Hemorrhagic cerebral infarction caused by Aspergillus,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,192761004,Thrombosis transverse sinus,C0270639,Lateral Sinus Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,21258007,Thrombosis of lateral venous sinus,C0270639,Lateral Sinus Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195211003,Posterior cerebral artery syndrome,C0451681,Posterior Cerebral Artery Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195210002,Anterior cerebral artery syndrome,C0451680,Anterior Cerebral Artery Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155399008,Precerebral artery occlusion NOS,C0265090,Obstruction of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155395002,Precerebral arterial occlusion,C0265090,Obstruction of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266253001,Precerebral arterial occlusion,C0265090,Obstruction of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,28790007,Obstruction of precerebral artery,C0265090,Obstruction of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195187001,Precerebral artery occlusion NOS,C0265090,Obstruction of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,725132001,Ischemic stroke without residual deficits,C3648410,Ischemic stroke without residual deficits,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,457551000124104,Acute cerebrovascular accident,C0751956,Acute Cerebrovascular Accidents,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,426107000,Acute lacunar infarction,C1960017,Acute lacunar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,443929000,Small vessel cerebrovascular disease,C2733158,Cerebral Small Vessel Diseases,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,233963002,Stenosis of precerebral arteries,C0265089,Stenosis of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1055001,Stenosis of precerebral artery,C0265089,Stenosis of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329401000119103,Left anterior cerebral artery embolism with stroke,C4551381,Left anterior cerebral artery embolism with stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,427296003,Thalamic infarction,C1611171,Thalamic infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,125081000119106,Cerebral infarction due to occlusion of precerebral artery,C4040904,Cerebral infarction due to occlusion of precerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1260271009,Hemorrhagic cerebral infarction due to hypertension,C5787840,Hemorrhagic cerebral infarction due to hypertension,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,293811000119100,Cerebral infarction due to vertebral artery stenosis,C4038830,Cerebral infarction due to vertebral artery stenosis,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,14070001,Multi-infarct dementia with depression,C0236653,Multi-infarct dementia with depression,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,34191000119104,Cerebral infarction due to vertebral artery occlusion,C3698306,Cerebral infarction due to vertebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,70936005,"Multi-infarct dementia, uncomplicated",C0236650,"Multi-infarct dementia, uncomplicated",possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,191463004,Uncomplicated arteriosclerotic dementia,C0236650,"Multi-infarct dementia, uncomplicated",possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,10349009,Multi-infarct dementia with delirium,C0236651,"Vascular Dementia, With Delirium",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,191464005,Arteriosclerotic dementia with delirium,C0236651,"Vascular Dementia, With Delirium",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,25772007,Multi-infarct dementia with delusions,C0236652,"Vascular Dementia, With Delusions",possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,151161000119102,Bilateral cerebral infarction due to precerebral arterial occlusion,C4281087,Bilateral cerebral infarction due to precerebral arterial occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155398000,Vertebral artery occlusion,C0265104,Vertebral artery obstruction (disorder),exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195182007,Vertebral artery occlusion,C0265104,Vertebral artery obstruction (disorder),exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,43658003,Vertebral artery obstruction,C0265104,Vertebral artery obstruction (disorder),exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,155397005,Carotid artery occlusion,C0265101,Carotid artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,266254007,Carotid artery occlusion,C0265101,Carotid artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,69798007,Carotid artery obstruction,C0265101,Carotid artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,436781000124104,Intracranial artery occlusion with infarction,C3661734,Intracranial artery occlusion with infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,788880006,Cerebral ischemic stroke due to dissection of artery,C5230381,Cerebral ischemic stroke due to dissection of artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,435271000124103,Vertebral artery occlusion without infarction,C3661867,Vertebral artery occlusion without infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1344635001,Iatrogenic ischemic cerebral infarction,C5967976,Iatrogenic ischemic cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002031000119102,Cerebrovascular accident due to thrombus of right middle cerebral artery,C4543201,Cerebrovascular accident due to thrombus of right middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16002111000119106,Cerebrovascular accident due to thrombus of left middle cerebral artery,C4543202,Cerebrovascular accident due to thrombus of left middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195247002,[X]Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,C0348635,Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195599001,[X]Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,C0348635,Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195600003,[X]Other cerebral infarction,C0348636,Other cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329651000119102,Cerebrovascular accident due to thrombus of right carotid artery,C4543200,Cerebrovascular accident due to thrombus of right carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,192167008,[X]Multi-infarct dementia,C0011263,Multi-infarct dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,56267009,Multi-infarct dementia,C0011263,Multi-infarct dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,191462009,Multi infarct dementia,C0011263,Multi-infarct dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,705130002,Cerebral infarction due to thrombosis of middle cerebral artery,C2882363,Cerebral infarction due to thrombosis of middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195246006,[X]Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,C0348647,Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195612004,[X]Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,C0348647,Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,275434003,Stroke in the puerperium,C0554399,Stroke in the puerperium,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,200328002,Stroke in the puerperium,C0554399,Stroke in the puerperium,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,373606000,Occlusive stroke,C1298680,Occlusive stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,330411000119109,Lacunar ataxic hemiparesis of left nondominant side,C4543344,Lacunar ataxic hemiparesis of left nondominant side,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,292851000119109,Lacunar ataxic hemiparesis of right dominant side,C4543345,Lacunar ataxic hemiparesis of right dominant side,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,292861000119106,Lacunar ataxic hemiparesis of left dominant side,C4543346,Lacunar ataxic hemiparesis of left dominant side,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,330421000119102,Lacunar ataxic hemiparesis of right nondominant side,C4543347,Lacunar ataxic hemiparesis of right nondominant side,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433951000124102,Occlusion and stenosis of posterior cerebral artery with infarction,C3536607,Occlusion and stenosis of posterior cerebral artery with infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433961000124100,Cerebral infarction due to cerebral venous thrombosis,C3536606,Cerebral infarction due to cerebral venous thrombosis,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433931000124109,Cerebral infarction due to internal carotid artery occlusion,C3536609,Cerebral infarction due to internal carotid artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,272202251000119109,Acute cerebrovascular accident due to occlusion of right middle cerebral artery,C5437269,Acute cerebrovascular accident due to occlusion of right middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433941000124104,Occlusion and stenosis of middle cerebral artery with infarction,C3536608,Occlusion and stenosis of middle cerebral artery with infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,63230211000119103,Acute cerebrovascular accident due to occlusion of left middle cerebral artery,C5437268,Acute cerebrovascular accident due to occlusion of left middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,46583221000119102,Acute cerebrovascular accident due to stenosis of left carotid artery,C5437263,Acute cerebrovascular accident due to stenosis of left carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,434961000124102,Cerebral infarction due to middle cerebral artery occlusion,C3661899,Cerebral infarction due to middle cerebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433971000124107,Cerebral venous thrombosis of cortical vein with infarction,C3536605,Cerebral venous thrombosis of cortical vein with infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,434991000124105,Cerebral infarction due to basilar artery stenosis,C3661897,Cerebral infarction due to basilar artery stenosis,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,703219008,Cerebral autosomal recessive arteriopathy with subcortical infarcts and leukoencephalopathy,C1838577,Cerebral Autosomal Recessive Arteriopathy with Subcortical Infarcts and Leukoencephalopathy,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,700467001,Reversible cerebral vasoconstriction syndrome,C3544214,Reversible cerebral vasoconstriction syndrome,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16661971000119104,Cerebrovascular accident due to stenosis of bilateral carotid arteries,C5192372,Cerebrovascular accident due to stenosis of bilateral carotid arteries,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16024271000119107,Cerebrovascular accident due to occlusion of right cerebellar artery,C4543234,Cerebrovascular accident due to occlusion of right cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16024031000119100,Cerebrovascular accident due to occlusion of right pontine artery,C4543235,Cerebrovascular accident due to occlusion of right pontine artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16000391000119104,Cerebrovascular accident due to occlusion of right posterior cerebral artery,C4543236,Cerebrovascular accident due to occlusion of right posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16024111000119109,Cerebrovascular accident due to occlusion of left carotid artery,C4543237,Cerebrovascular accident due to occlusion of left carotid artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195229008,Non-pyogenic venous sinus thrombosis,C0340703,Non-pyogenic venous sinus thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16000511000119103,Cerebrovascular accident due to occlusion of left middle cerebral artery,C4543238,Cerebrovascular accident due to occlusion of left middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,734963004,Embolus of right posterior cerebral artery,C4543470,Embolus of right posterior cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,200259003,Cerebral venous thrombosis in pregnancy,C0348786,Cerebral venous thrombosis in pregnancy,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,734964005,Embolus of left middle cerebral artery,C4543471,Embolus of left middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,200260008,Cerebral venous thrombosis in puerperium,C0348787,Cerebral venous thrombosis in puerperium,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16024151000119105,Cerebrovascular accident due to occlusion of left cerebellar artery,C4543230,Cerebrovascular accident due to occlusion of left cerebellar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,734965006,Embolus of right middle cerebral artery,C4543472,Embolus of right middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,292681000119101,Cerebrovascular accident due to right vertebral artery occlusion,C4543231,Cerebrovascular accident due to right vertebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16023991000119104,Cerebrovascular accident due to occlusion of left pontine artery,C4543232,Cerebrovascular accident due to occlusion of left pontine artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,292691000119103,Cerebrovascular accident due to occlusion of left vertebral artery,C4543233,Cerebrovascular accident due to occlusion of left vertebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1259499007,Dementia due to hemorrhagic cerebral infarction due to hypertension,C5787669,Dementia due to hemorrhagic cerebral infarction due to hypertension,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,722929005,Perinatal arterial ischemic stroke of fetus and/or neonate,C4302206,Perinatal arterial ischemic stroke of fetus and/or neonate,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230287006,Mixed cortical and subcortical vascular dementia,C0393562,Mixed cortical and subcortical vascular dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,192169006,Mixed cortical and subcortical vascular dementia,C0393562,Mixed cortical and subcortical vascular dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,10624401000119102,Family history of stroke due to aneurysm,C4039075,Family history of stroke due to aneurysm,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230285003,Vascular dementia of acute onset,C0393560,"Vascular Dementia, Acute Onset",possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,192166004,Vascular dementia of acute onset,C0393560,"Vascular Dementia, Acute Onset",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16000351000119109,Cerebrovascular accident due to occlusion of left posterior cerebral artery,C4543240,Cerebrovascular accident due to occlusion of left posterior cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,436041000124107,Posterior inferior cerebellar artery occlusion with infarction,C3661799,Posterior inferior cerebellar artery occlusion with infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,16000431000119109,Cerebrovascular accident due to occlusion of right middle cerebral artery,C4543242,Cerebrovascular accident due to occlusion of right middle cerebral artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,329461000119102,Cerebrovascular accident due to occlusion of left cerebellar artery by embolus,C4543243,Cerebrovascular accident due to occlusion of left cerebellar artery by embolus,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,302902003,Infarction of optic chiasm,C0338517,Infarction of optic chiasm,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230518009,Infarction of optic tract,C0338521,Infarction of optic tract,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,371121002,Neonatal stroke,C1299567,Neonatal stroke,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,230523009,Infarction of optic radiation,C0338526,Infarction of optic radiation,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433911000124103,Cerebral infarction due to posterior cerebral artery occlusion,C3536610,Cerebral infarction due to posterior cerebral artery occlusion,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,734384004,Thrombosis of right middle cerebral artery,C4543014,Thrombosis of right middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,734383005,Thrombosis of left middle cerebral artery,C4543015,Thrombosis of left middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,34181000119102,Cerebral infarction due to occlusion of basilar artery,C3536611,Cerebral infarction due to occlusion of basilar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,433901000124101,Cerebral infarction due to basilar artery occlusion,C3536611,Cerebral infarction due to occlusion of basilar artery,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,29322000,Acute cerebrovascular insufficiency,C0265115,Acute cerebrovascular insufficiency,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,195222004,Acute cerebrovascular insufficiency NOS,C0265115,Acute cerebrovascular insufficiency,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,25133001,Completed stroke,C0265114,Completed stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,84216001,Cerebral venous thrombosis of pregnancy AND/OR puerperium,C0269955,Cerebral venous thrombosis in pregnancy and the puerperium,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,200258006,Obstetric cerebral venous thrombosis,C0269955,Cerebral venous thrombosis in pregnancy and the puerperium,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,14309005,Anterior choroidal artery syndrome,C0265111,Anterior choroidal artery syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,111297002,Nonparalytic stroke,C0265112,Nonparalytic stroke,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,1197363004,Pediatric arterial ischemic stroke,C5680049,Pediatric arterial ischemic stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,371040005,Thrombotic stroke,C0242129,Thrombotic Stroke,possible,,N,STROKEISCH,AESI
+Ischemic stroke,SNOMEDCT_US,432261000124102,Cerebral venous thrombosis of cortical vein without infarction,C3495001,Cerebral venous thrombosis of cortical vein without infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10091249,Partial cerebral anterior circulation infarct,C5942853,Partial cerebral anterior circulation infarct,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10024033,Lateral medullary syndrome,C0043019,Lateral Medullary Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10050360,Wallenberg syndrome,C0043019,Lateral Medullary Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10056447,Pituitary apoplexy,C0032001,Pituitary Apoplexy,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10014498,Embolic stroke,C0262469,Embolic Stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10054741,Cerebral infarction fetal,C0549457,Cerebral infarction foetal,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008119,Cerebral infarction foetal,C0549457,Cerebral infarction foetal,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008034,Cerebellar infarction,C0236073,Cerebellar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10086829,Watershed cerebral infarction,C5577802,Watershed cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10007694,Carotid thrombosis,C0007274,Carotid Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10007688,Carotid artery thrombosis,C0007274,Carotid Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10043616,Thrombosis carotid,C0007274,Carotid Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10043617,Thrombosis carotid artery,C0007274,Carotid Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10007687,Carotid artery stenosis,C0007282,Carotid Stenosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10051078,Lacunar infarction,C0333559,"Infarction, Lacunar",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10055221,Ischemic stroke,C0948008,Ischemic stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10023027,Ischaemic stroke NOS,C0948008,Ischemic stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10061256,Ischaemic stroke,C0948008,Ischemic stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10058296,Asymptomatic cerebral infarction,C1142514,Asymptomatic cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10060767,Carotid cavernous fistula,C0238045,Carotid-Cavernous Sinus Fistula,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10027580,Middle cerebral artery stroke,C0740392,"Infarction, Middle Cerebral Artery",possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10027578,Middle cerebral artery infarct,C0740392,"Infarction, Middle Cerebral Artery",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10010112,Common variable immunodeficiency,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10091968,Primary antibody deficiency,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10036671,Primary acquired hypogammaglobulinemia,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10021449,Immunodeficiency common variable,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10036670,Primary acquired hypogammaglobulinaemia,C0009447,Common Variable Immunodeficiency,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10068401,Multiple cerebral infarction,C2363781,Multiple cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10089387,Borderzone cerebral infarction,C5849447,Borderzone cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10081076,Posterior cerebral artery infarction,C0752132,"Infarction, Posterior Cerebral Artery",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10027577,Middle cerebral artery embolism,C3494780,Embolism of middle cerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10089402,Posterior cerebral circulation infarct,C5849457,Posterior cerebral circulation infarct,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008138,Cerebral venous thrombosis,C0151945,Thrombosis of cerebral veins,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10043621,Thrombosis cerebral vein,C0151945,Thrombosis of cerebral veins,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10027581,Middle cerebral artery thrombosis,C0740376,Middle Cerebral Artery Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10090096,Lacunar ischaemic stroke,C3178801,"Stroke, Lacunar",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10090092,Lacunar ischemic stroke,C3178801,"Stroke, Lacunar",narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10076994,Lacunar stroke,C3178801,"Stroke, Lacunar",possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10086133,Lacunar syndrome,C3178801,"Stroke, Lacunar",possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10047335,Vertebrobasilar artery syndrome,C0042568,Vertebrobasilar Insufficiency,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10047334,Vertebrobasilar insufficiency,C0042568,Vertebrobasilar Insufficiency,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10035092,Pituitary infarction,C0342405,Pituitary infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10079062,Cerebellar stroke,C2674383,Cerebellar stroke,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10090552,HAS-BLED score,C3875442,"Hypertension, abnormal renal/liver function, stroke, bleeding history or predisposition, labile international normalized ratio, elderly over 65, and drugs/alcohol concomitantly score",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10085447,Claude's syndrome,C0271373,Claude Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10044375,Transient cerebral ischemia,C0917805,Transient Cerebral Ischemia,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10055755,Unspecified transient cerebral ischaemia,C0917805,Transient Cerebral Ischemia,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10046183,Unspecified transient cerebral ischemia,C0917805,Transient Cerebral Ischemia,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10044374,Transient cerebral ischaemia,C0917805,Transient Cerebral Ischemia,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10065555,CADASIL,C0751587,CADASIL Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10065551,Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy,C0751587,CADASIL Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10014530,Embolus cerebral,C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008109,Cerebral embolism (vessel unspecified),C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008108,Cerebral embolism,C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008088,Cerebral artery embolism,C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10014515,Embolism cerebral,C0007780,Cerebral Embolism,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10021755,Infarct cerebral,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008118,Cerebral infarction,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008117,Cerebral infarct,C0007785,Cerebral Infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10043821,TIA,C0007787,Transient Ischemic Attack,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10044391,Transient ischemic attacks,C0007787,Transient Ischemic Attack,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10044390,Transient ischaemic attack,C0007787,Transient Ischemic Attack,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10072761,Transient ischaemic attacks,C0007787,Transient Ischemic Attack,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10072760,Transient ischemic attack,C0007787,Transient Ischemic Attack,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10000557,Acquired hypogammaglobulinaemia,C2936664,Acquired Hypogammaglobulinemia,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10000558,Acquired hypogammaglobulinemia,C2936664,Acquired Hypogammaglobulinemia,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10078352,Stroke syndrome,C1263853,Paralytic stroke,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10007830,Cavernous sinus thrombosis,C0238454,Cavernous Sinus Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10067816,Cardioembolic stroke,C1531624,Cardioembolic Stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10075174,Mixed dementia,C3532942,Mixed Dementias,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10003618,Atherosclerotic dementia,C0600359,Arteriosclerotic Dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10003217,Arteriosclerotic dementia,C0600359,Arteriosclerotic Dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10070671,Cerebral septic infarct,C2938982,Cerebral septic infarct,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10069020,Basal ganglia infarction,C1446220,Infarction of basal ganglia,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008080,Cerebral arterial thrombosis,C0795687,Cerebral arterial thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10043620,Thrombosis cerebral arterial,C0795687,Cerebral arterial thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008092,Cerebral artery thrombosis,C0795687,Cerebral arterial thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10071043,Basal ganglia stroke,C3160841,Cerebrovascular accident of basal ganglia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10082594,Foville syndrome,C0455716,Foville Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10049600,Late effects of cerebral infarction,C0877547,Late effects of cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10068644,Brain stem stroke,C0521542,Brain Stem Infarctions,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10006147,Brain stem infarction,C0521542,Brain Stem Infarctions,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10089698,Pontine stroke,C0521542,Brain Stem Infarctions,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008089,Cerebral artery occlusion,C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008091,"Cerebral artery occlusion, unspecified",C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10030006,Occlusion of cerebral arteries,C0028790,Cerebral artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10042244,Stroke,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008190,Cerebrovascular accident,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10090922,Cerebral stroke,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10000374,Accident cerebrovascular,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10003004,Apoplexy,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10011693,CVA,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008191,Cerebrovascular accident NOS,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10051704,Costovertebral angle tenderness,C0235634,Renal angle tenderness,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10038367,Renal angle tenderness,C0235634,Renal angle tenderness,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10067347,Thrombotic cerebral infarction,C1963731,Thrombotic cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10042567,Superior sagittal sinus thrombosis,C0338575,Sagittal Sinus Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10039369,Sagittal sinus thrombosis,C0338575,Sagittal Sinus Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10023987,Late effects of cerebrovascular disease,C0155732,Late effects of cerebrovascular disease,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10022776,Intracranial venous sinus thrombosis NOS,C0338573,Cerebral venous sinus thrombosis,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10083037,Cerebral venous sinus thrombosis,C0338573,Cerebral venous sinus thrombosis,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008209,Cerebrovascular venous and sinus thrombosis,C0338573,Cerebral venous sinus thrombosis,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10061251,Intracranial venous sinus thrombosis,C0338573,Cerebral venous sinus thrombosis,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10055278,Hemorrhagic cerebral infarction,C0472369,Hemorrhagic cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10019005,Haemorrhagic cerebral infarction,C0472369,Hemorrhagic cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10071716,Vertebral artery dissection,C0338586,Vertebral Artery Dissection,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008136,Cerebral vascular lesion,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10083985,Cerebral circulatory disorder,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008135,Cerebral vascular disturbance (NOS),C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008134,Cerebral vascular disturbance,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10045652,Unspecified cerebrovascular disease,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10013203,Disorder cerebrovascular,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008137,Cerebral vascular lesion (NOS),C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10048497,Cerebrovascular disorder (NOS),C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008198,Cerebrovascular disorder NOS,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10086412,Intracranial vascular disease,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10008196,Cerebrovascular disorder,C0007820,Cerebrovascular Disorders,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10029991,Occlusion and stenosis of basilar artery,C0265098,Basilar artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10048963,Basilar artery occlusion,C0265098,Basilar artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10060839,Embolic cerebral infarction,C1262004,Embolic cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10044457,Transverse sinus thrombosis,C0270639,Lateral Sinus Thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10060840,Ischaemic cerebral infarction,C1262005,Ischaemic cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10060848,Ischemic cerebral infarction,C1262005,Ischaemic cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10048966,Precerebral artery occlusion NOS,C0265090,Obstruction of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10036511,Precerebral artery occlusion,C0265090,Obstruction of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10067466,Cerebral microangiopathy,C2733158,Cerebral Small Vessel Diseases,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10086408,Cerebral small vessel disease,C2733158,Cerebral Small Vessel Diseases,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10036513,Precerebral artery stenosis,C0265089,Stenosis of precerebral artery,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10081244,Internal carotid artery stenosis,C0340569,Internal Carotid Artery Stenosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10064961,Thalamic infarction,C1611171,Thalamic infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10029286,Neurologic disorder NOS,C0027765,nervous system disorder,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10029298,Neurological disorder NOS,C0027765,nervous system disorder,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10029202,Nervous system disorder,C0027765,nervous system disorder,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10029203,Nervous system disorder NOS,C0027765,nervous system disorder,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10045843,Unspecified disorders of nervous system,C0027765,nervous system disorder,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10029205,Nerv,C0027765,nervous system disorder,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10013242,Disorder nervous system,C0027765,nervous system disorder,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10047058,"Vascular dementia, with depressed mood",C0236653,Multi-infarct dementia with depression,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10087626,Thalamic stroke,C5445963,Cerebrovascular accident of thalamus,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10003221,"Arteriosclerotic dementia, uncomplicated",C0236650,"Multi-infarct dementia, uncomplicated",possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10047055,"Vascular dementia, uncomplicated",C0236650,"Multi-infarct dementia, uncomplicated",possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10003218,Arteriosclerotic dementia with delirium,C0236651,"Vascular Dementia, With Delirium",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10047056,"Vascular dementia, with delirium",C0236651,"Vascular Dementia, With Delirium",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10064039,Old cerebral infarction,C1536121,Old cerebral infarction,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10047057,"Vascular dementia, with delusions",C0236652,"Vascular Dementia, With Delusions",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10048965,Vertebral artery occlusion,C0265104,Vertebral artery obstruction (disorder),possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10057777,Vertebral artery thrombosis,C0265105,Vertebral artery thrombosis,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10007693,Carotid occlusion,C0265101,Carotid artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10048964,Carotid artery occlusion,C0265101,Carotid artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10029999,Occlusion carotid,C0265101,Carotid artery occlusion,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10066116,Central post stroke pain,C0423719,Chronic central post-stroke pain,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10033798,Paralysed,C0522224,Paralysed,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10033799,Paralysis,C0522224,Paralysed,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10033558,Palsy,C0522224,Paralysed,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10033839,"Paralysis, unspecified",C0522224,Paralysed,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10033819,Paralysis NOS,C0522224,Paralysed,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10033846,Paralyzed,C0522224,Paralysed,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10028153,Multi-infarct dementia,C0011263,Multi-infarct dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10012288,Dementia multi-infarct,C0011263,Multi-infarct dementia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10083668,Cerebral microinfarction,C5243790,Cerebral microinfarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10062914,Vascular dementia disorders,C0011269,"Dementia, Vascular",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10057678,Vascular dementia,C0011269,"Dementia, Vascular",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10012299,Dementia vascular,C0011269,"Dementia, Vascular",exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10091979,Multifocal cerebral infarction,C5983362,Multifocal cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10004164,Basilar artery syndrome,C0004812,Basilar Artery Insufficiency,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10004165,Basilar insufficiency,C0004812,Basilar Artery Insufficiency,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10084072,Embolic cerebellar infarction,C1392232,Embolic cerebellar infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10053872,MELAS syndrome,C0162671,MELAS Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10067602,Mitochondrial encephalomyopathy with lactic acidosis and stroke-like episodes,C0162671,MELAS Syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10081315,CARASIL syndrome,C1838577,Cerebral Autosomal Recessive Arteriopathy with Subcortical Infarcts and Leukoencephalopathy,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10081316,Cerebral autosomal recessive arteriopathy with subcortical infarcts and leukoencephalopathy,C1838577,Cerebral Autosomal Recessive Arteriopathy with Subcortical Infarcts and Leukoencephalopathy,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10073240,Reversible cerebral vasoconstriction syndrome,C3544214,Reversible cerebral vasoconstriction syndrome,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10068187,Recurrent cerebral infarction,C2242682,Recurrent cerebral infarction,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10048863,Hemorrhagic stroke,C5234922,Hemorrhagic Stroke,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10019016,Haemorrhagic stroke,C5234922,Hemorrhagic Stroke,exclude,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10027927,Monoplegia of lower limb,C0154702,Monoplegia of lower limb,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10003098,Arm paralysis,C0154703,Monoplegia of upper limb,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10027934,Monoplegia of upper limb affecting unspecified side,C0154703,Monoplegia of upper limb,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10027931,Monoplegia of upper limb,C0154703,Monoplegia of upper limb,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10070527,Paralysis of arms,C0154703,Monoplegia of upper limb,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10033802,Paralysis arm,C0154703,Monoplegia of upper limb,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10091653,Anterior choroidal artery syndrome,C0265111,Anterior choroidal artery syndrome,possible,,N,STROKEISCH,AESI
+Ischemic stroke,MDR,10043647,Thrombotic stroke,C0242129,Thrombotic Stroke,narrow,,N,STROKEISCH,AESI
+Ischemic stroke,ICPC,K89,Transient cerebral ischemia,C0917805,Transient Cerebral Ischemia,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICPC,K90,Stroke/cerebrovasc accident,C0038454,Cerebrovascular accident,possible,,N,STROKEISCH,AESI
+Ischemic stroke,ICPC,K90.03,Cerebraal infarct,C0000000,Unassociated custom codes,narrow,,N,STROKEISCH,AESI

@@ -189,3 +189,35 @@ Unknown codes, empty submissions, and actual code-selection errors retain their
 penalties. `metrics.strict.csv` preserves strict matching for the same 168 runs;
 Appendix Table A13 gives the sensitivity comparison. The extraction audit records
 original codes, normalized codes, and each applied rule. No models are rerun.
+
+
+## Model provenance and missed-code audit
+
+The active manuscripts include generated `study_model_provenance.tex` and
+`study_recall_losses.tex` (Appendix Table A16), plus a machine-readable provenance
+JSON and `recall_loss_audit.csv`. The original and colleague editorial versions
+share these generated audit artifacts; author-written editorial text is preserved.
+
+Whenever results are replaced with a newer model's outputs, record an explicit
+model ID in the decision/reviewer checkpoint metadata, retain the provider's
+returned model ID and execution date, and regenerate the manuscript report.
+`manuscript_results.write_results` refreshes both versions' audits automatically.
+Historical alias inferences are tied to exact checkpoint hashes in
+`experiments/pipeline_design/historical_model_audit.json`; changed alias-only
+outputs are reported as unresolved, never assigned an old version by directory
+name. The historical study appears to span Jev 1.13 and 1.14, so downstream
+MiniLM/OpenAI comparisons may also reflect a decision-model change.
+
+To refresh just these audits without model calls or overwriting editorial prose:
+
+```sh
+.venv/bin/python -m experiments.pipeline_design.result_audit
+```
+
+Rebuild `main.tex` and `review.tex` in each manuscript directory afterward. Keep
+the existing finalized-input review check when replacing numerical results; a
+new provenance note does not authorize silently replacing author-edited results.
+The recall-loss table is computed from current saved metrics and checks
+`available = included + never classified + classified non-Narrow`. Unavailable
+reference codes are separate from the recall denominator. The table concerns
+the saved study corpus, not the newer browser corpus or new external codelists.

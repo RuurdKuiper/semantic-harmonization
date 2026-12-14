@@ -1,0 +1,261 @@
+event_definition,coding_system,code,code_name,concept,concept_name,tags,origin,system,event_abbreviation,type
+Resp distress syndrome acute,ICD10CM,P22.8,Other respiratory distress of newborn,C0477907,Other respiratory distress of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.2,Acute and chronic respiratory failure,C0264491,Acute-on-chronic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.0,Acute respiratory failure,C0264490,Acute respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.1,Chronic respiratory failure,C0264492,Chronic respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J81,Pulmonary edema,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J81.1,Pulmonary edema NOS,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,R09.02,Hypoxemia,C0700292,Hypoxemia,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,R06.03,Acute respiratory distress,C0748355,Acute respiratory distress,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,P22.0,Hyaline membrane disease,C0020192,Hyaline Membrane Disease,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.9,"Respiratory failure, unspecified",C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,P28.81,Respiratory arrest of newborn,C0235065,Neonatal respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96,"Respiratory failure, not elsewhere classified",C0494691,"Respiratory failure, not elsewhere classified",exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J81.0,Acute pulmonary edema,C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J80,Acute respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.02,Acute respiratory failure with hypercapnia,C2977066,Acute respiratory failure with hypercapnia,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.01,Acute respiratory failure with hypoxia,C2977065,Acute respiratory failure with hypoxia,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.00,"Acute respiratory failure, unspecified whether with hypoxia or hypercapnia",C2977064,"Acute respiratory failure, unspecified whether with hypoxia or hypercapnia",possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,P22.1,Transient tachypnea of newborn,C0158940,Transitory tachypnea of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.20,"Acute and chronic respiratory failure, unspecified whether with hypoxia or hypercapnia",C2977070,"Acute and chronic respiratory failure, unspecified whether with hypoxia or hypercapnia",possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,R09.2,Respiratory arrest,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.91,"Respiratory failure, unspecified with hypoxia",C2977074,"Respiratory failure, unspecified with hypoxia",possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.90,"Respiratory failure, unspecified, unspecified whether with hypoxia or hypercapnia",C2977073,"Respiratory failure, unspecified, unspecified whether with hypoxia or hypercapnia",possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.22,Acute and chronic respiratory failure with hypercapnia,C2977072,Acute and chronic respiratory failure with hypercapnia,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.21,Acute and chronic respiratory failure with hypoxia,C2977071,Acute and chronic respiratory failure with hypoxia,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J96.92,"Respiratory failure, unspecified with hypercapnia",C2977075,"Respiratory failure, unspecified with hypercapnia",possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,P28.5,Respiratory failure of newborn,C0521648,Neonatal respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J95.82,Postprocedural respiratory failure,C0587247,Postprocedural respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD10CM,J95.821,Postprocedural respiratory failure NOS,C0587247,Postprocedural respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.5,Pulmonary insufficiency following trauma and surgery,C0034076,Pulmonary insufficiency following trauma and surgery,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,506.1,Acute pulmonary edema due to fumes and vapors,C0155895,Acute pulmonary edema due to fumes and vapors,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.82,"Other pulmonary insufficiency, not elsewhere classified",C0302379,"Other pulmonary insufficiency, NEC in ICD9CM",possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.84,Acute and chronic respiratory failure,C0264491,Acute-on-chronic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.81,Acute respiratory failure,C0264490,Acute respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.83,Chronic respiratory failure,C0264492,Chronic respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,770.9,Unspecified respiratory condition of fetus and newborn,C0270146,Respiratory condition of fetus OR newborn,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,799.02,Hypoxemia,C0700292,Hypoxemia,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.9,ARDS in Covid-19,C0000000,Unassociated custom codes,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.91,"ARDS in Covid-19, virus identificato",C0000000,Unassociated custom codes,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,770.87,Respiratory arrest of newborn,C0235065,Neonatal respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,518.4,"Acute edema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,770.6,Transitory tachypnea of newborn,C0158940,Transitory tachypnea of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,799.1,Respiratory arrest,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,ICD9CM,770.84,Respiratory failure of newborn,C0521648,Neonatal respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196155009,Trauma and postoperative pulmonary insufficiency NOS,C0340255,Trauma and postoperative pulmonary insufficiency,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196150004,Adult respiratory distress syndrome,C0340255,Trauma and postoperative pulmonary insufficiency,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,266370006,Trauma and postoperative pulmonary insufficiency,C0340255,Trauma and postoperative pulmonary insufficiency,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,238593003,Papular eczema with elimination of papillary edema,C0343049,Papular eczema with elimination of papillary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,213215000,Cardiorespiratory failure as a complication of care,C1260909,Cardiorespiratory failure as a complication of care,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,10519008,Acute chemical pulmonary edema,C0155895,Acute pulmonary edema due to fumes and vapors,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,155594004,Acute chemical fume pulmonary edema,C0155895,Acute pulmonary edema due to fumes and vapors,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,206633003,[X]Other respiratory distress of newborn,C0477907,Other respiratory distress of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,735386008,Acute hypoxemic and hypercapnic respiratory failure,C4543703,Acute hypoxemic and hypercapnic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,276259003,Respiratory arrest preceding cardiac arrest,C0349421,Respiratory arrest preceding cardiac arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,34681009,Perinatal respiratory distress,C0270149,"Perinatal respiratory distress, NOS",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,157114009,Perinatal respiratory distress NOS,C0270149,"Perinatal respiratory distress, NOS",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,206322005,Perinatal respiratory distress NOS,C0270149,"Perinatal respiratory distress, NOS",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,709109004,Hypercapnic respiratory failure,C0398353,Hypercapnic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,15993004,Hypercapnic respiratory failure,C0398353,Hypercapnic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,67905004,Acute-on-chronic respiratory failure,C0264491,Acute-on-chronic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,65710008,Acute respiratory failure,C0264490,Acute respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,707540007,Acute respiratory distress in newborn,C3873289,Acute respiratory distress in newborn,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,39871006,Chronic respiratory failure,C0264492,Chronic respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,360371003,Acute cardiac pulmonary edema,C0398350,Acute cardiac pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233704001,Acute cardiac pulmonary edema,C0398350,Acute cardiac pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233705000,Neurogenic pulmonary edema,C0340098,Neurogenic pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233706004,Drug-induced acute pulmonary edema,C0340099,Drug-induced acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,157115005,Perinatal respiratory problems NOS,C0270146,Respiratory condition of fetus OR newborn,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,157108002,Perinatal respiratory problems NOS,C0270146,Respiratory condition of fetus OR newborn,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,206327004,Perinatal respiratory problems NOS,C0270146,Respiratory condition of fetus OR newborn,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,17849001,Respiratory condition of fetus OR newborn,C0270146,Respiratory condition of fetus OR newborn,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196119001,Pulmonary edema NOS,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,19242006,Pulmonary edema,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,266408001,Edema - pulmonary NOS,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233711002,Oxygen-induced pulmonary edema,C0340105,Oxygen-induced pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233712009,Fluid overload pulmonary edema,C0340106,Fluid overload pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233709006,Toxic pulmonary edema,C0340102,Toxic pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233710001,Chemical-induced pulmonary edema,C0340103,Chemical-induced pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,207551003,[D]Hypoxaemia,C0700292,Hypoxemia,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,389087006,Hypoxemia,C0700292,Hypoxemia,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,30869003,Arterial hypoxaemia,C0700292,Hypoxemia,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,111281007,Acute respiratory distress,C0748355,Acute respiratory distress,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,373895009,Acute respiratory distress,C0748355,Acute respiratory distress,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,26168007,Hyaline membrane disease,C0020192,Hyaline Membrane Disease,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,206281003,Hyaline membrane disease,C0020192,Hyaline Membrane Disease,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,46775006,HMD - Hyaline membrane disease,C0020192,Hyaline Membrane Disease,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,709111008,Acute hypoxemic respiratory failure,C4039867,Acute Hypoxemic Respiratory Failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,139936009,O/E - collapse - resp. arrest,C0436589,On examination - collapse - respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,269005007,O/E - collapse - resp. arrest,C0436589,On examination - collapse - respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,162711000,O/E - collapse - resp. arrest,C0436589,On examination - collapse - respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,111282000,Acute respiratory insufficiency,C0865850,Acute respiratory insufficiency,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,158731006,[D]Respiratory failure,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,207552005,[D]Respiratory failure,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,51395007,Respiratory insufficiency,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,409622000,Respiratory failure,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,158734003,[D]Respiratory failure NOS,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196165003,Respiratory failure,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,207555007,[D]Respiratory failure NOS,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,711483003,Spinal muscular atrophy with respiratory distress type 1,C1858517,SPINAL MUSCULAR ATROPHY WITH RESPIRATORY DISTRESS 1,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,7361000175106,Acute on chronic hypercapnic respiratory failure,C4303980,Acute on chronic hypercapnic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,95634003,Neonatal respiratory arrest,C0235065,Neonatal respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233707008,High altitude pulmonary edema,C0340100,High altitude pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,46847001,Chronic pulmonary edema,C0264518,Chronic pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196148007,"Acute edema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,40541001,Acute pulmonary edema,C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,123262009,"Acute edema of lung, NOS",C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,195113008,Pulmonary edema - acute,C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196149004,Acute pulmonary edema NOS,C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,67782005,Acute respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196154008,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,155627006,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,266411000,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,870590002,Acute hypoxemic respiratory failure due to COVID-19,C5397149,Acute hypoxemic respiratory failure due to COVID-19,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,709110009,Acute hypercapnic respiratory failure,C4040419,Acute Hypercapnic Respiratory Failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,674814021000119106,Acute respiratory distress syndrome due to COVID-19,C5397144,Acute respiratory distress syndrome due to COVID-19,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,7550008,Transitory tachypnea of newborn,C0158940,Transitory tachypnea of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,230499002,Sleep-related respiratory failure,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,405272003,Primary alveolar hypoventilation,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,50031003,Ondine's curse,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,194442000,Sleep-related respiratory failure,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,267702006,Ondine's curse,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,193058002,Ondine's curse,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,361207008,Ondine's curse,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,155059003,Ondine's curse,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,87317003,Respiratory arrest,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,158733009,Respiratory arrest [D],C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,274270007,Respiratory arrest [D],C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,207554006,[D]Respiratory arrest,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,162892000,O/E - respiratory distress,C0436692,O/E - respiratory distress,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,140109004,O/E - respiratory distress,C0436692,O/E - respiratory distress,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,426896000,Chronic hypercapnic respiratory failure,C1960052,Chronic hypercapnic respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,207056002,[D]Respiratory insufficiency,C0035229,Respiratory Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,158378009,Respiratory insufficiency [D],C0035229,Respiratory Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,297107002,Respiratory insufficiency [D],C0035229,Respiratory Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,409623005,Respiratory insufficiency,C0035229,Respiratory Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,10676831000119101,Hypoxemic respiratory failure,C0340194,Hypoxemic Respiratory Failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233765002,Hypoxemic respiratory failure,C0340194,Hypoxemic Respiratory Failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,207055003,[D]Respiratory distress,C0476273,Respiratory distress,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,158377004,[D]Respiratory distress,C0476273,Respiratory distress,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,271825005,Respiratory distress,C0476273,Respiratory distress,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,162970000,O/E - pulmonary edema,C0347837,O/E - pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,140185007,O/E - pulmonary edema,C0347837,O/E - pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,371044001,Transient respiratory distress with sepsis,C1299608,Transient respiratory distress with sepsis,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,123263004,Postoperative pulmonary edema,C0264501,Postoperative pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,11468004,Postoperative pulmonary edema,C0264501,Postoperative pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,702373006,Hereditary myopathy with early respiratory failure,C1863599,Hereditary Myopathy with Early Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,428173007,Chronic hypoxemic respiratory failure,C1997318,Chronic hypoxemic respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,95619009,Neonatal respiratory failure,C0521648,Neonatal respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,206317005,Respiratory failure of newborn,C0521648,Neonatal respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196151000,Pulmonary insufficiency following shock,C1368021,Pulmonary insufficiency following shock,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196152007,Pulmonary insufficiency following surgery,C1368022,Pulmonary insufficiency following surgery,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,397912004,Cardiopulmonary arrest,C0600228,Cardiopulmonary Arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,30298009,Cardiopulmonary arrest,C0600228,Cardiopulmonary Arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,195085006,Cardio-respiratory arrest,C0600228,Cardiopulmonary Arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,410430005,Cardiorespiratory arrest,C0600228,Cardiopulmonary Arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,233926006,Cardiorespiratory arrest,C0600228,Cardiopulmonary Arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,707541006,Acute respiratory distress in newborn with surfactant disorder,C3873297,Acute respiratory distress in newborn with surfactant disorder,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,309775007,Postprocedural respiratory failure,C0587247,Postprocedural respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196192009,Postprocedural respiratory failure,C0587247,Postprocedural respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,370658281000119103,Acute respiratory distress syndrome due to dabbing,C5817213,Acute respiratory distress syndrome due to dabbing,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,196153002,Pulmonary insufficiency following trauma,C1368020,Pulmonary insufficiency following trauma,possible,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,207553000,[D]Cardiorespiratory failure,C1444565,Cardiorespiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,410431009,Cardiorespiratory failure,C1444565,Cardiorespiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,158732004,[D]Cardiorespiratory failure,C1444565,Cardiorespiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,SNOMEDCT_US,352269591000119107,Acute respiratory distress syndrome due to vaping,C5817216,Acute respiratory distress syndrome due to vaping,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037414,Pulmonary insufficiency following trauma and surgery,C0034076,Pulmonary insufficiency following trauma and surgery,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10014203,Eczema papular,C0343049,Papular eczema with elimination of papillary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001030,Acute pulmonary oedema due to fumes and vapours,C0155895,Acute pulmonary edema due to fumes and vapors,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001025,Acute pulmonary edema due to fumes and vapors,C0155895,Acute pulmonary edema due to fumes and vapors,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10029537,Non-cardiogenic pulmonary edema,C3241936,Non-cardiogenic pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10029538,Non-cardiogenic pulmonary oedema,C3241936,Non-cardiogenic pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10060842,Hypercapnic respiratory failure,C0398353,Hypercapnic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10083661,Respiratory failure type 2,C0398353,Hypercapnic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10000953,Acute on chronic respiratory failure,C0264491,Acute-on-chronic respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001053,Acute respiratory failure,C0264490,Acute respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10003088,ARF,C0264490,Acute respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10009126,Chronic respiratory failure,C0264492,Chronic respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10075448,Cardiogenic pulmonary edema,C0398350,Acute cardiac pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10075435,Cardiogenic pulmonary oedema,C0398350,Acute cardiac pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10091535,Neurogenic pulmonary oedema,C0340098,Neurogenic pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10091544,Neurogenic pulmonary edema,C0340098,Neurogenic pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10046140,Unspecified respiratory condition of fetus and newborn,C0270146,Respiratory condition of fetus OR newborn,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10014253,Edema pulmonary,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037424,Pulmonary oedemas,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10030126,Oedema pulmonary,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037423,Pulmonary oedema,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10014233,Edema lung,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037426,Pulmonary oedema NOS,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10025112,Lung oedema,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037375,Pulmonary edema,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10025084,Lung edema,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10055929,Oedema lung,C0034063,Pulmonary Edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10021141,Hypoxaemia,C0700292,Hypoxemia,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10021142,Hypoxemia,C0700292,Hypoxemia,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10020477,Hyaline membrane disease,C0020192,Hyaline Membrane Disease,narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10069144,Acute respiratory insufficiency,C0865850,Acute respiratory insufficiency,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038651,Respiration failure,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038695,Respiratory failure,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10016162,Failure respiratory,C1145670,Respiratory Failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10028968,Neonatal respiratory arrest,C0235065,Neonatal respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10091698,High-altitude pulmonary edema,C0340100,High altitude pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10091697,High-altitude pulmonary oedema,C0340100,High altitude pulmonary edema,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038690,Respiratory distress syndrome (neonatal),C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10042840,Syndrome respiratory distress newborn,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10028974,Neonatal respiratory distress syndrome,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038643,Resp distress syndrome neonatal,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10013494,Distress respiratory syndrome newborn,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10021735,Infant respiratory distress syndrome,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038693,Respiratory distress syndrome newborn,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10042608,Surfactant deficiency syndrome neonatal,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038692,Respiratory distress syndrome in newborn,C0035220,"Respiratory Distress Syndrome, Newborn",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10000728,"Acute edema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10000948,"Acute oedema of lung, unspecified",C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001024,Acute pulmonary edema,C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001029,Acute pulmonary oedema,C0155919,Acute pulmonary edema,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001407,Adult RDS,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001408,Adult respiratory distress syndr,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001409,Adult respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10042787,Syndrome adult respiratory distress,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10042786,Syndrome adult respiratory,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001410,Adult respiratory stress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10000036,A.R.D.S.,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10040579,Shock lung,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10013493,Distress respiratory syndrome adults,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038691,Respiratory distress syndrome adult,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10042839,Syndrome respiratory distress adult,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001052,Acute respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038689,Respiratory distress syndrome,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10003083,ARDS,C0035222,"Respiratory Distress Syndrome, Adult",narrow,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10021133,Hypoventilation,C3203358,Hypoventilation,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10070958,Alveolar hypoventilation,C3203358,Hypoventilation,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10001873,Alveolar aeration decreased,C3203358,Hypoventilation,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10047267,Ventilatory failure,C3203358,Hypoventilation,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10007618,Cardio-respiratory arrest neonatal,C0520600,Neonatal cardiorespiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10044403,Transient tachypnoea of the newborn,C0158940,Transitory tachypnea of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10044436,Transitory tachypnoea of newborn,C0158940,Transitory tachypnea of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10044435,Transitory tachypnea of newborn,C0158940,Transitory tachypnea of newborn,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10007982,Central-alveolar hypoventilation,C0020681,Sleep-related respiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038669,Respiratory arrest,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10003115,Arrest respiratory,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10003114,Arrest pulmonary,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037323,Pulmonary arrest,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10006337,Breathing arrested,C0162297,Respiratory arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10036678,Primary atelectasis of fetus or newborn,C0270163,"Primary atelectasis, in perinatal period",exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10036677,Primary atelectasis of fetus and newborn,C0270163,"Primary atelectasis, in perinatal period",exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038701,Respiratory insufficiency,C0035229,Respiratory Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10089034,Hypoxaemic respiratory failure,C0340194,Hypoxemic Respiratory Failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10089033,Hypoxemic respiratory failure,C0340194,Hypoxemic Respiratory Failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10082414,Respiratory failure type 1,C0340194,Hypoxemic Respiratory Failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038687,Respiratory distress,C0476273,Respiratory distress,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10013492,Distress respiratory,C0476273,Respiratory distress,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037408,Pulmonary incompetence,C0034088,Pulmonary Valve Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10037448,Pulmonary valve incompetence,C0034088,Pulmonary Valve Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10052842,Pulmonary valve insufficiency,C0034088,Pulmonary Valve Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10051697,Pulmonary valve regurgitation,C0034088,Pulmonary Valve Insufficiency,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10028975,Neonatal respiratory failure,C0521648,Neonatal respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10038697,Respiratory failure neonatal,C0521648,Neonatal respiratory failure,possible,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10007644,Cardiopulmonary arrest,C0600228,Cardiopulmonary Arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10007617,Cardio-respiratory arrest,C0600228,Cardiopulmonary Arrest,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10051093,Cardiopulmonary failure,C1444565,Cardiorespiratory failure,exclude,,R,ARDS,AESI
+Resp distress syndrome acute,MDR,10049125,Cardio-respiratory failure,C1444565,Cardiorespiratory failure,exclude,,R,ARDS,AESI

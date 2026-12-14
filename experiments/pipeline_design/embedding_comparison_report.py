@@ -25,12 +25,15 @@ def write_report(output,config,cases):
         'Type 1 diabetes and published-benchmark cases are excluded. Original frozen pipelines and results are retained.','',
         'MiniLM is compared with text-embedding-3-large (3,072 dimensions) at 50:50 lexical/semantic weighting '
         'and at each embedder’s best of the same 21 lexical weights. Selection uses equally weighted EDF average precision. '
-        'Jev and GPT-6 Luna are fixed to the original proprietary choices. Review uses confidence <0.3, at most 300 '
+        'The Jev alias and GPT-6 Luna requested identifier match the original choices; the resolved Jev version was not archived. Review uses confidence <0.3, at most 300 '
         'candidates, and medium reasoning. Adaptive stopping and the 10,000-candidate ceiling are unchanged. '
         'CodeMapper is excluded. Identical conditions share checkpoints.','',
         'Both encoders receive the same query strings; their native tokenization and input-length behavior can differ. '
         'OpenAI description vectors and query vectors are normalized, with six-decimal cosine rounding before global '
         'min–max normalization, matching the original retrieval implementation. Embeddings are checkpointed by batch.','',
+        'A model audit indicates Jev 1.13 for reused early MiniLM decisions and 1.14 for new 22 October calls. '
+        'This date-based inference means downstream changes cannot be attributed solely to embeddings; '
+        'retrieval-only metrics remain independent of Jev. See the manuscript model-provenance audit.','',
         '## Retrieval selection','']
     text.append(table(['Embedder','Selected lexical weight','Mean AP'],[
         [label,f'{selections[provider]["lexical_weight"]:.2f}',f'{selections[provider]["mean_average_precision"]:.4f}']
@@ -91,3 +94,14 @@ def write_report(output,config,cases):
     if status.exists():
         info=json.loads(status.read_text());text += [f'Current phase: {info["phase"]}; status: {info["status"]}.','']
     (output/'report.md').write_text('\n'.join(text)+'\n')
+
+    # Refresh only generated manuscript audits after a completed extension.
+    # Never regenerate the colleague's author-written editorial sections.
+    if status.exists() and json.loads(status.read_text()).get('status') == 'complete':
+        protocol_path=output/'protocol.json'
+        if protocol_path.exists():
+            root=Path(__file__).resolve().parents[2]
+            source=root/json.loads(protocol_path.read_text())['source_config']['output_dir']
+            if (source/'review_metrics.csv').exists():
+                from experiments.pipeline_design.result_audit import refresh
+                refresh(source,[root/'manuscript/jamia_open',root/'manuscript/jamia_open_colleague_merged'],output)

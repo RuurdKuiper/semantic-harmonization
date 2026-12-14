@@ -17,6 +17,7 @@ def client(monkeypatch):
     monkeypatch.delenv("PIPELINE_PUBLIC_ACCESS", raising=False)
     monkeypatch.delenv("PIPELINE_CLASSIFIER_PROVIDER", raising=False)
     monkeypatch.delenv("PIPELINE_CLASSIFIER_MODEL", raising=False)
+    monkeypatch.delenv("PIPELINE_REVIEW_MODEL", raising=False)
     monkeypatch.setenv("PIPELINE_API_TOKEN", "test-service-token")
     return TestClient(app)
 
@@ -175,3 +176,34 @@ def test_public_paid_model_requests_are_bounded_before_provider_call(client, mon
     assert response.headers["retry-after"] == "60"
     assert "Retry-After" in response.headers["access-control-expose-headers"]
     assert classify.call_count == 1
+
+
+@pytest.mark.parametrize("stage,choice,provider,model", [
+    ("classify", "paper", "jev", "jev-1.13.0"),
+    ("classify", "latest", "jev", "jev-1.14.0"),
+    ("review", "paper", "openai", "gpt-6-luna"),
+    ("review", "latest", "openai", "gpt-6-luna"),
+])
+def test_explicit_model_choices_are_allowlisted(client, monkeypatch, stage, choice, provider, model):
+    monkeypatch.setenv("PIPELINE_CLASSIFIER_PROVIDER", "anthropic")
+    monkeypatch.setenv("PIPELINE_CLASSIFIER_MODEL", "server-model")
+    monkeypatch.setenv("PIPELINE_REVIEW_MODEL", "server-model")
+    result = ClassifiedCandidate("A", "Migraine", "ICD10CM", "Narrow", .9, "Matches")
+    with patch("backend.app.llm_classify", return_value=[result]) as classify:
+        response = client.post(f"/api/{stage}", json={**body(), "model_choice": choice},
+                               headers={"Authorization": "Bearer test-service-token"})
+        assert response.status_code == 200, response.text
+        assert response.json()["model_choice"] == choice
+        assert response.json()["model"] == model
+        assert classify.call_args.kwargs["model"] == model
+        assert classify.call_args.kwargs["provider"] == provider
+        assert classify.call_args.kwargs["reasoning_effort"] == "medium"
+
+
+@pytest.mark.parametrize("stage", ["classify", "review"])
+def test_arbitrary_browser_model_is_rejected_before_provider_call(client, stage):
+    with patch("backend.app.llm_classify") as classify:
+        response = client.post(f"/api/{stage}", json={**body(), "model_choice": "arbitrary-model"},
+                               headers={"Authorization": "Bearer test-service-token"})
+        assert response.status_code == 422
+        classify.assert_not_called()
