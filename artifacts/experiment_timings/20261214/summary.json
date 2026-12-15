@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T16:16:14.149827+00:00",
+  "generated_at_utc": "2026-12-15T06:06:53.616819+00:00",
   "runs": [
     {
       "branch": "proprietary",
@@ -18,17 +18,17 @@
     },
     {
       "branch": "local",
-      "status": "running",
+      "status": "complete",
       "started_utc_approximate": "2026-12-14T16:08:32.716980+00:00",
       "start_evidence": "Creation timestamp of original append-only run.log on this filesystem; inferred launch time, not a recorded monotonic start.",
-      "finished_utc": null,
-      "elapsed_wall_seconds_approximate": 461.432847,
-      "completed_final_cases": 0,
+      "finished_utc": "2026-12-14T22:11:19.778196+00:00",
+      "elapsed_wall_seconds_approximate": 21767.061216,
+      "completed_final_cases": 14,
       "total_cases": 14,
-      "model_seconds": 441.5207977062091,
-      "ranked_classification_seconds": 437.24313912319485,
-      "codemapper_extra_classification_seconds": 4.277658583014272,
-      "selective_review_seconds": 0,
+      "model_seconds": 15521.257212281576,
+      "ranked_classification_seconds": 3895.2558136120206,
+      "codemapper_extra_classification_seconds": 43.96099771314766,
+      "selective_review_seconds": 11582.040400956408,
       "codemapper_discovery": "Reused cached candidates; no new service calls."
     }
   ]

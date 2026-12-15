@@ -43,6 +43,20 @@ def pct(value):return f'{100*value:.1f}'+r'\%'
 def stage_label(value):return 'Classified' if value=='decision' else 'Reviewed'
 
 
+def sync_test_interpretation(discussion,tests):
+    means=tests.query('stage == "review"').groupby('branch').f1.mean()
+    paragraph=('Across the fourteen retrospective EDFs, mean F1 was '+pct(means.loc['proprietary'])+
+        ' for the proprietary pipeline and '+pct(means.loc['local'])+' for the local pipeline. '
+        'The ordering of the two branches therefore differed from validation. These single-run results do not identify a consistently superior branch across datasets or isolate the effects of retrieval, classification and selective review.')
+    marker='Across the fourteen retrospective EDFs, mean F1 was '
+    if marker in discussion:
+        first=discussion.index(marker);last=discussion.index('\n\n',first)
+        return discussion[:first]+paragraph+discussion[last:]
+    anchor=r'\input{related_work.tex}'
+    assert anchor in discussion
+    return discussion.replace(anchor,paragraph+'\n\n'+anchor,1)
+
+
 def replace_between(text,start,end,value):
     first=text.index(start);last=text.index(end,first)
     return text[:first]+value+text[last:]
@@ -182,7 +196,7 @@ def update_text(tests,benchmark,published,chosen):
         'Both frozen pipelines were evaluated on the same fourteen updated test EDF/reference pairs, including optional parallel CodeMapper retrieval. '+
         'Across EDFs, mean F1 changed from '+pct(tm.loc['proprietary','decision'].f1)+' after classification to '+pct(final.loc['proprietary'].f1)+' after review in the proprietary branch, and from '+pct(tm.loc['local','decision'].f1)+' to '+pct(final.loc['local'].f1)+' in the local branch. '+
         'Final mean recall and precision were '+pct(final.loc['proprietary'].recall)+' and '+pct(final.loc['proprietary'].precision)+' for the proprietary pipeline, and '+pct(final.loc['local'].recall)+' and '+pct(final.loc['local'].precision)+' for the local pipeline '+r'(Figure~\ref{fig:study-provisional_test}).'+'\n\n'+
-        'Means weight the fourteen EDFs equally; F1 is calculated per EDF before averaging. Appendix Table A9 reports per-EDF results and confusion counts. These phenotypes had prior developmental or exploratory exposure and do not constitute an independent hold-out.\n\n'+
+        'Means weight the fourteen EDFs equally; F1 is calculated per EDF before averaging. Appendix Table A9 reports per-EDF results and confusion counts. Appendix Figure A8 shows final per-EDF recall, precision and F1 for both pipelines including parallel CodeMapper retrieval. These phenotypes had prior developmental or exploratory exposure and do not constitute an independent hold-out.\n\n'+
         figure('study_provisional_test.pdf','Phase 2: mean recall, precision and F1 across fourteen updated test EDFs after classification and selective review, including parallel CodeMapper retrieval in both branches. Each EDF receives equal weight; the figure does not pool confusion counts. These are single-run retrospective tests.','fig:study-provisional_test'))
     phase3=(r'\subsection{Phase 3: published phenotype benchmark}'+'\n\n'+
         'All 28 renewed benchmark runs were completed: two pipelines, seven phenotypes and two corpus scopes, including parallel CodeMapper retrieval. '+r'Figure~\ref{fig:study-published_benchmark} shows F1 for our pipelines and '+name+', the published model with the highest overall mean F1. Appendix Table~'+r'\ref{tab:study-benchmark}'+' retains recall, precision and whole-list grades for our runs.\n\n'+
@@ -222,11 +236,15 @@ def update_text(tests,benchmark,published,chosen):
         'The fourteen test phenotypes had prior developmental or exploratory exposure; an independent hold-out set is unavailable.')
     discussion=discussion.replace('The later embedding extension was exploratory and did not change the frozen configurations evaluated in Phases 2 and 3.',
         'Branch-specific encoders and component choices were fixed on validation data before retrospective testing and the renewed benchmark.')
+    discussion=sync_test_interpretation(discussion,tests)
     (PAPER/'discussion_merged.tex').write_text(discussion)
     main=(PAPER/'main.tex').read_text().replace('Optional parallel terminology retrieval supplies additional candidates for the same EDF-based assessment.',
         'Optional parallel terminology retrieval supplies additional candidates for the same phenotype-based assessment.')
     main=main.replace(r'\access{Colleague-merged manuscript, 28 October 2026}',
         r'\access{Renewed manuscript results, '+datetime.now(ZoneInfo('Europe/Amsterdam')).strftime('%d %B %Y')+'}')
+    main=main.replace('although precision varied by phenotype and pipeline.',
+        'although performance varied by phenotype, dataset and pipeline.')
+    main=main.replace('predefined gold-standard codelists','fixed, expert-reviewed reference codelists')
     (PAPER/'main.tex').write_text(main)
     details=(PAPER/'execution_details_appendix.tex').read_text()
     details=details.replace('The account below applies only to the archived checkpoints and retained earlier downstream results.',
@@ -271,6 +289,20 @@ def publish():
     assert (PAPER/'study_results.tex').read_text().startswith(prefix),'Validation text changed'
     assert all(sha(PAPER/'figures'/name)==value for name,value in figures.items()),'A preceding figure changed'
     cleanup(PAPER,downstream_complete=True)
+    from experiments.online_tool_text_20261215.update import apply as online_tool_text
+    online_tool_text(PAPER)
+    from experiments.figure8_summary_20261215.update import apply as figure8_summary
+    figure8_summary(PAPER)
+    from experiments.compact_figures_20261215.update import apply as compact_figures
+    compact_figures(PAPER)
+    from experiments.dataset_counts_20261215.update import apply as dataset_counts
+    dataset_counts(PAPER)
+    from experiments.test_appendix_figures_20261215.update import apply as test_appendix_figures
+    test_appendix_figures(PAPER)
+    from experiments.benchmark_discussion_20261215.update import apply as benchmark_discussion
+    benchmark_discussion(PAPER)
+    from experiments.figure_placement_20261215.update import apply as figure_placement
+    figure_placement(PAPER)
     with (PAPER/'final_results_build.log').open('w') as log:
         subprocess.run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error','main.tex','review.tex'],cwd=PAPER,
             stdout=log,stderr=subprocess.STDOUT,check=True)
@@ -289,7 +321,7 @@ def publish():
             previous['subsequent_results_update']='final_results_audit.json: renewed test and benchmark results; preceding validation results retained.'
             atomic_json(path,previous)
     (PAPER/'RESULTS_REFRESH_PENDING.md').unlink(missing_ok=True)
-    (PAPER/'README.md').write_text('# Renewed final results — 14 December 2026\n\nFigures 1–8 and their Results/Methods/Abstract/Discussion now use the completed pinned validation, fourteen-EDF retrospective tests and renewed CPRD benchmark. Figure 7 averages the same fourteen EDFs at classification and review, including parallel CodeMapper. Figure 8 shows F1 only, with the strongest published comparator selected once by overall mean F1. All published systems and complete metrics remain in the appendix. The preceding validation manuscript remains in ../jamia_open_consistent_20261214/.\n')
+    (PAPER/'README.md').write_text('# Renewed final results — 14 December 2026\n\nFigures 1–9 and their Results/Methods/Abstract/Discussion now use the completed pinned validation, fourteen-EDF retrospective tests and renewed CPRD benchmark. Figure 8 averages the same fourteen EDFs at classification and review, including parallel CodeMapper. Figure 9 shows mean recall, precision and F1 by corpus scope, with the strongest published comparator selected once by overall mean F1. Appendix Figures A5–A7 retain phenotype-level recall, precision and F1. All published systems and complete metrics remain in the appendix. The preceding validation manuscript remains in ../jamia_open_consistent_20261214/.\n')
     atomic_json(OUT/'status.json',{'status':'complete','manuscript':str((PAPER/'main.pdf').relative_to(ROOT))})
     from experiments.test_timings_20261214.report import main as timings
     timings()

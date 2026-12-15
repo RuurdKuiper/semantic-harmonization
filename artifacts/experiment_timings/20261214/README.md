@@ -1,11 +1,11 @@
 # Test-run timings
 
-Generated 2026-12-14T17:16:14.149827+01:00.
+Generated 2026-12-15T07:06:53.616819+01:00.
 
 | Branch | Status | Elapsed overall | Checkpointed model time |
 | --- | --- | --- | --- |
 | proprietary | complete | 23m 51s | 15m 09s |
-| local | running | 7m 41s | 7m 22s |
+| local | complete | 6h 2m 47s | 4h 18m 41s |
 
 Overall elapsed time includes preparation, retrieval, model calls, checkpoint writing and service overhead. Launch times are inferred from the original log creation timestamps; completion times are explicitly recorded. Model time sums saved batch timers once per stage; parallel decision totals already include ranked classification, so these are not counted twice.
 
