@@ -63,6 +63,8 @@ def main():
    if col==2:
     labels={'kidney_disease':(-80,10),'eczema_vaccinatum':(7,-14),'fever':(7,7),
         'acute_respiratory_distress_syndrome_ards':(7,-16)}
+    if branch=='local':
+     labels.update(eczema_vaccinatum=(7,-22),acute_respiratory_distress_syndrome_ards=(7,10))
     for name,offset in labels.items():
      d=g[g.phenotype.eq(name)].iloc[0]
      label='ARDS' if name=='acute_respiratory_distress_syndrome_ards' else NAMES[name]

@@ -1,0 +1,43 @@
+branch,phenotype,split,available_narrow,tp,fp,fn,recall,precision,f1,edf
+proprietary,acute_disseminated_encephalomyelitis,Validation,9,9,5,0,1.0,0.6428571428571429,0.782608695652174,ADEM
+proprietary,acute_myocardial_infarction,Validation,152,148,49,4,0.9736842105263158,0.751269035532995,0.8481375358166189,Acute myocardial infarction
+proprietary,eczema_vaccinatum,Validation,3,3,0,0,1.0,1.0,1.0,Eczema vaccinatum
+proprietary,erythema_multiforme,Validation,31,31,3,0,1.0,0.9117647058823528,0.953846153846154,Erythema multiforme
+proprietary,guillain_barre,Validation,16,13,3,3,0.8125,0.8125,0.8125,Guillain–Barré syndrome
+proprietary,kidney_disease,Validation,2585,1489,153,1096,0.5760154738878143,0.9068209500609014,0.704518571090608,Kidney disease
+proprietary,myocarditis,Validation,150,134,5,16,0.8933333333333333,0.9640287769784172,0.9273356401384084,Myocarditis
+local,acute_disseminated_encephalomyelitis,Validation,9,9,5,0,1.0,0.6428571428571429,0.782608695652174,ADEM
+local,acute_myocardial_infarction,Validation,152,139,46,13,0.9144736842105264,0.7513513513513513,0.8249258160237388,Acute myocardial infarction
+local,eczema_vaccinatum,Validation,3,3,1,0,1.0,0.75,0.8571428571428571,Eczema vaccinatum
+local,erythema_multiforme,Validation,31,30,2,1,0.967741935483871,0.9375,0.9523809523809524,Erythema multiforme
+local,guillain_barre,Validation,16,12,4,4,0.75,0.75,0.75,Guillain–Barré syndrome
+local,kidney_disease,Validation,2585,1841,507,744,0.7121856866537718,0.7840715502555367,0.7464017839043179,Kidney disease
+local,myocarditis,Validation,150,134,8,16,0.8933333333333333,0.943661971830986,0.9178082191780822,Myocarditis
+proprietary,acute_heart_failure,Test,240,173,7,67,0.7208333333333333,0.9611111111111112,0.8238095238095238,Acute heart failure
+proprietary,acute_respiratory_distress_syndrome_ards,Test,11,7,1,4,0.6363636363636364,0.875,0.7368421052631579,Acute respiratory distress syndrome
+proprietary,anaphylaxis,Test,150,142,2,8,0.9466666666666668,0.9861111111111112,0.9659863945578232,Anaphylaxis
+proprietary,bell_s_palsy,Test,11,8,0,3,0.7272727272727273,1.0,0.8421052631578947,Bell's palsy
+proprietary,depressive_disorder,Test,313,249,10,64,0.7955271565495208,0.9613899613899614,0.8706293706293706,Depressive disorder
+proprietary,fever,Test,165,42,5,123,0.2545454545454545,0.8936170212765957,0.3962264150943396,Fever
+proprietary,gestational_diabetes,Test,26,25,0,1,0.9615384615384616,1.0,0.9803921568627452,Gestational diabetes
+proprietary,gout,Test,786,766,0,20,0.9745547073791349,1.0,0.9871134020618556,Gout
+proprietary,ischemic_stroke,Test,319,290,26,29,0.9090909090909092,0.9177215189873418,0.9133858267716536,Ischemic stroke
+proprietary,leukemia,Test,628,596,6,32,0.9490445859872612,0.9900332225913622,0.9691056910569106,Leukemia
+proprietary,pulmonary_embolism_pe,Test,66,51,5,15,0.7727272727272727,0.9107142857142856,0.8360655737704918,Pulmonary embolism
+proprietary,respiratory_tract_infection_acute,Test,1062,382,27,680,0.35969868173258,0.9339853300733496,0.5193745751189667,Respiratory tract infection (acute)
+proprietary,single_organ_cutaneous_vasculitis_socv,Test,27,9,1,18,0.3333333333333333,0.9,0.4864864864864865,Single organ cutaneous vasculitis
+proprietary,type_1_diabetes,Test,250,244,25,6,0.976,0.9070631970260224,0.9402697495183044,Type 1 diabetes
+local,acute_heart_failure,Test,240,183,26,57,0.7625,0.8755980861244019,0.8151447661469933,Acute heart failure
+local,acute_respiratory_distress_syndrome_ards,Test,11,9,0,2,0.8181818181818182,1.0,0.9,Acute respiratory distress syndrome
+local,anaphylaxis,Test,150,145,3,5,0.9666666666666668,0.9797297297297296,0.9731543624161074,Anaphylaxis
+local,bell_s_palsy,Test,11,9,4,2,0.8181818181818182,0.6923076923076923,0.75,Bell's palsy
+local,depressive_disorder,Test,313,250,38,63,0.7987220447284346,0.8680555555555556,0.831946755407654,Depressive disorder
+local,fever,Test,165,65,5,100,0.3939393939393939,0.9285714285714286,0.5531914893617021,Fever
+local,gestational_diabetes,Test,26,25,0,1,0.9615384615384616,1.0,0.9803921568627452,Gestational diabetes
+local,gout,Test,786,766,2,20,0.9745547073791349,0.9973958333333334,0.9858429858429858,Gout
+local,ischemic_stroke,Test,319,287,98,32,0.8996865203761756,0.7454545454545455,0.8153409090909091,Ischemic stroke
+local,leukemia,Test,628,568,7,60,0.9044585987261148,0.9878260869565216,0.9443059019118868,Leukemia
+local,pulmonary_embolism_pe,Test,66,50,23,16,0.7575757575757576,0.684931506849315,0.7194244604316546,Pulmonary embolism
+local,respiratory_tract_infection_acute,Test,1062,689,68,373,0.6487758945386064,0.9101717305151916,0.7575590984057174,Respiratory tract infection (acute)
+local,single_organ_cutaneous_vasculitis_socv,Test,27,12,2,15,0.4444444444444444,0.8571428571428571,0.5853658536585366,Single organ cutaneous vasculitis
+local,type_1_diabetes,Test,250,235,24,15,0.94,0.9073359073359072,0.9233791748526524,Type 1 diabetes

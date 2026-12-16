@@ -16,8 +16,8 @@ from experiments.updated_edfs_20261125.common import sha
 from experiments.appendix_review_20261214.update import inventory
 from experiments.required_only_sensitivity_20261215.run import NAMES, COLORS
 
-PAPER = ROOT/'manuscript/jamia_open_final_results_20261214'
-SOURCE = ROOT/'results/experiments/final_results_20261214'
+PAPER = ROOT/'manuscript/preprint_corrected_threshold_20261215'
+SOURCE = ROOT/'results/experiments/corrected_threshold_20261215'
 METRICS = ['recall', 'precision', 'f1']
 LABELS = ['Proprietary + CodeMapper', 'Local + CodeMapper', 'Gemini 3 Pro (Matthewman)']
 TITLES = ['Full CPRD corpus', 'Read-only corpus']

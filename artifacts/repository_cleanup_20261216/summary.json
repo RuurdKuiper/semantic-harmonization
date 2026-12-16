@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "bytes_removed": 18938362455,
+  "decimal_gb_removed": 18.94,
+  "gib_removed": 17.64,
+  "workspace_items_removed": 273,
+  "abandoned_git_packs_removed": 13,
+  "frozen_source_hashes_verified": 415,
+  "current_browser_assets_verified": 314,
+  "git_connectivity_check": "passed",
+  "git_head_changed_by_cleanup": false,
+  "manuscript_pdf_hashes_unchanged": true,
+  "preserved": [
+    "all source data and updated EDF/reference versions",
+    "all experiment predictions, checkpoints, API responses, logs and metrics",
+    "paid embedding indexes and pinned local model snapshots",
+    "Python environments and installed browser dependencies",
+    "current manuscript sources/PDFs and older manuscript generator dependencies",
+    "valid Git packs, branches, commits and recovery objects"
+  ],
+  "documentation": [
+    "README.md",
+    "REPOSITORY_GUIDE.md",
+    "manuscript/README.md"
+  ],
+  "browser_test_summary": [
+    "\u2139 tests 11",
+    "\u2139 pass 11",
+    "\u2139 fail 0",
+    "\u2139 skipped 0"
+  ]
+}

@@ -1,0 +1,504 @@
+\input{ranking_metrics_appendix.tex}
+\input{edf_fields_appendix.tex}
+\input{example_edf_appendix.tex}
+
+\clearpage
+\section*{Table A1. EDF evaluation: terminology sources}
+These six exports were used for the EDF analyses, including Phases 1 and 2. Counts are distinct preprocessed code--vocabulary pairs, rather than official terminology sizes or counts of billable codes. MedDRA is represented by MDR, Read version 2 by RCD2, and SNOMED CT US by SNOMEDCT\_US. Source identifiers are those recorded in the experiment configuration; they do not independently establish an official edition or release date. In particular, the ICPC edition cannot be confirmed from its 1993 source identifier, and the Read identifier denotes the local export. The SNOMED export is the US edition and the MedDRA identifier is 28.0. The two-column exports do not document separate language, hierarchy-level or active-status metadata. Phase 3 uses the September 2025 CPRD Aurum Medical Browser and its Read subset instead.
+\begin{center}\input{tables/vocabularies.tex}\end{center}
+
+\clearpage
+\section*{Revised study: stage results}
+These tables report the completed renewed validation analyses.
+
+\clearpage
+\subsection*{Table A2. Phase 1: selective-review metrics}
+All three reviewers use the same selected proprietary preliminary outputs and updated validation inputs. Local branch-compatible Qwen review is shown separately.
+\begin{center}
+\begin{tabular}{p{0.25\textwidth}ccc}
+\toprule
+EDF & GPT-6 Luna & GPT-6.1 Sol & Qwen3.5-9B (8-bit) \\
+\midrule
+ADEM & \shortstack[l]{R 100.0\%\\P 64.3\%\\F1 78.3\%} & \shortstack[l]{R 100.0\%\\P 64.3\%\\F1 78.3\%} & \shortstack[l]{R 88.9\%\\P 80.0\%\\F1 84.2\%} \\[3pt]
+Acute myocardial infarction & \shortstack[l]{R 95.4\%\\P 77.1\%\\F1 85.3\%} & \shortstack[l]{R 97.4\%\\P 75.5\%\\F1 85.1\%} & \shortstack[l]{R 95.4\%\\P 75.9\%\\F1 84.5\%} \\[3pt]
+Eczema vaccinatum & \shortstack[l]{R 100.0\%\\P 100.0\%\\F1 100.0\%} & \shortstack[l]{R 100.0\%\\P 100.0\%\\F1 100.0\%} & \shortstack[l]{R 100.0\%\\P 100.0\%\\F1 100.0\%} \\[3pt]
+Erythema multiforme & \shortstack[l]{R 96.8\%\\P 93.8\%\\F1 95.2\%} & \shortstack[l]{R 96.8\%\\P 90.9\%\\F1 93.8\%} & \shortstack[l]{R 96.8\%\\P 93.8\%\\F1 95.2\%} \\[3pt]
+Guillain–Barré syndrome & \shortstack[l]{R 81.2\%\\P 76.5\%\\F1 78.8\%} & \shortstack[l]{R 81.2\%\\P 81.2\%\\F1 81.2\%} & \shortstack[l]{R 81.2\%\\P 72.2\%\\F1 76.5\%} \\[3pt]
+Kidney disease & \shortstack[l]{R 57.5\%\\P 90.8\%\\F1 70.4\%} & \shortstack[l]{R 57.4\%\\P 90.5\%\\F1 70.3\%} & \shortstack[l]{R 57.0\%\\P 89.2\%\\F1 69.6\%} \\[3pt]
+Myocarditis & \shortstack[l]{R 88.0\%\\P 95.0\%\\F1 91.3\%} & \shortstack[l]{R 88.0\%\\P 96.4\%\\F1 92.0\%} & \shortstack[l]{R 87.3\%\\P 97.0\%\\F1 91.9\%} \\[3pt]
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+
+\section*{Table A3. Revised study: per-EDF confusion counts}
+FN includes available reference Narrow codes that were never classified. TN counts assessed negatives only.
+\subsection*{Preliminary decisions}
+\begin{longtable}{p{0.25\textwidth}p{0.27\textwidth}rrrr}
+\toprule
+EDF & Model / branch & TP & TN & FP & FN \\
+\midrule
+\endhead
+ADEM & Jev 1.14.0 & 9 & 244 & 10 & 0 \\
+ADEM & OpenAI Decisions & 8 & 249 & 5 & 1 \\
+ADEM & JPT-4B & 9 & 270 & 12 & 0 \\
+Acute myocardial infarction & Jev 1.14.0 & 144 & 893 & 58 & 8 \\
+Acute myocardial infarction & OpenAI Decisions & 143 & 902 & 49 & 9 \\
+Acute myocardial infarction & JPT-4B & 137 & 762 & 56 & 15 \\
+Eczema vaccinatum & Jev 1.14.0 & 3 & 322 & 0 & 0 \\
+Eczema vaccinatum & OpenAI Decisions & 3 & 322 & 0 & 0 \\
+Eczema vaccinatum & JPT-4B & 2 & 334 & 2 & 1 \\
+Erythema multiforme & Jev 1.14.0 & 29 & 193 & 1 & 2 \\
+Erythema multiforme & OpenAI Decisions & 30 & 192 & 2 & 1 \\
+Erythema multiforme & JPT-4B & 30 & 363 & 5 & 1 \\
+Guillain–Barré syndrome & Jev 1.14.0 & 13 & 546 & 5 & 3 \\
+Guillain–Barré syndrome & OpenAI Decisions & 13 & 548 & 3 & 3 \\
+Guillain–Barré syndrome & JPT-4B & 12 & 386 & 8 & 4 \\
+Kidney disease & Jev 1.14.0 & 1677 & 6026 & 270 & 908 \\
+Kidney disease & OpenAI Decisions & 1441 & 6155 & 141 & 1144 \\
+Kidney disease & JPT-4B & 1822 & 5661 & 531 & 763 \\
+Myocarditis & Jev 1.14.0 & 133 & 391 & 9 & 17 \\
+Myocarditis & OpenAI Decisions & 126 & 375 & 5 & 24 \\
+Myocarditis & JPT-4B & 133 & 905 & 10 & 17 \\
+\bottomrule
+\end{longtable}
+\subsection*{Reviewer comparisons}
+\begin{longtable}{p{0.25\textwidth}p{0.27\textwidth}rrrr}
+\toprule
+EDF & Model / branch & TP & TN & FP & FN \\
+\midrule
+\endhead
+ADEM & GPT-6 Luna & 9 & 249 & 5 & 0 \\
+ADEM & GPT-6.1 Sol & 9 & 249 & 5 & 0 \\
+ADEM & Qwen3.5-9B (8-bit) & 8 & 252 & 2 & 1 \\
+Acute myocardial infarction & GPT-6 Luna & 145 & 908 & 43 & 7 \\
+Acute myocardial infarction & GPT-6.1 Sol & 148 & 903 & 48 & 4 \\
+Acute myocardial infarction & Qwen3.5-9B (8-bit) & 145 & 905 & 46 & 7 \\
+Eczema vaccinatum & GPT-6 Luna & 3 & 322 & 0 & 0 \\
+Eczema vaccinatum & GPT-6.1 Sol & 3 & 322 & 0 & 0 \\
+Eczema vaccinatum & Qwen3.5-9B (8-bit) & 3 & 322 & 0 & 0 \\
+Erythema multiforme & GPT-6 Luna & 30 & 192 & 2 & 1 \\
+Erythema multiforme & GPT-6.1 Sol & 30 & 191 & 3 & 1 \\
+Erythema multiforme & Qwen3.5-9B (8-bit) & 30 & 192 & 2 & 1 \\
+Guillain–Barré syndrome & GPT-6 Luna & 13 & 547 & 4 & 3 \\
+Guillain–Barré syndrome & GPT-6.1 Sol & 13 & 548 & 3 & 3 \\
+Guillain–Barré syndrome & Qwen3.5-9B (8-bit) & 13 & 546 & 5 & 3 \\
+Kidney disease & GPT-6 Luna & 1487 & 6146 & 150 & 1098 \\
+Kidney disease & GPT-6.1 Sol & 1485 & 6140 & 156 & 1100 \\
+Kidney disease & Qwen3.5-9B (8-bit) & 1474 & 6117 & 179 & 1111 \\
+Myocarditis & GPT-6 Luna & 132 & 373 & 7 & 18 \\
+Myocarditis & GPT-6.1 Sol & 132 & 375 & 5 & 18 \\
+Myocarditis & Qwen3.5-9B (8-bit) & 131 & 376 & 4 & 19 \\
+\bottomrule
+\end{longtable}
+
+\subsection*{Local-pipeline reviews}
+\begin{longtable}{p{0.25\textwidth}p{0.27\textwidth}rrrr}
+\toprule
+EDF & Model / branch & TP & TN & FP & FN \\
+\midrule
+\endhead
+ADEM & Qwen3.5-9B (8-bit) & 9 & 277 & 5 & 0 \\
+Acute myocardial infarction & Qwen3.5-9B (8-bit) & 141 & 772 & 46 & 11 \\
+Eczema vaccinatum & Qwen3.5-9B (8-bit) & 2 & 335 & 1 & 1 \\
+Erythema multiforme & Qwen3.5-9B (8-bit) & 29 & 366 & 2 & 2 \\
+Guillain–Barré syndrome & Qwen3.5-9B (8-bit) & 12 & 389 & 5 & 4 \\
+Kidney disease & Qwen3.5-9B (8-bit) & 1828 & 5687 & 505 & 757 \\
+Myocarditis & Qwen3.5-9B (8-bit) & 132 & 905 & 10 & 18 \\
+\bottomrule
+\end{longtable}
+
+\subsection*{Final pipelines with and without parallel CodeMapper}
+\begin{longtable}{p{0.25\textwidth}p{0.31\textwidth}rrrr}
+\toprule
+EDF & Pipeline & TP & TN & FP & FN \\
+\midrule
+\endhead
+ADEM & Proprietary & 9 & 249 & 5 & 0 \\
+ADEM & Proprietary + CodeMapper & 9 & 257 & 5 & 0 \\
+Acute myocardial infarction & Proprietary & 148 & 903 & 48 & 4 \\
+Acute myocardial infarction & Proprietary + CodeMapper & 148 & 903 & 49 & 4 \\
+Eczema vaccinatum & Proprietary & 3 & 322 & 0 & 0 \\
+Eczema vaccinatum & Proprietary + CodeMapper & 3 & 474 & 0 & 0 \\
+Erythema multiforme & Proprietary & 30 & 191 & 3 & 1 \\
+Erythema multiforme & Proprietary + CodeMapper & 31 & 314 & 3 & 0 \\
+Guillain–Barré syndrome & Proprietary & 13 & 548 & 3 & 3 \\
+Guillain–Barré syndrome & Proprietary + CodeMapper & 13 & 573 & 3 & 3 \\
+Kidney disease & Proprietary & 1485 & 6140 & 156 & 1100 \\
+Kidney disease & Proprietary + CodeMapper & 1489 & 6245 & 153 & 1096 \\
+Myocarditis & Proprietary & 132 & 375 & 5 & 18 \\
+Myocarditis & Proprietary + CodeMapper & 134 & 392 & 5 & 16 \\
+ADEM & Local & 9 & 277 & 5 & 0 \\
+ADEM & Local + CodeMapper & 9 & 285 & 5 & 0 \\
+Acute myocardial infarction & Local & 141 & 772 & 46 & 11 \\
+Acute myocardial infarction & Local + CodeMapper & 139 & 773 & 46 & 13 \\
+Eczema vaccinatum & Local & 2 & 335 & 1 & 1 \\
+Eczema vaccinatum & Local + CodeMapper & 3 & 479 & 1 & 0 \\
+Erythema multiforme & Local & 29 & 366 & 2 & 2 \\
+Erythema multiforme & Local + CodeMapper & 30 & 455 & 2 & 1 \\
+Guillain–Barré syndrome & Local & 12 & 389 & 5 & 4 \\
+Guillain–Barré syndrome & Local + CodeMapper & 12 & 416 & 4 & 4 \\
+Kidney disease & Local & 1828 & 5687 & 505 & 757 \\
+Kidney disease & Local + CodeMapper & 1841 & 5785 & 507 & 744 \\
+Myocarditis & Local & 132 & 905 & 10 & 18 \\
+Myocarditis & Local + CodeMapper & 134 & 923 & 8 & 16 \\
+\bottomrule
+\end{longtable}
+
+\section*{Table A4. Phase 1: preliminary-model results}
+All results use current EDFs, references and pinned model revisions; rankings are selected within each branch.
+\begin{center}
+\begin{tabular}{p{0.25\textwidth}ccc}
+\toprule
+EDF & Jev 1.14.0 & OpenAI Decisions & JPT-4B \\
+\midrule
+ADEM & \shortstack[l]{R 100.0\%\\P 47.4\%\\F1 64.3\%} & \shortstack[l]{R 88.9\%\\P 61.5\%\\F1 72.7\%} & \shortstack[l]{R 100.0\%\\P 42.9\%\\F1 60.0\%} \\[3pt]
+Acute myocardial infarction & \shortstack[l]{R 94.7\%\\P 71.3\%\\F1 81.4\%} & \shortstack[l]{R 94.1\%\\P 74.5\%\\F1 83.1\%} & \shortstack[l]{R 90.1\%\\P 71.0\%\\F1 79.4\%} \\[3pt]
+Eczema vaccinatum & \shortstack[l]{R 100.0\%\\P 100.0\%\\F1 100.0\%} & \shortstack[l]{R 100.0\%\\P 100.0\%\\F1 100.0\%} & \shortstack[l]{R 66.7\%\\P 50.0\%\\F1 57.1\%} \\[3pt]
+Erythema multiforme & \shortstack[l]{R 93.5\%\\P 96.7\%\\F1 95.1\%} & \shortstack[l]{R 96.8\%\\P 93.8\%\\F1 95.2\%} & \shortstack[l]{R 96.8\%\\P 85.7\%\\F1 90.9\%} \\[3pt]
+Guillain–Barré syndrome & \shortstack[l]{R 81.2\%\\P 72.2\%\\F1 76.5\%} & \shortstack[l]{R 81.2\%\\P 81.2\%\\F1 81.2\%} & \shortstack[l]{R 75.0\%\\P 60.0\%\\F1 66.7\%} \\[3pt]
+Kidney disease & \shortstack[l]{R 64.9\%\\P 86.1\%\\F1 74.0\%} & \shortstack[l]{R 55.7\%\\P 91.1\%\\F1 69.2\%} & \shortstack[l]{R 70.5\%\\P 77.4\%\\F1 73.8\%} \\[3pt]
+Myocarditis & \shortstack[l]{R 88.7\%\\P 93.7\%\\F1 91.1\%} & \shortstack[l]{R 84.0\%\\P 96.2\%\\F1 89.7\%} & \shortstack[l]{R 88.7\%\\P 93.0\%\\F1 90.8\%} \\[3pt]
+\bottomrule
+\end{tabular}
+\end{center}
+\clearpage
+
+\section*{Table A5. Retrospective test results across fourteen EDFs}
+Both branches include parallel CodeMapper retrieval. R, P and F1 are percentages; each row is one EDF and stage.
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{longtable}{llp{0.25\textwidth}rrrrrr}
+\toprule Branch & Stage & EDF & TP & FP & FN & R & P & F1 \\ \midrule\endhead
+Proprietary & Classified & acute heart failure & 160 & 4 & 80 & 66.7 & 97.6 & 79.2 \\
+Proprietary & Reviewed & acute heart failure & 173 & 7 & 67 & 72.1 & 96.1 & 82.4 \\
+Proprietary & Classified & acute respiratory distress syndrome ards & 6 & 0 & 5 & 54.5 & 100.0 & 70.6 \\
+Proprietary & Reviewed & acute respiratory distress syndrome ards & 7 & 1 & 4 & 63.6 & 87.5 & 73.7 \\
+Proprietary & Classified & anaphylaxis & 143 & 2 & 7 & 95.3 & 98.6 & 96.9 \\
+Proprietary & Reviewed & anaphylaxis & 142 & 2 & 8 & 94.7 & 98.6 & 96.6 \\
+Proprietary & Classified & bell s palsy & 7 & 0 & 4 & 63.6 & 100.0 & 77.8 \\
+Proprietary & Reviewed & bell s palsy & 8 & 0 & 3 & 72.7 & 100.0 & 84.2 \\
+Proprietary & Classified & depressive disorder & 238 & 9 & 75 & 76.0 & 96.4 & 85.0 \\
+Proprietary & Reviewed & depressive disorder & 249 & 10 & 64 & 79.6 & 96.1 & 87.1 \\
+Proprietary & Classified & fever & 29 & 2 & 136 & 17.6 & 93.5 & 29.6 \\
+Proprietary & Reviewed & fever & 42 & 5 & 123 & 25.5 & 89.4 & 39.6 \\
+Proprietary & Classified & gestational diabetes & 25 & 0 & 1 & 96.2 & 100.0 & 98.0 \\
+Proprietary & Reviewed & gestational diabetes & 25 & 0 & 1 & 96.2 & 100.0 & 98.0 \\
+Proprietary & Classified & gout & 764 & 0 & 22 & 97.2 & 100.0 & 98.6 \\
+Proprietary & Reviewed & gout & 766 & 0 & 20 & 97.5 & 100.0 & 98.7 \\
+Proprietary & Classified & ischemic stroke & 251 & 20 & 68 & 78.7 & 92.6 & 85.1 \\
+Proprietary & Reviewed & ischemic stroke & 290 & 26 & 29 & 90.9 & 91.8 & 91.3 \\
+Proprietary & Classified & leukemia & 568 & 2 & 60 & 90.4 & 99.6 & 94.8 \\
+Proprietary & Reviewed & leukemia & 596 & 6 & 32 & 94.9 & 99.0 & 96.9 \\
+Proprietary & Classified & pulmonary embolism pe & 49 & 6 & 17 & 74.2 & 89.1 & 81.0 \\
+Proprietary & Reviewed & pulmonary embolism pe & 51 & 5 & 15 & 77.3 & 91.1 & 83.6 \\
+Proprietary & Classified & respiratory tract infection acute & 377 & 25 & 685 & 35.5 & 93.8 & 51.5 \\
+Proprietary & Reviewed & respiratory tract infection acute & 382 & 27 & 680 & 36.0 & 93.4 & 51.9 \\
+Proprietary & Classified & single organ cutaneous vasculitis socv & 13 & 1 & 14 & 48.1 & 92.9 & 63.4 \\
+Proprietary & Reviewed & single organ cutaneous vasculitis socv & 9 & 1 & 18 & 33.3 & 90.0 & 48.6 \\
+Proprietary & Classified & type 1 diabetes & 243 & 24 & 7 & 97.2 & 91.0 & 94.0 \\
+Proprietary & Reviewed & type 1 diabetes & 244 & 25 & 6 & 97.6 & 90.7 & 94.0 \\
+Local & Classified & acute heart failure & 159 & 51 & 81 & 66.2 & 75.7 & 70.7 \\
+Local & Reviewed & acute heart failure & 183 & 26 & 57 & 76.2 & 87.6 & 81.5 \\
+Local & Classified & acute respiratory distress syndrome ards & 11 & 2 & 0 & 100.0 & 84.6 & 91.7 \\
+Local & Reviewed & acute respiratory distress syndrome ards & 9 & 0 & 2 & 81.8 & 100.0 & 90.0 \\
+Local & Classified & anaphylaxis & 145 & 7 & 5 & 96.7 & 95.4 & 96.0 \\
+Local & Reviewed & anaphylaxis & 145 & 3 & 5 & 96.7 & 98.0 & 97.3 \\
+Local & Classified & bell s palsy & 9 & 2 & 2 & 81.8 & 81.8 & 81.8 \\
+Local & Reviewed & bell s palsy & 9 & 4 & 2 & 81.8 & 69.2 & 75.0 \\
+Local & Classified & depressive disorder & 212 & 37 & 101 & 67.7 & 85.1 & 75.4 \\
+Local & Reviewed & depressive disorder & 250 & 38 & 63 & 79.9 & 86.8 & 83.2 \\
+Local & Classified & fever & 51 & 11 & 114 & 30.9 & 82.3 & 44.9 \\
+Local & Reviewed & fever & 65 & 5 & 100 & 39.4 & 92.9 & 55.3 \\
+Local & Classified & gestational diabetes & 25 & 0 & 1 & 96.2 & 100.0 & 98.0 \\
+Local & Reviewed & gestational diabetes & 25 & 0 & 1 & 96.2 & 100.0 & 98.0 \\
+Local & Classified & gout & 770 & 3 & 16 & 98.0 & 99.6 & 98.8 \\
+Local & Reviewed & gout & 766 & 2 & 20 & 97.5 & 99.7 & 98.6 \\
+Local & Classified & ischemic stroke & 273 & 134 & 46 & 85.6 & 67.1 & 75.2 \\
+Local & Reviewed & ischemic stroke & 287 & 98 & 32 & 90.0 & 74.5 & 81.5 \\
+Local & Classified & leukemia & 557 & 8 & 71 & 88.7 & 98.6 & 93.4 \\
+Local & Reviewed & leukemia & 568 & 7 & 60 & 90.4 & 98.8 & 94.4 \\
+Local & Classified & pulmonary embolism pe & 38 & 18 & 28 & 57.6 & 67.9 & 62.3 \\
+Local & Reviewed & pulmonary embolism pe & 50 & 23 & 16 & 75.8 & 68.5 & 71.9 \\
+Local & Classified & respiratory tract infection acute & 662 & 94 & 400 & 62.3 & 87.6 & 72.8 \\
+Local & Reviewed & respiratory tract infection acute & 689 & 68 & 373 & 64.9 & 91.0 & 75.8 \\
+Local & Classified & single organ cutaneous vasculitis socv & 11 & 2 & 16 & 40.7 & 84.6 & 55.0 \\
+Local & Reviewed & single organ cutaneous vasculitis socv & 12 & 2 & 15 & 44.4 & 85.7 & 58.5 \\
+Local & Classified & type 1 diabetes & 247 & 25 & 3 & 98.8 & 90.8 & 94.6 \\
+Local & Reviewed & type 1 diabetes & 235 & 24 & 15 & 94.0 & 90.7 & 92.3 \\
+\bottomrule\end{longtable}\endgroup
+\clearpage
+\section*{Table A6. Published primary RAG outputs: original grades and harmonized rescoring}
+R and P are mean required-code recall and acceptable-code precision. These code-level percentages use the same fixed references as our pipelines. Original and rescored list scores assign 1 to correct, 0.5 to partially correct, and 0 to incorrect. Original grades were assigned by the published LLM judge; rescored list grades use format-normalized identifier sets and the fixed references. They are distinct evaluations. Each row contains seven phenotypes with three runs each; all 21 runs are retained, including empty submissions.
+\begin{center}
+\begin{tabular}{p{0.25\textwidth}lrrrr}
+\toprule
+Model & Corpus & R (\%) & P (\%) & Original list (\%) & Rescored list (\%) \\
+\midrule
+Gemini 3 Pro & full & 87.2 & 96.8 & 42.9 & 42.9 \\
+Gemini 3 Pro & read & 98.8 & 99.3 & 81.0 & 81.0 \\
+Gemini 3 Flash & full & 71.8 & 90.9 & 19.0 & 19.0 \\
+Gemini 3 Flash & read & 96.3 & 87.7 & 69.0 & 66.7 \\
+GPT-5.2 & full & 72.6 & 95.5 & 14.3 & 14.3 \\
+GPT-5.2 & read & 84.4 & 98.0 & 28.6 & 28.6 \\
+Claude Sonnet 4.6 & full & 87.7 & 90.3 & 35.7 & 31.0 \\
+Claude Sonnet 4.6 & read & 99.8 & 87.3 & 59.5 & 59.5 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\section*{Table A7. Reference harmonization for the published-output comparison}
+Differences compare archived evaluation targets with the fixed, corpus-scoped reference files. Counts are distinct identifiers across the four models and three runs. Added and removed refer to the reference membership; relabeled refers to required versus optional status. Unavailable identifiers occur in an archived target but outside the tested browser subset. All systems are rescored against the fixed reference; an added optional entry is accepted but creates no additional recall requirement.
+\begin{longtable}{p{0.30\textwidth}lrrrr}
+\toprule
+Phenotype & Corpus & Added & Removed & Relabeled & Unavailable \\
+\midrule
+\endhead
+atopic eczema & full & 0 & 0 & 0 & 0 \\
+atopic eczema & read & 0 & 0 & 0 & 0 \\
+vascular dementia & full & 1 & 0 & 1 & 0 \\
+vascular dementia & read & 0 & 0 & 0 & 0 \\
+eosinophilic esophagitis & full & 0 & 0 & 0 & 0 \\
+eosinophilic esophagitis & read & 0 & 0 & 0 & 0 \\
+psoriasis & full & 0 & 1 & 0 & 1 \\
+psoriasis & read & 0 & 0 & 0 & 0 \\
+hidradenitis suppurativa & full & 0 & 0 & 0 & 0 \\
+hidradenitis suppurativa & read & 0 & 0 & 0 & 0 \\
+myocardial infarction & full & 0 & 0 & 0 & 0 \\
+myocardial infarction & read & 0 & 0 & 0 & 0 \\
+wrist fracture & full & 2 & 0 & 0 & 0 \\
+wrist fracture & read & 2 & 0 & 0 & 0 \\
+\bottomrule
+\end{longtable}
+
+\clearpage
+\section*{Table A8. Individual published run scores}
+Each cell lists percentages for runs 1, 2, and 3 in that order. R is required-code recall; P is acceptable-code precision. Appendix Figures A5--A7 show phenotype-level means across runs after accepting verified formatting variants; Figure~\ref{fig:study-published_benchmark} averages these values across phenotypes. Unresolved submitted identifiers remain in the precision denominator. Empty submissions have R and P of zero. Variation includes differences in code selection, unresolved identifier representation, and empty responses.
+\begingroup
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{p{0.18\textwidth}lp{0.22\textwidth}rr}
+\toprule
+Model & Corpus & Phenotype & R: runs 1 / 2 / 3 (\%) & P: runs 1 / 2 / 3 (\%) \\
+\midrule
+\endhead
+Gemini 3 Pro & full & atopic eczema & 96.4 / 83.9 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & full & atopic eczema & 98.2 / 92.9 / 98.2 & 100.0 / 100.0 / 100.0 \\
+GPT-5.2 & full & atopic eczema & 98.2 / 91.1 / 96.4 & 98.3 / 100.0 / 98.2 \\
+Claude Sonnet 4.6 & full & atopic eczema & 100.0 / 100.0 / 100.0 & 94.7 / 98.4 / 88.9 \\
+Gemini 3 Pro & full & vascular dementia & 98.4 / 100.0 / 100.0 & 98.6 / 100.0 / 100.0 \\
+Gemini 3 Flash & full & vascular dementia & 95.2 / 95.2 / 19.0 & 100.0 / 100.0 / 22.8 \\
+GPT-5.2 & full & vascular dementia & 93.7 / 87.3 / 92.1 & 98.4 / 100.0 / 98.4 \\
+Claude Sonnet 4.6 & full & vascular dementia & 96.8 / 98.4 / 100.0 & 94.6 / 95.9 / 98.6 \\
+Gemini 3 Pro & full & eosinophilic esophagitis & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & full & eosinophilic esophagitis & 0.0 / 100.0 / 100.0 & 0.0 / 100.0 / 100.0 \\
+GPT-5.2 & full & eosinophilic esophagitis & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Claude Sonnet 4.6 & full & eosinophilic esophagitis & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Pro & full & psoriasis & 97.4 / 97.4 / 97.4 & 98.8 / 92.0 / 91.2 \\
+Gemini 3 Flash & full & psoriasis & 76.3 / 97.4 / 93.4 & 92.9 / 98.9 / 98.8 \\
+GPT-5.2 & full & psoriasis & 55.3 / 78.9 / 64.5 & 98.0 / 95.5 / 91.0 \\
+Claude Sonnet 4.6 & full & psoriasis & 97.4 / 100.0 / 96.1 & 92.0 / 87.7 / 92.9 \\
+Gemini 3 Pro & full & hidradenitis suppurativa & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & full & hidradenitis suppurativa & 100.0 / 87.5 / 100.0 & 100.0 / 100.0 / 100.0 \\
+GPT-5.2 & full & hidradenitis suppurativa & 87.5 / 87.5 / 87.5 & 100.0 / 100.0 / 100.0 \\
+Claude Sonnet 4.6 & full & hidradenitis suppurativa & 87.5 / 100.0 / 75.0 & 76.5 / 100.0 / 75.0 \\
+Gemini 3 Pro & full & myocardial infarction & 53.0 / 85.6 / 77.3 & 97.8 / 98.0 / 96.2 \\
+Gemini 3 Flash & full & myocardial infarction & 34.1 / 89.4 / 31.1 & 98.2 / 100.0 / 100.0 \\
+GPT-5.2 & full & myocardial infarction & 26.5 / 50.0 / 29.5 & 86.5 / 76.3 / 76.8 \\
+Claude Sonnet 4.6 & full & myocardial infarction & 71.2 / 81.8 / 92.4 & 89.9 / 96.4 / 92.7 \\
+Gemini 3 Pro & full & wrist fracture & 39.7 / 47.2 / 57.5 & 61.6 / 99.1 / 100.0 \\
+Gemini 3 Flash & full & wrist fracture & 26.6 / 24.8 / 48.1 & 100.0 / 98.3 / 100.0 \\
+GPT-5.2 & full & wrist fracture & 29.9 / 35.5 / 32.2 & 94.1 / 94.0 / 100.0 \\
+Claude Sonnet 4.6 & full & wrist fracture & 41.1 / 43.9 / 60.7 & 65.6 / 70.3 / 86.2 \\
+Gemini 3 Pro & read & atopic eczema & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & read & atopic eczema & 100.0 / 100.0 / 100.0 & 95.0 / 90.0 / 100.0 \\
+GPT-5.2 & read & atopic eczema & 90.0 / 90.0 / 90.0 & 100.0 / 100.0 / 100.0 \\
+Claude Sonnet 4.6 & read & atopic eczema & 100.0 / 100.0 / 100.0 & 95.7 / 88.9 / 100.0 \\
+Gemini 3 Pro & read & vascular dementia & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & read & vascular dementia & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 82.6 \\
+GPT-5.2 & read & vascular dementia & 93.8 / 93.8 / 87.5 & 100.0 / 100.0 / 100.0 \\
+Claude Sonnet 4.6 & read & vascular dementia & 100.0 / 100.0 / 100.0 & 94.7 / 94.7 / 94.7 \\
+Gemini 3 Pro & read & eosinophilic esophagitis & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & read & eosinophilic esophagitis & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+GPT-5.2 & read & eosinophilic esophagitis & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Claude Sonnet 4.6 & read & eosinophilic esophagitis & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Pro & read & psoriasis & 100.0 / 100.0 / 100.0 & 100.0 / 96.3 / 100.0 \\
+Gemini 3 Flash & read & psoriasis & 100.0 / 100.0 / 100.0 & 100.0 / 97.1 / 100.0 \\
+GPT-5.2 & read & psoriasis & 96.0 / 92.0 / 84.0 & 100.0 / 100.0 / 81.5 \\
+Claude Sonnet 4.6 & read & psoriasis & 100.0 / 100.0 / 100.0 & 91.7 / 94.3 / 91.7 \\
+Gemini 3 Pro & read & hidradenitis suppurativa & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & read & hidradenitis suppurativa & 100.0 / 100.0 / 100.0 & 14.3 / 50.0 / 16.7 \\
+GPT-5.2 & read & hidradenitis suppurativa & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 100.0 \\
+Claude Sonnet 4.6 & read & hidradenitis suppurativa & 100.0 / 100.0 / 100.0 & 66.7 / 18.2 / 50.0 \\
+Gemini 3 Pro & read & myocardial infarction & 100.0 / 100.0 / 100.0 & 100.0 / 88.4 / 100.0 \\
+Gemini 3 Flash & read & myocardial infarction & 100.0 / 100.0 / 100.0 & 100.0 / 100.0 / 96.2 \\
+GPT-5.2 & read & myocardial infarction & 80.0 / 96.7 / 86.7 & 94.9 / 90.0 / 96.2 \\
+Claude Sonnet 4.6 & read & myocardial infarction & 100.0 / 100.0 / 100.0 & 96.8 / 100.0 / 100.0 \\
+Gemini 3 Pro & read & wrist fracture & 89.2 / 90.1 / 96.4 & 100.0 / 100.0 / 100.0 \\
+Gemini 3 Flash & read & wrist fracture & 63.1 / 82.0 / 77.5 & 100.0 / 100.0 / 100.0 \\
+GPT-5.2 & read & wrist fracture & 32.4 / 29.7 / 30.6 & 95.0 / 100.0 / 100.0 \\
+Claude Sonnet 4.6 & read & wrist fracture & 98.2 / 100.0 / 97.3 & 70.5 / 89.7 / 95.1 \\
+\bottomrule
+\end{longtable}
+\endgroup
+
+\clearpage
+\section*{Table A9. Sensitivity to identifier formatting}
+Each row averages the same 21 published submissions. Strict scoring requires literal browser identifiers. Normalized scoring additionally accepts missing ESCT carets and Read trailing-dot padding when the alias identifies one browser entry in scope. Alias rules are based on the browser, independently of reference labels; case and code spelling are preserved. Native SNOMED identifiers are outside these formatting rules. Changed runs contain at least one normalized identifier. All original submissions and both scoring versions are retained.
+
+For example, restoring ESCT carets changes the second Gemini 3 Flash full-corpus eosinophilic oesophagitis submission from 33.3\% to 100\% required-code recall. Its three primary recall scores after normalisation are 0\%, 100\% and 100\%; the first submission is empty. These are verified formatting variants also accepted by the original evaluator in inspected cases. Native SNOMED identifiers were not translated because one concept identifier can correspond to multiple browser entries, changing the evaluation unit. An unresolved submitted identifier may therefore represent an alternative terminology identifier rather than a clinically incorrect concept. Reference changes, individual run scores and the aggregate formatting sensitivity are documented separately in Tables A7, A8 and A9.
+\begin{center}
+\begin{tabular}{p{0.22\textwidth}lrrrrr}
+\toprule
+Model & Corpus & Strict R & Norm. R & Strict P & Norm. P & Changed runs \\
+\midrule
+Gemini 3 Pro & full & 86.9 & 87.2 & 96.1 & 96.8 & 2 \\
+Gemini 3 Pro & read & 91.3 & 98.8 & 92.2 & 99.3 & 4 \\
+Gemini 3 Flash & full & 65.0 & 71.8 & 83.4 & 90.9 & 2 \\
+Gemini 3 Flash & read & 96.3 & 96.3 & 87.7 & 87.7 & 0 \\
+GPT-5.2 & full & 69.4 & 72.6 & 92.3 & 95.5 & 1 \\
+GPT-5.2 & read & 84.4 & 84.4 & 98.0 & 98.0 & 0 \\
+Claude Sonnet 4.6 & full & 87.7 & 87.7 & 90.3 & 90.3 & 0 \\
+Claude Sonnet 4.6 & read & 99.8 & 99.8 & 87.3 & 87.3 & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+R and P are percentages. Their definitions and empty-submission convention are identical across both scoring versions.
+
+\clearpage
+\section*{Table A10. Controlled embedding comparison by validation EDF}
+All conditions use OpenAI Decisions and GPT-6.1 Sol. AP is average precision; R/P/F1 are post-review percentages.
+\begin{center}
+\begin{tabular}{p{0.25\textwidth}p{0.15\textwidth}p{0.15\textwidth}p{0.15\textwidth}p{0.15\textwidth}}
+\toprule
+EDF & MiniLM 50:50 & MiniLM 30:70 & OpenAI 50:50 & OpenAI 45:55 \\
+\midrule
+ADEM & \shortstack[l]{AP 0.892\\R 100.0\%\\P 64.3\%\\F1 78.3\%} & \shortstack[l]{AP 0.892\\R 100.0\%\\P 64.3\%\\F1 78.3\%} & \shortstack[l]{AP 0.894\\R 100.0\%\\P 64.3\%\\F1 78.3\%} & \shortstack[l]{AP 0.898\\R 100.0\%\\P 64.3\%\\F1 78.3\%} \\[4pt]
+Acute myocardial infarction & \shortstack[l]{AP 0.698\\R 96.7\%\\P 76.6\%\\F1 85.5\%} & \shortstack[l]{AP 0.671\\R 97.4\%\\P 75.5\%\\F1 85.1\%} & \shortstack[l]{AP 0.718\\R 97.4\%\\P 75.5\%\\F1 85.1\%} & \shortstack[l]{AP 0.717\\R 97.4\%\\P 75.5\%\\F1 85.1\%} \\[4pt]
+Eczema vaccinatum & \shortstack[l]{AP 0.671\\R 66.7\%\\P 100.0\%\\F1 80.0\%} & \shortstack[l]{AP 0.669\\R 66.7\%\\P 100.0\%\\F1 80.0\%} & \shortstack[l]{AP 0.672\\R 100.0\%\\P 100.0\%\\F1 100.0\%} & \shortstack[l]{AP 0.672\\R 100.0\%\\P 100.0\%\\F1 100.0\%} \\[4pt]
+Erythema multiforme & \shortstack[l]{AP 0.812\\R 96.8\%\\P 90.9\%\\F1 93.8\%} & \shortstack[l]{AP 0.802\\R 96.8\%\\P 90.9\%\\F1 93.8\%} & \shortstack[l]{AP 0.788\\R 96.8\%\\P 90.9\%\\F1 93.8\%} & \shortstack[l]{AP 0.787\\R 96.8\%\\P 90.9\%\\F1 93.8\%} \\[4pt]
+Guillain–Barré syndrome & \shortstack[l]{AP 0.305\\R 62.5\%\\P 76.9\%\\F1 69.0\%} & \shortstack[l]{AP 0.317\\R 81.2\%\\P 81.2\%\\F1 81.2\%} & \shortstack[l]{AP 0.383\\R 81.2\%\\P 81.2\%\\F1 81.2\%} & \shortstack[l]{AP 0.388\\R 81.2\%\\P 81.2\%\\F1 81.2\%} \\[4pt]
+Kidney disease & \shortstack[l]{AP 0.419\\R 58.0\%\\P 91.2\%\\F1 70.9\%} & \shortstack[l]{AP 0.473\\R 59.8\%\\P 91.4\%\\F1 72.3\%} & \shortstack[l]{AP 0.391\\R 56.2\%\\P 90.4\%\\F1 69.3\%} & \shortstack[l]{AP 0.402\\R 57.4\%\\P 90.5\%\\F1 70.3\%} \\[4pt]
+Myocarditis & \shortstack[l]{AP 0.668\\R 87.3\%\\P 96.3\%\\F1 91.6\%} & \shortstack[l]{AP 0.669\\R 88.7\%\\P 96.4\%\\F1 92.4\%} & \shortstack[l]{AP 0.639\\R 87.3\%\\P 96.3\%\\F1 91.6\%} & \shortstack[l]{AP 0.637\\R 88.0\%\\P 96.4\%\\F1 92.0\%} \\[4pt]
+\bottomrule
+\end{tabular}
+\end{center}
+\clearpage
+\section*{Table A11. Controlled embedding comparison: confusion counts}
+\begingroup\small\setlength{\tabcolsep}{3pt}
+\begin{longtable}{p{0.23\textwidth}p{0.18\textwidth}lrrrrrr}
+\toprule
+EDF & Embeddings & Stage & TP & TN & FP & FN & N & Reviewed \\
+\midrule
+\endhead
+ADEM & MiniLM 50:50 & decision & 8 & 240 & 5 & 1 & 254 & 0 \\
+ADEM & MiniLM 50:50 & review & 9 & 240 & 5 & 0 & 254 & 10 \\
+Acute myocardial infarction & MiniLM 50:50 & decision & 142 & 317 & 47 & 10 & 514 & 0 \\
+Acute myocardial infarction & MiniLM 50:50 & review & 147 & 319 & 45 & 5 & 514 & 67 \\
+Eczema vaccinatum & MiniLM 50:50 & decision & 2 & 191 & 0 & 1 & 193 & 0 \\
+Eczema vaccinatum & MiniLM 50:50 & review & 2 & 191 & 0 & 1 & 193 & 0 \\
+Erythema multiforme & MiniLM 50:50 & decision & 30 & 232 & 2 & 1 & 264 & 0 \\
+Erythema multiforme & MiniLM 50:50 & review & 30 & 231 & 3 & 1 & 264 & 7 \\
+Guillain–Barré syndrome & MiniLM 50:50 & decision & 10 & 254 & 3 & 6 & 267 & 0 \\
+Guillain–Barré syndrome & MiniLM 50:50 & review & 10 & 254 & 3 & 6 & 267 & 2 \\
+Kidney disease & MiniLM 50:50 & decision & 1457 & 6125 & 134 & 1128 & 8401 & 0 \\
+Kidney disease & MiniLM 50:50 & review & 1500 & 6115 & 144 & 1085 & 8401 & 300 \\
+Myocarditis & MiniLM 50:50 & decision & 126 & 261 & 4 & 24 & 400 & 0 \\
+Myocarditis & MiniLM 50:50 & review & 131 & 260 & 5 & 19 & 400 & 41 \\
+ADEM & MiniLM 30:70 & decision & 8 & 231 & 5 & 1 & 245 & 0 \\
+ADEM & MiniLM 30:70 & review & 9 & 231 & 5 & 0 & 245 & 12 \\
+Acute myocardial infarction & MiniLM 30:70 & decision & 143 & 770 & 48 & 9 & 970 & 0 \\
+Acute myocardial infarction & MiniLM 30:70 & review & 148 & 770 & 48 & 4 & 970 & 80 \\
+Eczema vaccinatum & MiniLM 30:70 & decision & 2 & 188 & 0 & 1 & 190 & 0 \\
+Eczema vaccinatum & MiniLM 30:70 & review & 2 & 188 & 0 & 1 & 190 & 0 \\
+Erythema multiforme & MiniLM 30:70 & decision & 30 & 248 & 2 & 1 & 280 & 0 \\
+Erythema multiforme & MiniLM 30:70 & review & 30 & 247 & 3 & 1 & 280 & 7 \\
+Guillain–Barré syndrome & MiniLM 30:70 & decision & 13 & 619 & 3 & 3 & 636 & 0 \\
+Guillain–Barré syndrome & MiniLM 30:70 & review & 13 & 619 & 3 & 3 & 636 & 2 \\
+Kidney disease & MiniLM 30:70 & decision & 1507 & 6056 & 136 & 1078 & 8457 & 0 \\
+Kidney disease & MiniLM 30:70 & review & 1547 & 6046 & 146 & 1038 & 8457 & 300 \\
+Myocarditis & MiniLM 30:70 & decision & 128 & 275 & 4 & 22 & 418 & 0 \\
+Myocarditis & MiniLM 30:70 & review & 133 & 274 & 5 & 17 & 418 & 42 \\
+ADEM & OpenAI 50:50 & decision & 8 & 237 & 5 & 1 & 251 & 0 \\
+ADEM & OpenAI 50:50 & review & 9 & 237 & 5 & 0 & 251 & 10 \\
+Acute myocardial infarction & OpenAI 50:50 & decision & 143 & 618 & 49 & 9 & 818 & 0 \\
+Acute myocardial infarction & OpenAI 50:50 & review & 148 & 619 & 48 & 4 & 818 & 84 \\
+Eczema vaccinatum & OpenAI 50:50 & decision & 3 & 343 & 0 & 0 & 346 & 0 \\
+Eczema vaccinatum & OpenAI 50:50 & review & 3 & 343 & 0 & 0 & 346 & 1 \\
+Erythema multiforme & OpenAI 50:50 & decision & 30 & 192 & 2 & 1 & 224 & 0 \\
+Erythema multiforme & OpenAI 50:50 & review & 30 & 191 & 3 & 1 & 224 & 7 \\
+Guillain–Barré syndrome & OpenAI 50:50 & decision & 13 & 588 & 3 & 3 & 605 & 0 \\
+Guillain–Barré syndrome & OpenAI 50:50 & review & 13 & 588 & 3 & 3 & 605 & 5 \\
+Kidney disease & OpenAI 50:50 & decision & 1409 & 6249 & 140 & 1176 & 8397 & 0 \\
+Kidney disease & OpenAI 50:50 & review & 1453 & 6234 & 155 & 1132 & 8397 & 300 \\
+Myocarditis & OpenAI 50:50 & decision & 126 & 304 & 4 & 24 & 443 & 0 \\
+Myocarditis & OpenAI 50:50 & review & 131 & 303 & 5 & 19 & 443 & 43 \\
+ADEM & OpenAI 45:55 & decision & 8 & 249 & 5 & 1 & 263 & 0 \\
+ADEM & OpenAI 45:55 & review & 9 & 249 & 5 & 0 & 263 & 10 \\
+Acute myocardial infarction & OpenAI 45:55 & decision & 143 & 902 & 49 & 9 & 1102 & 0 \\
+Acute myocardial infarction & OpenAI 45:55 & review & 148 & 903 & 48 & 4 & 1102 & 91 \\
+Eczema vaccinatum & OpenAI 45:55 & decision & 3 & 322 & 0 & 0 & 325 & 0 \\
+Eczema vaccinatum & OpenAI 45:55 & review & 3 & 322 & 0 & 0 & 325 & 1 \\
+Erythema multiforme & OpenAI 45:55 & decision & 30 & 192 & 2 & 1 & 224 & 0 \\
+Erythema multiforme & OpenAI 45:55 & review & 30 & 191 & 3 & 1 & 224 & 7 \\
+Guillain–Barré syndrome & OpenAI 45:55 & decision & 13 & 548 & 3 & 3 & 565 & 0 \\
+Guillain–Barré syndrome & OpenAI 45:55 & review & 13 & 548 & 3 & 3 & 565 & 5 \\
+Kidney disease & OpenAI 45:55 & decision & 1441 & 6155 & 141 & 1144 & 8358 & 0 \\
+Kidney disease & OpenAI 45:55 & review & 1485 & 6140 & 156 & 1100 & 8358 & 300 \\
+Myocarditis & OpenAI 45:55 & decision & 126 & 375 & 5 & 24 & 516 & 0 \\
+Myocarditis & OpenAI 45:55 & review & 132 & 375 & 5 & 18 & 516 & 45 \\
+\bottomrule
+\end{longtable}
+\endgroup
+\clearpage
+
+\input{study_recall_losses.tex}
+
+\input{benchmark_table_appendix.tex}
+
+\input{related_work_appendix.tex}
+
+\clearpage
+\section*{Figure A1. MiniLM and OpenAI retrieval-weight sweeps}
+Phase 1: average precision across 21 lexical weights for MiniLM (A, top) and OpenAI text-embedding-3-large (B, bottom). Colored curves show individual validation EDFs; the black curve is their equally weighted mean. Dotted vertical lines mark the AP-selected lexical weights of 0.30 and 0.45, respectively. Semantic weight equals one minus lexical weight. Both panels use the same axes and EDF colors.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_retrieval_weight_sweeps.pdf}\end{center}
+
+\clearpage
+\section*{Figure A2. Controlled embedding comparison: retrieval recall}
+Phase 1 extension: retrieval recall at 100 (top), 1,000 (middle), and 10,000 (bottom) candidates. Recall uses all available reference Narrow codes, including those below the cutoff. Weights are lexical:semantic; AP optimum denotes selection by mean validation average precision. Average weights the seven EDFs equally. Recall at 100 is bounded by reference-list size for EDFs with more than 100 relevant codes.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_embedding_recall.pdf}\end{center}
+
+\clearpage
+\section*{Figure A3. Local-pipeline selective review}
+Qwen reviews JPT-4B decisions on updated EDFs/references with MiniLM 30:70, matching the local branch throughout Figures~\ref{fig:study-decision_models}--\ref{fig:study-mapping_branches}.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_review_open_weight.pdf}\end{center}
+
+\clearpage
+\section*{Figure A4. Controlled embedding comparison after selective review}
+Phase 1 extension: recall, precision, and F1 after the same selected OpenAI Decisions and GPT-6.1 Sol procedure. Weights are lexical:semantic. AP optimum denotes selection by mean validation average precision; Average weights the seven EDFs equally. Fixed 50:50 and AP-selected weights are distinct for both encoders.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_embedding_review.pdf}\end{center}
+
+\clearpage
+\section*{Figure A5. Published benchmark: phenotype-level Recall}
+Recall is the proportion of corpus-available required reference codes included in the final codelist; optional reference codes do not enter its denominator. Both corpus scopes are shown for our two pipelines and Gemini 3 Pro. Published bars average three runs; our bars show single runs. Average weights the seven phenotypes equally.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_published_benchmark_recall.pdf}\end{center}
+
+\clearpage
+\section*{Figure A6. Published benchmark: phenotype-level Precision}
+Precision is the proportion of predicted codes present in the required or optional reference sets; other predicted codes remain in the denominator. Both corpus scopes are shown for our two pipelines and Gemini 3 Pro. Published bars average three runs; our bars show single runs. Average weights the seven phenotypes equally.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_published_benchmark_precision.pdf}\end{center}
+
+\clearpage
+\section*{Figure A7. Published benchmark: phenotype-level F1}
+F1 is the harmonic mean of required-code recall and precision accepting required or optional reference codes, calculated per run before averaging. Both corpus scopes are shown for our two pipelines and Gemini 3 Pro. Published bars average three runs; our bars show single runs. Average weights the seven phenotypes equally.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_published_benchmark_f1.pdf}\end{center}
+
+\clearpage
+\section*{Figure A8. Retrospective test: per-EDF recall, precision and F1}
+Final reviewed results for all fourteen test EDFs: (A) recall, (B) precision and (C) F1. Each EDF has two bars, for the proprietary and local pipelines including parallel CodeMapper retrieval. Recall uses evaluated Narrow references; precision accepts Narrow references, with Possible, Exclude and unlisted codes treated as negative within the evaluated scope. F1 is calculated per EDF. Each pipeline has one run per EDF. Average weights the fourteen EDFs equally; F1 is calculated per EDF before averaging.
+\begin{center}\includegraphics[width=\textwidth]{figures/study_test_edf_summary.pdf}\end{center}
+
+\input{model_prompts_appendix.tex}
+
+\input{execution_details_appendix.tex}

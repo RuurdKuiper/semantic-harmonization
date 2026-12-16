@@ -1,0 +1,1663 @@
+{
+  "workspace_deletions": [
+    {
+      "path": "dist/browser-assets/ICD10CM-9ae5fa0eaf2288737e5c",
+      "reason": "Browser export superseded by versions in the current manifest",
+      "bytes": 151551810,
+      "directory": true
+    },
+    {
+      "path": "dist/browser-assets/MDR-15ea240edacac7dbc581",
+      "reason": "Browser export superseded by versions in the current manifest",
+      "bytes": 44740412,
+      "directory": true
+    },
+    {
+      "path": "dist/browser-assets/ICD9CM-364a7bcf7dc1d5e3d1ac",
+      "reason": "Browser export superseded by versions in the current manifest",
+      "bytes": 34366741,
+      "directory": true
+    },
+    {
+      "path": "dist/browser-assets/ICPC-bbda7a8203bcb9742e91",
+      "reason": "Browser export superseded by versions in the current manifest",
+      "bytes": 1150624,
+      "directory": true
+    },
+    {
+      "path": "dist/browser-assets/RCD2-837d95d7f7cbd8ae4759",
+      "reason": "Browser export superseded by versions in the current manifest",
+      "bytes": 131336605,
+      "directory": true
+    },
+    {
+      "path": "dist/browser-assets/SNOMEDCT_US-ae5d5d81008fbaa25436",
+      "reason": "Browser export superseded by versions in the current manifest",
+      "bytes": 593021073,
+      "directory": true
+    },
+    {
+      "path": "dist/release-assets",
+      "reason": "Copies packaged for old release uploads; source vectors retained",
+      "bytes": 711693071,
+      "directory": true
+    },
+    {
+      "path": "dist/browser-app.tar.gz",
+      "reason": "Generated deployment bundle",
+      "bytes": 6740271,
+      "directory": false
+    },
+    {
+      "path": "dist/classification-api.tar.gz",
+      "reason": "Generated deployment bundle",
+      "bytes": 47390,
+      "directory": false
+    },
+    {
+      "path": "web/dist",
+      "reason": "Compiled browser build; source and dependencies retained",
+      "bytes": 27312179,
+      "directory": true
+    },
+    {
+      "path": ".model-cache/pip",
+      "reason": "Package download cache; installed environments retained",
+      "bytes": 467211449,
+      "directory": true
+    },
+    {
+      "path": ".pytest_cache",
+      "reason": "Regenerable test cache",
+      "bytes": 34282,
+      "directory": true
+    },
+    {
+      "path": "src/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 332,
+      "directory": true
+    },
+    {
+      "path": "src/mapping/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 39976,
+      "directory": true
+    },
+    {
+      "path": "src/llm/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 130810,
+      "directory": true
+    },
+    {
+      "path": "src/utils/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 19508,
+      "directory": true
+    },
+    {
+      "path": "src/retrieval/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 85222,
+      "directory": true
+    },
+    {
+      "path": "src/evaluation/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 51058,
+      "directory": true
+    },
+    {
+      "path": "src/data/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 62021,
+      "directory": true
+    },
+    {
+      "path": "src/uncertainty/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 7262,
+      "directory": true
+    },
+    {
+      "path": "scripts/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 192640,
+      "directory": true
+    },
+    {
+      "path": "tests/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 946427,
+      "directory": true
+    },
+    {
+      "path": "experiments/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 442,
+      "directory": true
+    },
+    {
+      "path": "experiments/benchmark_stage_audit_corrected_20261216/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 10471,
+      "directory": true
+    },
+    {
+      "path": "experiments/figure6_parallel_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 20119,
+      "directory": true
+    },
+    {
+      "path": "experiments/local_test_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 34771,
+      "directory": true
+    },
+    {
+      "path": "experiments/online_tool_text_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 9934,
+      "directory": true
+    },
+    {
+      "path": "experiments/pipeline_topology_20261126/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 193679,
+      "directory": true
+    },
+    {
+      "path": "experiments/figure8_summary_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 34163,
+      "directory": true
+    },
+    {
+      "path": "experiments/preprint_style_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 6153,
+      "directory": true
+    },
+    {
+      "path": "experiments/compact_figures_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 9898,
+      "directory": true
+    },
+    {
+      "path": "experiments/updated_edfs_20261125/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 127739,
+      "directory": true
+    },
+    {
+      "path": "experiments/benchmark_review_extension_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 22563,
+      "directory": true
+    },
+    {
+      "path": "experiments/dataset_counts_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 15735,
+      "directory": true
+    },
+    {
+      "path": "experiments/review_threshold_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 12183,
+      "directory": true
+    },
+    {
+      "path": "experiments/figure3_palette_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 10445,
+      "directory": true
+    },
+    {
+      "path": "experiments/appendix_review_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 28033,
+      "directory": true
+    },
+    {
+      "path": "experiments/figure_placement_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 15261,
+      "directory": true
+    },
+    {
+      "path": "experiments/required_only_sensitivity_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 13514,
+      "directory": true
+    },
+    {
+      "path": "experiments/reference_size_performance_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 12882,
+      "directory": true
+    },
+    {
+      "path": "experiments/terminology_examples_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 5954,
+      "directory": true
+    },
+    {
+      "path": "experiments/benchmark_discussion_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 7683,
+      "directory": true
+    },
+    {
+      "path": "experiments/review_extension_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 27397,
+      "directory": true
+    },
+    {
+      "path": "experiments/guillain_barre_audit_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 9179,
+      "directory": true
+    },
+    {
+      "path": "experiments/reference_growth_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 10372,
+      "directory": true
+    },
+    {
+      "path": "experiments/proprietary_test_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 32236,
+      "directory": true
+    },
+    {
+      "path": "experiments/performance_metrics_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 6254,
+      "directory": true
+    },
+    {
+      "path": "experiments/pipeline_design/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 519085,
+      "directory": true
+    },
+    {
+      "path": "experiments/manuscript_review_20261216/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 33574,
+      "directory": true
+    },
+    {
+      "path": "experiments/final_run_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 45905,
+      "directory": true
+    },
+    {
+      "path": "experiments/benchmark_refresh_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 40199,
+      "directory": true
+    },
+    {
+      "path": "experiments/test_appendix_figures_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 12510,
+      "directory": true
+    },
+    {
+      "path": "experiments/figure_spacing_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 8613,
+      "directory": true
+    },
+    {
+      "path": "experiments/benchmark_stage_audit_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 8782,
+      "directory": true
+    },
+    {
+      "path": "experiments/test_timings_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 11051,
+      "directory": true
+    },
+    {
+      "path": "experiments/corrected_threshold_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 71774,
+      "directory": true
+    },
+    {
+      "path": "experiments/matthewman_2026/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 63826,
+      "directory": true
+    },
+    {
+      "path": "experiments/consistent_figures_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 162714,
+      "directory": true
+    },
+    {
+      "path": "experiments/model_prompts_20261215/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 16259,
+      "directory": true
+    },
+    {
+      "path": "experiments/final_results_20261214/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 64882,
+      "directory": true
+    },
+    {
+      "path": "backend/__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 22958,
+      "directory": true
+    },
+    {
+      "path": "__pycache__",
+      "reason": "Regenerable Python bytecode",
+      "bytes": 152716,
+      "directory": true
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6975,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 33976,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/main.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6975,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 23815,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 75168,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 41998,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/review.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 910,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/main.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 33872,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/main.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 23797,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/main.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 92054,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/main.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 41909,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/main.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 908,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6839,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/figure6_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148903,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/test_appendix_figures_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 72141,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/figure_placement_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 142097,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/scalability_discussion_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 140649,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/final_results_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 141841,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 36791,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/revision_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 117,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/component_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148935,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/sima_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 217549,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/main.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6839,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/compact_figures_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 142687,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 22075,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/editorial_consistency_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 226891,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 73839,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 46046,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/text_consistency_review_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 138972,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/dataset_counts_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 143400,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/review.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 910,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/benchmark_discussion_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 143616,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/main.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 36682,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/model_prompts_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 132109,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/consistency_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 224216,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/online_tool_text_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 69997,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/preprint_style_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 64580,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/main.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 22066,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/main.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 89072,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/main.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 45957,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/performance_metrics_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 72306,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/figure8_summary_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 143437,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/main.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 908,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6970,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/figure6_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148903,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 33983,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/revision_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 117,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/component_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148935,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/main.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6970,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 22730,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 74322,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 42079,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/review.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 910,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/main.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 33875,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/main.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 22713,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/main.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 92037,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/main.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 41990,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/main.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 908,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6942,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/figure6_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148903,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 34512,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/revision_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 117,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/component_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148935,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/sima_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 145343,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/main.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6942,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 20806,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 75562,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 44434,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/review.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 910,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/main.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 34403,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/main.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 20790,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/main.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 90516,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/main.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 44345,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/main.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 908,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 4504,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 31576,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/supplement.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 9793,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/supplement.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 0,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/main.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 4504,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 18477,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 71861,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 39560,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/review.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 904,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/main.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 31469,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/supplement.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 10949,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/supplement.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 1612,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/supplement.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 18666,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/main.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 18467,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/main.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 82271,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/main.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 39471,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/main.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 902,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6839,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 37012,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/main.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6839,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/corrected_threshold_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 147510,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 22923,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 73717,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 46334,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/review.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 910,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/main.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 36904,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/main.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 22914,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/main.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 87770,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/main.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 46245,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/main.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 908,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6942,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/figure6_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148903,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/appendix_cleanup_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 140395,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 34298,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/revision_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 117,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/component_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 148935,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/sima_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 217549,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/figure3_palette_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 69336,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/main.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 6942,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 20673,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/editorial_consistency_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 226891,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 74015,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 44137,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/review.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 910,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/figure_spacing_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 71705,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/main.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 34191,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/consistency_build.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 224216,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/main.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 20656,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/main.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 88806,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/main.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 44048,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/main.blg",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 908,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/miriam_review_20261028/comment_review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 0,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/miriam_review_20261028/comment_review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 9487,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/miriam_review_20261028/comment_review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 162,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/miriam_review_20261028/comment_review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 17630,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/miriam_review_20261028/comment_review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 7851,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/vendor/dependencies/algorithms/algorithms.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 2848,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/miriam_review_20261028/comment_review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 0,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/miriam_review_20261028/comment_review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 9487,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/miriam_review_20261028/comment_review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 162,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/miriam_review_20261028/comment_review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 17630,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/miriam_review_20261028/comment_review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 7851,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/miriam_review_20261028/comment_review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 0,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/miriam_review_20261028/comment_review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 9487,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/miriam_review_20261028/comment_review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 162,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/miriam_review_20261028/comment_review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 17630,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/miriam_review_20261028/comment_review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 7851,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/miriam_review_20261028/comment_review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 0,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/miriam_review_20261028/comment_review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 9487,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/miriam_review_20261028/comment_review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 162,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/miriam_review_20261028/comment_review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 17630,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/miriam_review_20261028/comment_review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 7851,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/miriam_review_20261028/comment_review.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 0,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/miriam_review_20261028/comment_review.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 9487,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/miriam_review_20261028/comment_review.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 162,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/miriam_review_20261028/comment_review.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 17630,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/miriam_review_20261028/comment_review.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 7851,
+      "directory": false
+    },
+    {
+      "path": "manuscript/comparisons/current_vs_colleague_20261028/comparison.out",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 0,
+      "directory": false
+    },
+    {
+      "path": "manuscript/comparisons/current_vs_colleague_20261028/comparison.fls",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 9952,
+      "directory": false
+    },
+    {
+      "path": "manuscript/comparisons/current_vs_colleague_20261028/comparison.log",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 17877,
+      "directory": false
+    },
+    {
+      "path": "manuscript/comparisons/current_vs_colleague_20261028/comparison.aux",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 238,
+      "directory": false
+    },
+    {
+      "path": "manuscript/comparisons/current_vs_colleague_20261028/comparison.fdb_latexmk",
+      "reason": "Regenerable LaTeX build intermediate; PDFs and sources retained",
+      "bytes": 8940,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/before_contact_4.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 482748,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/before_contact_2.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 1080931,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/before_contact_3.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 742865,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/before_contact_1.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 1433152,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/after_contact_3.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 735362,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/after_contact_2.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 1218166,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/after_contact_1.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 1433913,
+      "directory": false
+    },
+    {
+      "path": "artifacts/manuscript_review_20261216/after_contact_4.png",
+      "reason": "Intermediate review contact sheet; final rendered sheets retained",
+      "bytes": 377777,
+      "directory": false
+    },
+    {
+      "path": ".DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 14340,
+      "directory": false
+    },
+    {
+      "path": "manuscript/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 22532,
+      "directory": false
+    },
+    {
+      "path": "manuscript/comparisons/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/vendor/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_colleague_merged/vendor/dependencies/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 14340,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/vendor/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_final_results_20261214/vendor/dependencies/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/vendor/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_parallel_20261214/vendor/dependencies/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 12292,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/vendor/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_sima_merged_20261214/vendor/dependencies/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/vendor/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open/vendor/dependencies/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 14340,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/vendor/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/preprint_corrected_threshold_20261215/vendor/dependencies/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 12292,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/vendor/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "manuscript/jamia_open_consistent_20261214/vendor/dependencies/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "artifacts/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "dist/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "web/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 8196,
+      "directory": false
+    },
+    {
+      "path": "experiments/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "tests/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "results/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "results/experiments/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 8196,
+      "directory": false
+    },
+    {
+      "path": "results/experiments/updated_edfs_20261125/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 8196,
+      "directory": false
+    },
+    {
+      "path": "results/experiments/final_run_20261214/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "results/experiments/consistent_figures_20261214/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "results/codemapper/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "scripts/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "data/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "data/edfs/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 8196,
+      "directory": false
+    },
+    {
+      "path": "data/codes/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 10244,
+      "directory": false
+    },
+    {
+      "path": "data/codes/embeddings/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "data/codes/embeddings/snomed_definitive_20261030/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "data/codes/embeddings/snomed_definitive_20261030/openai_text-embedding-3-large_3072_resumable/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "data/codes/embeddings/openai_text-embedding-3-large_3072_resumable/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    },
+    {
+      "path": "data/updated edfs/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 8196,
+      "directory": false
+    },
+    {
+      "path": "data/codelists/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 8196,
+      "directory": false
+    },
+    {
+      "path": "src/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 8196,
+      "directory": false
+    },
+    {
+      "path": "src/utils/.DS_Store",
+      "reason": "macOS directory metadata",
+      "bytes": 6148,
+      "directory": false
+    }
+  ],
+  "workspace_bytes": 2188095816,
+  "preserved_hashes": {
+    "manuscript/preprint_corrected_threshold_20261215/main.pdf": "b565add2c9c0778dc8b974f47b1da48a5a79e40a2490f4b39749eddfc29e46da",
+    "manuscript/preprint_corrected_threshold_20261215/review.pdf": "ba97509f57a13ad6f3fd951213059aaf0db596f056974e48286cc141754f51ae",
+    "results/experiments/review_extension_20261215/model_lock.json": "48a4c41f9ca5e72a2575548dd8f73e168b8c505cecbeccebe45b659108c6c191",
+    "results/experiments/review_extension_20261215/protocol.json": "7e2ff1d0791416030375d04664f1e555aa71a5e3d66c7421cffb8e9472279105",
+    "results/experiments/benchmark_review_extension_20261215/model_lock.json": "48a4c41f9ca5e72a2575548dd8f73e168b8c505cecbeccebe45b659108c6c191",
+    "results/experiments/benchmark_review_extension_20261215/protocol.json": "e5ebb528633188a28daf8846435606b1a39b7500675440da0fe841f7b071e3f2",
+    "results/experiments/corrected_threshold_20261215/model_lock.json": "48a4c41f9ca5e72a2575548dd8f73e168b8c505cecbeccebe45b659108c6c191",
+    "results/experiments/corrected_threshold_20261215/protocol.json": "102622aca5e9698e9df515f4601f934b02d5ef05652deca397edb89b7a978861"
+  },
+  "active_browser_versions": [
+    "ICD10CM-74690f5ec6d0069e1b52",
+    "ICD9CM-545b42d6468b708409f5",
+    "ICPC-7b8ff4a2b1088a4dcaaf",
+    "MDR-46784ff8e5578f014196",
+    "RCD2-1dcdf2cbea7fd535d887",
+    "SNOMEDCT_US-4b78b4130c13b1ce7acd"
+  ],
+  "status": "complete",
+  "verified_browser_files": 314
+}

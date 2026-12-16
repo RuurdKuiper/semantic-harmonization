@@ -1,0 +1,31 @@
+{
+  "format": "sha256-deduplicated-history-v1",
+  "top_level_manuscript_versions": [
+    "figure_previews",
+    "comparisons",
+    "jamia_open_colleague_merged",
+    "jamia_open_final_results_20261214",
+    "jamia_open_parallel_20261214",
+    "jamia_open_sima_merged_20261214",
+    "jamia_open",
+    "jamia_open_consistent_20261214"
+  ],
+  "historical_artifact_folders": [
+    "benchmark_stage_audit_20261215",
+    "experiment_timings",
+    "guillain_barre_audit_20261215",
+    "manuscript_review",
+    "reference_availability",
+    "reference_size_performance_20261215",
+    "required_only_sensitivity_20261215",
+    "review_budget_audit_20261215",
+    "review_run_pause_20261215",
+    "review_threshold_20261215",
+    "terminology_descriptions_audit_20261215"
+  ],
+  "files_preserved": 1509,
+  "unique_objects": 564,
+  "archive_bytes": 56385078,
+  "archive_sha256": "97b72598dee56c6a34c71e79c14619173b9397ec408989a6211f3a1c23fcadd4",
+  "original_bytes": 138444836
+}

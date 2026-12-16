@@ -13,7 +13,9 @@ from experiments.appendix_review_20261214.update import inventory
 
 def counts(target):
     archive=target/'dataset_counts_before_20261215'
-    text=(archive/'study_results.tex').read_text()
+    source=target/'supporting_data/reference_counts_original.tex'
+    if not source.exists():source=archive/'study_results.tex'
+    text=source.read_text()
     rows=[]
     for line in text.splitlines():
         if ' & validation & ' in line or ' & test & ' in line:

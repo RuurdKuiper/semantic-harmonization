@@ -1,0 +1,33 @@
+{
+  "status": "complete",
+  "single_working_manuscript": "manuscript/preprint_corrected_threshold_20261215",
+  "legacy_archive": "manuscript/preprint_corrected_threshold_20261215/legacy/history.zip",
+  "archived_files": 1509,
+  "unique_archived_contents": 564,
+  "archived_original_bytes": 138444836,
+  "compressed_archive_bytes": 56385078,
+  "archive_sha256": "97b72598dee56c6a34c71e79c14619173b9397ec408989a6211f3a1c23fcadd4",
+  "older_draft_versions_consolidated": 6,
+  "superseded_artifact_folders_archived": 11,
+  "refreshed_without_inference": [
+    "artifacts/reference_size_performance_20261216",
+    "artifacts/required_only_sensitivity_20261216"
+  ],
+  "frozen_source_hashes_verified": 415,
+  "numerical_table_rows_verified": 154,
+  "manuscript_text_unchanged": true,
+  "builds_without_older_folders": true,
+  "main_pdf_pages": 42,
+  "sample_rendered_pages_pixel_identical": [
+    2,
+    20
+  ],
+  "legacy_restore_test": "Completed 0.30 paper main.pdf extracted and hash-verified.",
+  "tests": "3 manuscript audit tests passed.",
+  "model_calls": 0,
+  "pdf_sha256": {
+    "main.pdf": "0d56e74f369a0d86d1c4ae5bd7898e41f0c2bfa5ab1bb72354dc2f9943272d17",
+    "review.pdf": "b44579b27c0f1c275e21fc47306db7400ccb98e28c65969fc71ee7a5af30a253"
+  },
+  "ignored_archive_backup_note": "The consolidated local manuscript archive is ignored by Git and must be included in the manuscript/research backup. Previously tracked artefacts also remain in Git history."
+}

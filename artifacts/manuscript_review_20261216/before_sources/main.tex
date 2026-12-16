@@ -1,0 +1,85 @@
+% Adapted from the official Oxford University Press authoring template v1.5.
+\documentclass[unnumsec,webpdf,modern,large,numbered]{oup-authoring-template}
+\ifdefined\ReviewLayout\onecolumn\fi
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily\footnotesize,columns=fullflexible,breaklines=true,breakatwhitespace=true,keepspaces=true,showstringspaces=false,aboveskip=6pt,belowskip=8pt}
+\usepackage{setspace}
+\usepackage{url}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\setcitestyle{numbers,sort&compress}
+\hypersetup{pdftitle={Clinical codelist construction from event definitions using hybrid retrieval, constrained classification, and selective review},pdfauthor={Ruurd Kuiper, Sima Mohammadi, Judit Riera Arnau, Benedikt Becker, Miriam Sturkenboom},pdfkeywords={clinical codelists, electronic phenotyping, clinical terminology}}
+\graphicspath{{figures/}}
+\newcommand{\societylogo}{}
+\input{preprint_style.tex}
+\begin{document}
+\journaltitle{}
+\DOI{}
+\copyrightyear{2026}
+\pubyear{2026}
+\vol{}
+\issue{}
+\access{}
+\appnotes{}
+\firstpage{1}
+\title[Clinical codelist construction from event definitions]{Clinical codelist construction from event definitions using hybrid retrieval, constrained classification, and selective review}
+\author[1,$\dagger$]{Ruurd Kuiper}
+\author[1,2,$\dagger$]{Sima Mohammadi}
+\author[3]{Judit Riera Arnau}
+\author[2]{Benedikt Becker}
+\author[1,2]{Miriam Sturkenboom}
+\address[1]{\orgdiv{Department of Data Science and Biostatistics}, \orgname{University Medical Center Utrecht}, \orgaddress{Utrecht, the Netherlands}}
+\address[2]{\orgname{Vaccine Monitoring Collaboration for Europe (VAC4EU)}, \orgaddress{Brussels, Belgium}}
+\address[3]{\orgdiv{Department of Clinical Pharmacology}, \orgname{Vall d'Hebron University Hospital campus, Vall Hebron Institut de Recerca (VHIR), Universitat Autònoma de Barcelona (UAB)}, \orgaddress{Barcelona, Spain}}
+\corresp[$\dagger$]{Ruurd Kuiper and Sima Mohammadi contributed equally to this work and share first authorship.\par}
+\corresp{Corresponding author and email to be completed.}
+\input{abstract.tex}
+\keywords{clinical codelists, electronic phenotyping, clinical terminology, large language models, real-world evidence}
+\otherabstract[Lay summary]{Studies using electronic health records identify medical events through lists of medical codes. Our tool matches medical events to medical codes through a pipeline that ranks, classifies and reviews codes from several code terminologies, creating a comprehensive codelist. Separate proprietary and local pipeline configurations are evaluated on fixed, expert-reviewed reference codelists. A user-friendly interface displays candidates, decisions, provenance, and results for expert assessment.}
+\maketitle
+\input{layout_early_figures.tex}
+\ifdefined\ReviewLayout\doublespacing\fi
+
+\input{layout_introduction_merged.tex}
+
+\input{layout_methods_merged.tex}
+
+\section{Results}
+\input{layout_study_results.tex}
+
+\section{Discussion}
+\input{discussion_merged.tex}
+
+\section{Conclusion}
+Hybrid retrieval, candidate-constrained classification and selective review produced traceable phenotype codelists for expert assessment using proprietary and open-weight configurations. Evaluation with structured EDFs and phenotype-name inputs supports applicability to different levels of clinical specification, although performance varied by phenotype, dataset and pipeline. Optional parallel terminology retrieval supplies additional candidates for the same phenotype-based assessment. Clinical validity remains to be established.
+
+\section*{Data and code availability}
+Source code and the Streamlit interface are linked in Methods. Saved experiment artifacts underpin the reported tables and figures. Terminology exports, CPRD browser data, and reference codelists require their respective access permissions. A release archive, persistent identifier, and approved public-data statement will be added before submission.
+\section*{Author contributions}
+[Detailed contributor roles to be completed.]
+\section*{Funding}
+[To be completed.]
+\section*{Conflict of interest}
+[To be completed by all authors.]
+\section*{Ethics}
+The evaluation used terminology descriptions, event definitions, and codelists. Patient-level records were outside these analyses. [Institutional ethics determination and data permissions to be confirmed.]
+\section*{Acknowledgments}
+[To be completed, including confirmation of acknowledgment for CodeMapper access.]
+\section*{Use of generative AI}
+ChatGPT assisted software development, literature searching, and preparation of this draft. [Authors to verify the final text, analyses, references, and disclosure before submission.]
+\section*{Additional material}
+Appendix Tables A1--A14 and Figures A1--A8, figure descriptions, and saved-result provenance appear in the appendix of this document.
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\clearpage
+\onecolumn
+\singlespacing
+\begin{appendices}
+\section*{Appendix: additional analyses and provenance}
+Tables A1--A14 and Figures A1--A8 report the current study, controlled embedding comparisons and published-output audits. Tables precede figures in numerical order.
+\input{appendix.tex}
+\end{appendices}
+\end{document}

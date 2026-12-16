@@ -1,0 +1,17 @@
+{
+  "source_sha256": {
+    "results/experiments/corrected_threshold_20261215/final_metrics.csv": "cc457193f29b82d06c51836aa8e1d152a45591c313e4782c48ca324ea9e0cfab",
+    "results/experiments/corrected_threshold_20261215/test_metrics.csv": "3e4b7719fdfbbc9dd441cf9078c8e73af2dee4fc7beeb91be2901dcd537cbe6a"
+  },
+  "rows": 42,
+  "unique_edfs": 21,
+  "validation_edfs": 7,
+  "test_edfs": 14,
+  "stage": "final reviewed",
+  "topology": "parallel CodeMapper for both branches",
+  "x_definition": "Number of corpus-present Narrow reference code\u2013vocabulary pairs, not the number of model-predicted positives.",
+  "statistics": "Spearman rank correlations computed separately per branch, combined and by split. P-values are exploratory, unadjusted, and not shown on the plot.",
+  "limitations": "Validation used for configuration selection; phenotypes differ in clinical scope, reference construction and terminology mix; one run per EDF/branch. Correlation is descriptive and cannot establish a causal codelist-size effect.",
+  "model_calls": 0,
+  "manuscript_modified": false
+}

@@ -1,0 +1,88 @@
+{
+  "head_before": "6f08def100f58c4c30922d31ef7621ba89e20e88",
+  "removed": [
+    {
+      "path": ".git/objects/pack/tmp_pack_9nSxr3",
+      "bytes": 5510938751,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_CflTI7",
+      "bytes": 553385996,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_HhA9eo",
+      "bytes": 869531660,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_I2BMyF",
+      "bytes": 126091276,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_Ktq4ZG",
+      "bytes": 20709388,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_KxX1xP",
+      "bytes": 1399586828,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_YBU55S",
+      "bytes": 5636108,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_YTEnCN",
+      "bytes": 449052684,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_cjphbc",
+      "bytes": 923009036,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_iv7Uan",
+      "bytes": 917516,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_x4K8K9",
+      "bytes": 393478156,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_yCnkva",
+      "bytes": 5685641216,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/objects/pack/tmp_pack_zBq3wR",
+      "bytes": 812253196,
+      "reason": "Abandoned, unused temporary pack identified as garbage by git count-objects"
+    },
+    {
+      "path": ".git/.DS_Store",
+      "bytes": 6148,
+      "reason": "macOS metadata; invalid as a Git reference"
+    },
+    {
+      "path": ".git/objects/.DS_Store",
+      "bytes": 22532,
+      "reason": "macOS metadata; invalid as a Git reference"
+    },
+    {
+      "path": ".git/refs/.DS_Store",
+      "bytes": 6148,
+      "reason": "macOS metadata; invalid as a Git reference"
+    }
+  ],
+  "status": "complete",
+  "integrity_exit_code": 0,
+  "bytes_removed": 16750266639
+}

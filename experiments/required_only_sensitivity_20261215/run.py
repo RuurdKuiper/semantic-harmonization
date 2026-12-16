@@ -57,7 +57,9 @@ def draw(ours, published, metrics, filename):
                 values = values.reindex(list(NAMES))
                 ax.bar(x+(i-1)*width, np.r_[values.to_numpy(), values.mean()]*100, width, color=color, label=label)
             title = ('Full CPRD corpus' if subset=='full' else 'Read-only corpus')
-            title += ' — ' + ('required-code recall' if metric=='strict_recall' else 'required-only precision' if metric=='strict_f1' else 'required-or-optional precision')
+            title += ' — ' + {'strict_recall':'required-code recall', 'strict_f1':'required-only F1',
+                'f1':'F1: required recall, required-or-optional precision',
+                'final_acceptable_precision':'required-or-optional precision'}[metric]
             ax.set(title=title, ylabel='Recall (%)' if metric=='strict_recall' else 'Precision (%)' if metric=='final_acceptable_precision' else 'F1 (%)', ylim=(0,105), xticks=x,
                 xticklabels=[*NAMES.values(),'Average'])
             plt.setp(ax.get_xticklabels(), rotation=25, ha='right', fontsize=8)

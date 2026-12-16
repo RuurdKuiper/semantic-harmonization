@@ -1,0 +1,48 @@
+\clearpage\hypertarget{app:model-prompts}{}
+
+\section*{Model prompts for classification and selective review}
+
+This section reproduces the client-side prompt templates used in the frozen experiments. Braced uppercase terms are runtime substitutions, not additional instructions. Populated EDF fields supply the clinical context; empty fields are omitted and list items repeat as needed. Candidate batches contain up to 20 preliminary decisions or 10 review candidates. The same candidate format is used for ranked and additional parallel CodeMapper candidates. Retrieval uses deterministic ranking rather than an LLM prompt.
+
+\subsection*{Shared EDF context}
+
+The renderer inserts the following headings and field values in this order. Possible rules remain visible as instructions to classify insufficiently specific cases as Exclude. The \hyperlink{app:example-edf}{populated AMI example} and \hyperlink{app:edf-fields}{field-use table} document the underlying EDF inputs.
+
+\lstinputlisting{prompts/edf_context.txt}
+
+\subsection*{Initial classification: Jev, OpenAI Decisions and JPT-4B}
+
+All three preliminary models receive the same state and binary choice criteria. The state begins with ``Phenotype definition: followed by the shared EDF context. The candidate question below repeats for each code in the batch; its index increases from zero. Jev and JPT use the state/questions representation. The OpenAI adapter sends state as input and represents each criterion as a choice with value and description. These are submitted request contents; provider-internal instructions are not exposed by the hosted APIs.
+
+\lstinputlisting[language={}]{prompts/initial_typed_request.json}
+
+\clearpage
+
+\subsection*{Local JPT question rendering}
+
+The llm2jev chat renderer places the EDF state in a user message and the following instruction/question/options in a subsequent user message, followed by the model-specific chat-template assistant prefix and ``Answer:. Thinking is disabled. A and B map to Narrow and Exclude, respectively; the runtime scores the option-label tokens rather than requesting a generated JSON codelist.
+
+\lstinputlisting{prompts/jpt_question.txt}
+
+\subsection*{Selective review: GPT-6 Luna, GPT-6.1 Sol and Qwen3.5-9B}
+
+Review uses the following shared system and user prompts. It is a fresh classification of the selected EDF/candidate batch: the earlier labels, confidences and explanations are not supplied to the reviewer. These values select candidates and are retained for comparison after review. The requested JSON response supplies one decision per candidate.
+
+\noindent\textbf{System prompt}
+
+\lstinputlisting{prompts/review_system.txt}
+
+\noindent\textbf{User prompt}
+
+\lstinputlisting{prompts/review_user.txt}
+
+For a multi-code batch, the code/vocabulary/description line repeats for each selected candidate. GPT review uses medium reasoning effort. Qwen uses its model chat template with thinking enabled and a 1,024-token thinking budget. Generation parameters and batch-recovery handling are recorded in the \hyperlink{app:execution-details}{execution appendix}.
+
+\subsection*{Published-benchmark context}
+
+The phenotype-name benchmark retains the same question and review templates, replacing the detailed EDF with the following fixed generic context. Reference required/optional labels are used only for scoring and do not enter these prompts.
+
+\lstinputlisting{prompts/benchmark_edf_context.txt}
+
+These are candidate-classification and review prompts, not prompts used to draft EDFs. They do not reconstruct undocumented historical EDF-generation conversations.
+

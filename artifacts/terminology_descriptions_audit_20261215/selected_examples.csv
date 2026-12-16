@@ -1,8 +1,0 @@
-phenotype,code,used_description,additional_terms,proprietary,local
-acute_heart_failure,416683003,Admit heart failure emergency,Emergency hospital admission for heart failure | Emergency hospital admission for heart failure (procedure),Exclude,Narrow
-acute_respiratory_distress_syndrome_ards,674814021000119106,Acute respiratory distress syndrome due to disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),Acute respiratory distress syndrome due to COVID-19,Narrow,Narrow
-fever,213026003,Malignant hyperthermia caused by anaesthetic,Malignant hyperpyrexia due to anesthetic | Malignant hyperthermia caused by anesthetic (disorder) | Malignant hyperthermia caused by anesthetic | Malignant hyperpyrexia due to anaesthetic,Unclassified,Unclassified
-fever,416113008,Febrile disorder (disorder),Disorder characterized by fever | Disorder characterised by fever,Exclude,Exclude
-fever,698579002,Fever caused by component of vaccine product containing Corynebacterium diphtheriae antigen (disorder),Fever caused by diphtheria vaccine,Exclude,Narrow
-kidney_disease,427555000,Glomerulonephritis co-occurrent and due to Wegener's granulomatosis,Glomerulonephritis due to Wegener's granulomatosis | Glomerulonephritis due to granulomatosis with polyangiitis (disorder) | Glomerulonephritis due to granulomatosis with polyangiitis,Unclassified,Narrow
-respiratory_tract_infection_acute,674814021000119106,Acute respiratory distress syndrome due to disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),Acute respiratory distress syndrome due to COVID-19,Exclude,Exclude

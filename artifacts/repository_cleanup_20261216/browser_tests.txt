@@ -1,0 +1,19 @@
+✔ encoder selection automatically applies the validated retrieval weights (0.749459ms)
+✔ name-only and cleared YAML fields work; retrieval leaves out general definitions and exclusion text (0.442917ms)
+✔ browser query construction matches the Python EDF field order (0.074125ms)
+✔ BM25 and hybrid ranking agree with Python golden results, including repeated query tokens (1.071583ms)
+✔ review selects lowest-confidence decisions and preserves original ordering and prior values (0.131209ms)
+✔ incomplete, duplicate and out-of-candidate responses are rejected before advancing a batch (0.122458ms)
+✔ evaluation includes unclassified positives, excludes unavailable references, and counts unreferenced inclusions as FP (0.196667ms)
+✔ downloads overlap within the memory window and yield in corpus order (20.574458ms)
+✔ a failed look-ahead download is handled and reported in order (0.5765ms)
+✔ int8 decoding preserves negative components and uses little-endian norms (0.657292ms)
+✔ both formats reject truncated chunks and invalid int8 norms (0.216875ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 57.327958

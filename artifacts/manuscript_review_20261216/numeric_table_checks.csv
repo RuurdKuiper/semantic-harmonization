@@ -1,0 +1,155 @@
+table,row,verified
+A2,acute_disseminated_encephalomyelitis,True
+A2,acute_myocardial_infarction,True
+A2,eczema_vaccinatum,True
+A2,erythema_multiforme,True
+A2,guillain_barre,True
+A2,kidney_disease,True
+A2,myocarditis,True
+A4,acute_disseminated_encephalomyelitis,True
+A4,acute_myocardial_infarction,True
+A4,eczema_vaccinatum,True
+A4,erythema_multiforme,True
+A4,guillain_barre,True
+A4,kidney_disease,True
+A4,myocarditis,True
+A5,Proprietary/Classified/acute heart failure,True
+A5,Proprietary/Reviewed/acute heart failure,True
+A5,Proprietary/Classified/acute respiratory distress syndrome ards,True
+A5,Proprietary/Reviewed/acute respiratory distress syndrome ards,True
+A5,Proprietary/Classified/anaphylaxis,True
+A5,Proprietary/Reviewed/anaphylaxis,True
+A5,Proprietary/Classified/bell s palsy,True
+A5,Proprietary/Reviewed/bell s palsy,True
+A5,Proprietary/Classified/depressive disorder,True
+A5,Proprietary/Reviewed/depressive disorder,True
+A5,Proprietary/Classified/fever,True
+A5,Proprietary/Reviewed/fever,True
+A5,Proprietary/Classified/gestational diabetes,True
+A5,Proprietary/Reviewed/gestational diabetes,True
+A5,Proprietary/Classified/gout,True
+A5,Proprietary/Reviewed/gout,True
+A5,Proprietary/Classified/ischemic stroke,True
+A5,Proprietary/Reviewed/ischemic stroke,True
+A5,Proprietary/Classified/leukemia,True
+A5,Proprietary/Reviewed/leukemia,True
+A5,Proprietary/Classified/pulmonary embolism pe,True
+A5,Proprietary/Reviewed/pulmonary embolism pe,True
+A5,Proprietary/Classified/respiratory tract infection acute,True
+A5,Proprietary/Reviewed/respiratory tract infection acute,True
+A5,Proprietary/Classified/single organ cutaneous vasculitis socv,True
+A5,Proprietary/Reviewed/single organ cutaneous vasculitis socv,True
+A5,Proprietary/Classified/type 1 diabetes,True
+A5,Proprietary/Reviewed/type 1 diabetes,True
+A5,Local/Classified/acute heart failure,True
+A5,Local/Reviewed/acute heart failure,True
+A5,Local/Classified/acute respiratory distress syndrome ards,True
+A5,Local/Reviewed/acute respiratory distress syndrome ards,True
+A5,Local/Classified/anaphylaxis,True
+A5,Local/Reviewed/anaphylaxis,True
+A5,Local/Classified/bell s palsy,True
+A5,Local/Reviewed/bell s palsy,True
+A5,Local/Classified/depressive disorder,True
+A5,Local/Reviewed/depressive disorder,True
+A5,Local/Classified/fever,True
+A5,Local/Reviewed/fever,True
+A5,Local/Classified/gestational diabetes,True
+A5,Local/Reviewed/gestational diabetes,True
+A5,Local/Classified/gout,True
+A5,Local/Reviewed/gout,True
+A5,Local/Classified/ischemic stroke,True
+A5,Local/Reviewed/ischemic stroke,True
+A5,Local/Classified/leukemia,True
+A5,Local/Reviewed/leukemia,True
+A5,Local/Classified/pulmonary embolism pe,True
+A5,Local/Reviewed/pulmonary embolism pe,True
+A5,Local/Classified/respiratory tract infection acute,True
+A5,Local/Reviewed/respiratory tract infection acute,True
+A5,Local/Classified/single organ cutaneous vasculitis socv,True
+A5,Local/Reviewed/single organ cutaneous vasculitis socv,True
+A5,Local/Classified/type 1 diabetes,True
+A5,Local/Reviewed/type 1 diabetes,True
+A11,ADEM/MiniLM 50:50/decision,True
+A11,ADEM/MiniLM 50:50/review,True
+A11,Acute myocardial infarction/MiniLM 50:50/decision,True
+A11,Acute myocardial infarction/MiniLM 50:50/review,True
+A11,Eczema vaccinatum/MiniLM 50:50/decision,True
+A11,Eczema vaccinatum/MiniLM 50:50/review,True
+A11,Erythema multiforme/MiniLM 50:50/decision,True
+A11,Erythema multiforme/MiniLM 50:50/review,True
+A11,Guillain–Barré syndrome/MiniLM 50:50/decision,True
+A11,Guillain–Barré syndrome/MiniLM 50:50/review,True
+A11,Kidney disease/MiniLM 50:50/decision,True
+A11,Kidney disease/MiniLM 50:50/review,True
+A11,Myocarditis/MiniLM 50:50/decision,True
+A11,Myocarditis/MiniLM 50:50/review,True
+A11,ADEM/MiniLM 30:70/decision,True
+A11,ADEM/MiniLM 30:70/review,True
+A11,Acute myocardial infarction/MiniLM 30:70/decision,True
+A11,Acute myocardial infarction/MiniLM 30:70/review,True
+A11,Eczema vaccinatum/MiniLM 30:70/decision,True
+A11,Eczema vaccinatum/MiniLM 30:70/review,True
+A11,Erythema multiforme/MiniLM 30:70/decision,True
+A11,Erythema multiforme/MiniLM 30:70/review,True
+A11,Guillain–Barré syndrome/MiniLM 30:70/decision,True
+A11,Guillain–Barré syndrome/MiniLM 30:70/review,True
+A11,Kidney disease/MiniLM 30:70/decision,True
+A11,Kidney disease/MiniLM 30:70/review,True
+A11,Myocarditis/MiniLM 30:70/decision,True
+A11,Myocarditis/MiniLM 30:70/review,True
+A11,ADEM/OpenAI 50:50/decision,True
+A11,ADEM/OpenAI 50:50/review,True
+A11,Acute myocardial infarction/OpenAI 50:50/decision,True
+A11,Acute myocardial infarction/OpenAI 50:50/review,True
+A11,Eczema vaccinatum/OpenAI 50:50/decision,True
+A11,Eczema vaccinatum/OpenAI 50:50/review,True
+A11,Erythema multiforme/OpenAI 50:50/decision,True
+A11,Erythema multiforme/OpenAI 50:50/review,True
+A11,Guillain–Barré syndrome/OpenAI 50:50/decision,True
+A11,Guillain–Barré syndrome/OpenAI 50:50/review,True
+A11,Kidney disease/OpenAI 50:50/decision,True
+A11,Kidney disease/OpenAI 50:50/review,True
+A11,Myocarditis/OpenAI 50:50/decision,True
+A11,Myocarditis/OpenAI 50:50/review,True
+A11,ADEM/OpenAI 45:55/decision,True
+A11,ADEM/OpenAI 45:55/review,True
+A11,Acute myocardial infarction/OpenAI 45:55/decision,True
+A11,Acute myocardial infarction/OpenAI 45:55/review,True
+A11,Eczema vaccinatum/OpenAI 45:55/decision,True
+A11,Eczema vaccinatum/OpenAI 45:55/review,True
+A11,Erythema multiforme/OpenAI 45:55/decision,True
+A11,Erythema multiforme/OpenAI 45:55/review,True
+A11,Guillain–Barré syndrome/OpenAI 45:55/decision,True
+A11,Guillain–Barré syndrome/OpenAI 45:55/review,True
+A11,Kidney disease/OpenAI 45:55/decision,True
+A11,Kidney disease/OpenAI 45:55/review,True
+A11,Myocarditis/OpenAI 45:55/decision,True
+A11,Myocarditis/OpenAI 45:55/review,True
+A13,Atopic eczema/full/Local,True
+A13,Eosinophilic esophagitis/full/Local,True
+A13,Hidradenitis suppurativa/full/Local,True
+A13,Myocardial infarction/full/Local,True
+A13,Psoriasis/full/Local,True
+A13,Vascular dementia/full/Local,True
+A13,Wrist fracture/full/Local,True
+A13,Atopic eczema/read/Local,True
+A13,Eosinophilic esophagitis/read/Local,True
+A13,Hidradenitis suppurativa/read/Local,True
+A13,Myocardial infarction/read/Local,True
+A13,Psoriasis/read/Local,True
+A13,Vascular dementia/read/Local,True
+A13,Wrist fracture/read/Local,True
+A13,Atopic eczema/full/Proprietary,True
+A13,Eosinophilic esophagitis/full/Proprietary,True
+A13,Hidradenitis suppurativa/full/Proprietary,True
+A13,Myocardial infarction/full/Proprietary,True
+A13,Psoriasis/full/Proprietary,True
+A13,Vascular dementia/full/Proprietary,True
+A13,Wrist fracture/full/Proprietary,True
+A13,Atopic eczema/read/Proprietary,True
+A13,Eosinophilic esophagitis/read/Proprietary,True
+A13,Hidradenitis suppurativa/read/Proprietary,True
+A13,Myocardial infarction/read/Proprietary,True
+A13,Psoriasis/read/Proprietary,True
+A13,Vascular dementia/read/Proprietary,True
+A13,Wrist fracture/read/Proprietary,True

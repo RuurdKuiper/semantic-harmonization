@@ -11,7 +11,6 @@ from experiments.pipeline_design.parallel_benchmark import atomic_json,locked,re
 
 BASE=ROOT/'results/experiments'
 OUT=BASE/'corrected_threshold_20261215'
-OLD=ROOT/'manuscript/jamia_open_final_results_20261214'
 PAPER=ROOT/'manuscript/preprint_corrected_threshold_20261215'
 VALIDATION=BASE/'consistent_figures_20261214'
 EXTENSION=BASE/'review_extension_20261215'
@@ -19,16 +18,17 @@ BENCHMARK=BASE/'benchmark_review_extension_20261215'
 
 
 def stage():
- PAPER.parent.mkdir(exist_ok=True)
- if not PAPER.exists():
-  shutil.copytree(OLD,PAPER,ignore=shutil.ignore_patterns('*.log','*.aux','*.out','*.fls','*.fdb_latexmk','*.synctex.gz','*_before*','*_archive*','exports','font_cache','plot_cache'))
-  for n in ['main.pdf','review.pdf']:(PAPER/n).unlink(missing_ok=True)
+ if not PAPER.is_dir():
+  raise FileNotFoundError('Restore the current manuscript source bundle before publishing results.')
+ source=PAPER/'supporting_data/reference_counts_original.tex'
+ if not source.exists():raise FileNotFoundError(source)
+ # Older template routines still expect this temporary compatibility copy.
  archive=PAPER/'dataset_counts_before_20261215';archive.mkdir(exist_ok=True)
- if not (archive/'study_results.tex').exists():shutil.copyfile(OLD/'dataset_counts_before_20261215/study_results.tex',archive/'study_results.tex')
+ if not (archive/'study_results.tex').exists():shutil.copyfile(source,archive/'study_results.tex')
  (PAPER/'CORRECTED_RESULTS_PENDING.md').write_text('''# Primary review-threshold correction
 
 The author confirmed that confidence below 0.70 was intended; 0.30 was an inverse-threshold implementation error.
-This version will use corrected results throughout. Original 0.30 results remain in ../jamia_open_final_results_20261214/.
+This version will use corrected results throughout. Original 0.30 manuscript versions are preserved in legacy/history.zip (see legacy/manifest.json).
 No mixed-threshold PDF is published. Retrieval, initial classifications, model IDs and the 300-code review cap remain fixed.
 Completed 0.30 review answers are retained; additionally eligible decisions are reviewed in checkpointed batches.
 
@@ -229,7 +229,7 @@ def publish():
   pdf_sha256={n:sha(PAPER/n) for n in ['main.pdf','review.pdf']},rows={'tests':len(tests),'benchmark':len(benchmark),'published':len(published)})
  atomic_json(PAPER/'corrected_primary_results_audit.json',audit)
  (PAPER/'CORRECTED_RESULTS_PENDING.md').unlink(missing_ok=True)
- (PAPER/'README.md').write_text('# Primary results with corrected confidence threshold\n\nConfidence below 0.70 is the intended review criterion; 0.30 was an inverse-threshold implementation error. The Abstract, Methods, Results, Discussion, figures and appendices use corrected review outputs. Initial classifications, encoder/model choices and the 300-code review cap are unchanged. Original 0.30 results remain in ../jamia_open_final_results_20261214/.\n')
+ (PAPER/'README.md').write_text('# Primary results with corrected confidence threshold\n\nConfidence below 0.70 is the intended review criterion; 0.30 was an inverse-threshold implementation error. The Abstract, Methods, Results, Discussion, figures and appendices use corrected review outputs. Initial classifications, encoder/model choices and the 300-code review cap are unchanged. Original 0.30 manuscript versions are preserved in legacy/history.zip (see legacy/manifest.json).\n')
  atomic_json(OUT/'publication_status.json',{'status':'complete','manuscript':str((PAPER/'main.pdf').relative_to(ROOT)),'updated_at':__import__('datetime').datetime.now(__import__('datetime').timezone.utc).isoformat()})
  print('Published corrected primary results:',PAPER/'main.pdf',flush=True)
 

@@ -1,0 +1,91 @@
+\subsection{Dataset}
+
+The terminology corpus contains 619,527 codes across six terminologies. The 21 updated EDF/reference pairs comprise seven validation and fourteen retrospective test EDFs. Together they contain 7,000 evaluated Narrow reference codes, ranging from 3 to 2,585 per EDF (Figure~\ref{fig:study-dataset}). These corpus-present reference codes define the recall denominator, including codes never classified. EDF and reference version 02 were selected where available; folders without reference CSVs were skipped.
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\textwidth]{study_dataset_counts.pdf}
+\caption{Evaluated Narrow reference-code counts for the seven validation and fourteen retrospective test EDFs. Counts are deduplicated code--vocabulary pairs present in the study terminology corpus. The horizontal axis is logarithmic; labels give exact counts.}
+\label{fig:study-dataset}
+\end{figure*}
+
+\subsection{Phase 1: validation and design choices}
+
+\subsubsection{Ranking}
+
+MiniLM selected 30:70 lexical/semantic weighting by equally weighted mean validation average precision (0.642); OpenAI embeddings selected 45:55 (0.643). At 50:50, mean AP was 0.638 for MiniLM and 0.641 for OpenAI (Figure~\ref{fig:study-retrieval}). Both encoders used the same updated EDF query strings, reference lists and corpus. Appendix Figures A1 and A2 report the weight sweeps and retrieval recall.
+
+Using the same selected OpenAI Decisions preliminary model and GPT-6.1 Sol reviewer, mean post-review F1 was 81.3\% with MiniLM 50:50, 83.3\% with MiniLM 30:70, 85.6\% with OpenAI 50:50, 85.8\% with OpenAI 45:55. Appendix Figure A4 and Tables A10--A11 give the controlled embedding comparison. The local branch retains MiniLM 30:70, and the proprietary branch uses OpenAI 45:55 throughout the component and final-pipeline comparisons.
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\textwidth]{study_retrieval.pdf}
+\caption{Phase 1: average precision for MiniLM and OpenAI embeddings on the same seven updated validation EDF/reference pairs and corpus. Weights are BM25:semantic; AP optimum denotes selection from the same 21 tested weights. Average weights EDFs equally.}
+\label{fig:study-retrieval}
+\end{figure*}
+
+\subsubsection{Preliminary decisions}
+
+Mean EDF F1 was 83.19\% for Jev 1.14.0, 84.46\% for OpenAI Decisions, 74.10\% for JPT-4B (Figure~\ref{fig:study-decision_models}). OpenAI Decisions was selected for the proprietary branch; JPT-4B supplies the local branch. Jev and OpenAI Decisions used the same OpenAI 45:55 ranking; JPT-4B used the local MiniLM 30:70 ranking. All models used the same seven updated EDFs, reference lists, corpus and stopping rules. Appendix Table A4 gives the per-EDF metrics. Laya remains excluded from selection.
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\textwidth]{study_decision_models.pdf}
+\caption{Phase 1, preliminary decisions: recall, precision and F1 on the same updated validation data. The proprietary comparison uses OpenAI embeddings at 45:55 for both Jev 1.14.0 and GPT-6 Luna Decisions. JPT-4B uses MiniLM 30:70, matching the fully local branch. Average weights EDFs equally; the encoders intentionally differ by branch.}
+\label{fig:study-decision_models}
+\end{figure*}
+
+\subsubsection{Selective review}
+
+Reviewing the same selected OpenAI Decisions outputs yielded mean F1 values of 85.6\% for GPT-6 Luna, 85.8\% for GPT-6.1 Sol, 86.0\% for Qwen3.5-9B (8-bit) (Figure~\ref{fig:study-review_overall}). GPT-6.1 Sol was retained as the proprietary reviewer; model choices were fixed before correcting the review threshold. For the local pipeline, Qwen reviewed JPT-4B decisions under the same MiniLM 30:70 configuration used in Figures~\ref{fig:study-decision_models} and~\ref{fig:study-mapping_branches}. Mean F1 changed from 74.1\% to 79.9\%. Appendix Figure A3 shows this branch-compatible review comparison; Tables A2--A3 give metrics and confusion counts.
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\textwidth]{study_review_overall.pdf}
+\caption{Phase 1, selective review: all three reviewers assess the same selected proprietary preliminary outputs, ranked with OpenAI embeddings at 45:55. The separate branch-compatible Qwen review of JPT-4B uses MiniLM 30:70 (Appendix Figure A3). All comparisons use the same seven updated validation EDF/reference pairs. Review uses confidence below 0.70, at most 300 candidates per EDF and reasoning enabled.}
+\label{fig:study-review_overall}
+\end{figure*}
+
+\subsubsection{Final pipelines and optional parallel retrieval}
+
+Figure~\ref{fig:study-mapping_branches} compares each selected full pipeline with the same pipeline plus optional parallel CodeMapper retrieval. The proprietary pipeline uses OpenAI 45:55, OpenAI Decisions and GPT-6.1 Sol; the fully local model steps use MiniLM 30:70, JPT-4B and Qwen3.5-9B. These are the same branch-specific inputs, model revisions and settings used in the preceding component figures.
+
+With parallel CodeMapper retrieval, proprietary mean recall changed from 88.69\% to 89.36\%, precision from 85.54\% to 85.56\%, and F1 from 85.80\% to 86.13\%. For the local pipeline, recall changed from 83.81\% to 89.11\%, precision from 77.40\% to 79.42\%, and F1 from 79.88\% to 83.30\%.
+
+Shared preliminary decisions are held fixed, and identical complete review requests reuse saved answers. Additional candidates receive full EDF-based classification and the same selective-review policy. These single-run development comparisons do not quantify repeated-run uncertainty.
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\textwidth]{study_mapping_branches.pdf}
+\caption{Phase 1: selected final pipelines with and without optional parallel CodeMapper retrieval. The proprietary pipeline uses OpenAI embeddings (45:55 BM25:semantic), OpenAI Decisions and GPT-6.1 Sol. The local pipeline uses MiniLM 30:70, JPT-4B and Qwen3.5-9B. All four series use the same updated validation EDFs, reference lists and study corpus. Hatched bars add name/synonym CodeMapper recognition and one narrower-concept round before classification/review. Local describes model execution; optional CodeMapper is hosted. Average weights the seven EDFs equally.}
+\label{fig:study-mapping_branches}
+\end{figure*}
+
+\subsection{Phase 2: retrospective test across fourteen EDFs}
+
+Both frozen pipelines were evaluated on the same fourteen updated test EDF/reference pairs, including parallel CodeMapper retrieval and the corrected 0.70 review threshold. Across EDFs, mean F1 changed from 79.0\% after classification to 80.5\% after review in the proprietary branch, and from 79.3\% to 82.4\% in the local branch. Final mean recall and precision were 73.7\% and 94.5\% for the proprietary pipeline, and 79.2\% and 88.8\% for the local pipeline (Figure~\ref{fig:study-provisional_test}).
+
+Means weight the fourteen EDFs equally; F1 is calculated per EDF before averaging. Appendix Table A5 reports per-EDF results and confusion counts. Appendix Figure A8 shows final per-EDF recall, precision and F1 for both pipelines including parallel CodeMapper retrieval. These phenotypes had prior developmental or exploratory exposure and do not constitute an independent hold-out.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.48\textwidth]{study_provisional_test.pdf}
+\caption{Phase 2: mean recall, precision and F1 across fourteen updated test EDFs after classification and selective review, including parallel CodeMapper retrieval in both branches. Each EDF receives equal weight; these are single-run retrospective tests.}
+\label{fig:study-provisional_test}
+\end{figure}
+
+\subsection{Phase 3: published phenotype benchmark}
+
+Both pipelines were evaluated on seven published phenotypes and two corpus scopes, including parallel CodeMapper retrieval and the corrected 0.70 review threshold. Figure~\ref{fig:study-published_benchmark} shows mean recall, precision and F1 across the seven phenotypes for each corpus scope, comparing our pipelines with Gemini 3 Pro, the published model with the highest overall mean F1. Recall uses required reference codes; precision accepts required or optional codes. Appendix Figures A5--A7 show the phenotype-level recall, precision and F1 results, respectively. Appendix Table~\ref{tab:study-benchmark} retains our detailed results.
+
+On the full corpus, mean F1 was 95.6\% for the proprietary pipeline and 71.0\% for the local pipeline, compared with 90.8\% for Gemini 3 Pro. On the Read-only corpus, the respective values were 98.4\%, 67.9\% and 99.0\%.
+
+Gemini 3 Pro was selected once using the highest overall mean F1 across both scopes and all seven phenotypes. The 168 archived primary RAG submissions from all four published models were rescored against common references. Published metrics are calculated per run before averaging three runs per phenotype; our pipelines have one run per configuration. Appendix Tables A6--A9 retain grading, reference and identifier-formatting audits.
+
+\begin{figure*}[tbp]
+\centering
+\includegraphics[width=\textwidth]{study_published_benchmark.pdf}
+\caption{Phase 3: mean recall, precision and F1 across seven published benchmark phenotypes, separately for the full CPRD and Read-only corpora. Recall uses required reference codes; precision accepts required or optional codes. Each phenotype receives equal weight; F1 is calculated per run before averaging. Gemini 3 Pro was selected once by overall mean F1 across both scopes. Its metrics average three runs per phenotype; our pipelines have one run per configuration. Phenotype-level results appear in Appendix Figures A5--A7.}
+\label{fig:study-published_benchmark}
+\end{figure*}
+

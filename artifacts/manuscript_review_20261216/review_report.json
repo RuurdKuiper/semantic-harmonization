@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "pages_before": 46,
+  "pages_after": 42,
+  "main_figures": 9,
+  "appendix_tables": 14,
+  "appendix_figures": 8,
+  "standalone_appendix_sections": 5,
+  "verified_numerical_table_rows": 154,
+  "main_figure_pages": {
+    "1": 2,
+    "2": 3,
+    "3": 5,
+    "4": 6,
+    "5": 7,
+    "6": 8,
+    "7": 9,
+    "8": 11,
+    "9": 12
+  },
+  "pdf_sha256": {
+    "main.pdf": "b565add2c9c0778dc8b974f47b1da48a5a79e40a2490f4b39749eddfc29e46da",
+    "review.pdf": "ba97509f57a13ad6f3fd951213059aaf0db596f056974e48286cc141754f51ae"
+  },
+  "changes": [
+    "Clarified 7,000 code--phenotype memberships, permitting overlap across EDFs.",
+    "Added full CPRD (291,711) and Read-only (105,349) corpus sizes.",
+    "Clarified Sol selection among hosted reviewers.",
+    "Made differing EDF/benchmark precision definitions explicit in Discussion.",
+    "Made parallel CodeMapper explicit in the Phase 3 figure caption.",
+    "Expanded guiding text for appendix metrics, confusion counts, stage definitions, reference outcomes and benchmark grades.",
+    "Corrected model-prompt quotation marks and obsolete Streamlit availability wording.",
+    "Removed an empty appendix divider, combined short adjacent tables, kept table headings with their content, and removed artificial vertical stretching."
+  ],
+  "removed_scientific_items": [],
+  "unresolved_author_items": [
+    "Corresponding author and email",
+    "Detailed contribution roles",
+    "Funding and conflict disclosures",
+    "Institutional ethics determination and data permissions",
+    "Acknowledgments and final AI-use disclosure approval"
+  ],
+  "layout_note": "Full-width detailed plots retain space below them to preserve label legibility. The review layout retains a template-generated 12pt title-box warning; the rendered title is visually intact."
+}

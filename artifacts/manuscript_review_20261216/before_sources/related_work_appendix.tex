@@ -1,0 +1,26 @@
+\clearpage\begingroup\renewcommand{\thetable}{A14}
+\begin{table}[!htbp]
+\centering
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\caption{Related approaches by task, evaluation and comparison with this study. CUI, UMLS concept unique identifier; OMOP, Observational Medical Outcomes Partnership.}
+\label{tab:related-work}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.14\textwidth}>{\raggedright\arraybackslash}p{0.28\textwidth}>{\raggedright\arraybackslash}p{0.28\textwidth}>{\raggedright\arraybackslash}p{0.22\textwidth}}
+\toprule
+Study & Task and approach & Evaluation & Comparison with this study \\
+\midrule
+Matthewman et al.\cite{matthewman2026} & Native-code codelists; LLM-directed retrieval and assembly. & Seven phenotypes; two corpus scopes; three RAG runs per model. & Matched benchmark; archived outputs rescored against common references. \\[4pt]
+CUI-Curate\cite{blake2026} & UMLS CUI sets; semantic retrieval, graph expansion and LLM filtering. & Five concepts; repeated runs; clinician-adjudicated references. & Different identifier unit; filtering recall is conditional on retrieval. \\[4pt]
+Chen et al.\cite{chen2026} & OMOP concept sets; agent-directed terminology tools and procedural guidance. & 22 development and 457 silver-test concept--terminology pairs; retrieval and cohort agreement. & Includes drugs and measurements; patient agreement is a different endpoint. \\[4pt]
+Phenotype\-Refiner\cite{houghtaling2026} & Executable OMOP cohorts; specification, retrieval and diagnostic refinement. & Showcase runtime/cost and diagnostic observations; no independent accuracy validation. & Broader task; code-level accuracy does not establish cohort validity. \\[4pt]
+DARWIN EU\cite{rijnbeek2026} & Clinical descriptions, concept sets and executable cohorts; expert-reviewed generation. & Protocol: eight planned phenotypes and four databases; results unavailable in inspected materials. & Overlapping concept-set task; matched definitions needed for comparison. \\[4pt]
+Present study & Native codes in six terminologies; hybrid ranking, constrained classification and selective review; optional parallel retrieval. & Seven validation EDFs; fourteen retrospective test EDFs; seven-phenotype published benchmark. & Stage-level evaluation; independent clinical validation and workload assessment remain outstanding. \\
+\bottomrule
+\end{tabular}
+\end{table}
+\endgroup
+
+CUI-Curate's filtering evaluation conditions the reference on retrieved candidates; its reported retention of at least 95\% of definitive concepts therefore differs from our end-to-end recall denominator. Chen et al. report Recall@100 of 96.5\% on development data and 83.5\% on the silver benchmark. Their cohort recall of 99.8\% measures agreement with patients selected by reference concept sets, rather than chart-adjudicated disease status.\cite{blake2026,chen2026} Neither result can be ranked directly against our final-list metrics. Positive reference sets alone also do not recover all submitted false positives or variation across runs.
+
+Earlier evaluations of generated phenotype logic likewise emphasise the need for clinical and informatics review.\cite{tekumalla2024,phenotyping2024} The ICPC selector benchmark provides a related candidate-selection design, but matching an individual clinical expression and assembling a comprehensive phenotype codelist have different coverage requirements.\cite{almeida2026}
+\clearpage

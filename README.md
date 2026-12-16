@@ -2,6 +2,12 @@
 
 Browser app: https://ruurdkuiper.github.io/semantic-harmonization/
 
+## Current manuscript and research results
+
+The current local preprint is [the corrected-threshold manuscript](manuscript/preprint_corrected_threshold_20261215/main.pdf), with [editable sources and build instructions](manuscript/README.md). Its primary results use the 0.70 selective-review threshold. The browser deployment and historical command-line examples below have separate configurations.
+
+See the [repository guide](REPOSITORY_GUIDE.md) for the current result folders, retained historical dependencies and regenerable build outputs.
+
 The new **browser app with MiniLM or OpenAI ranking** can run retrieval on the visitor's computer and
 be hosted on GitHub Pages. It downloads precomputed terminology packs, never
 builds corpus embeddings, and uses a separate small API for classification and
@@ -100,9 +106,9 @@ Run the paired eight-EDF experiment:
 The [7 October 2026 experimental report](experiments/codemapper_edfs_report.md)
 compares Jev, GPT review, and direct mapping expansion on all eight EDFs.
 
-The [JAMIA Open manuscript draft](manuscript/jamia_open/README.md) includes a
-two-column PDF, editable LaTeX, figures, supplementary tables, and a separate
-double-spaced review copy.
+Older drafts and superseded analyses are consolidated into the current
+preprint's legacy archive. See [the manuscript index](manuscript/README.md) and
+[artefact index](artifacts/README.md).
 
 ```bash
 .venv/bin/python scripts/run_codemapper_experiment.py
@@ -115,6 +121,10 @@ corpus with adaptive stopping, without a hard top-k cap. Stage codelists,
 provenance, metrics, and a concise report are written to
 `results/experiments/codemapper_edfs/`. Completed EDFs are reused on rerun if
 configuration and source hashes match; use `--output-dir` for a fresh repetition.
+
+This October development experiment retains its original settings, including
+the 0.30 threshold and post-review mapping. It does not reproduce the current
+paper's 0.70 threshold and parallel CodeMapper pathway.
 
 ## Setup
 

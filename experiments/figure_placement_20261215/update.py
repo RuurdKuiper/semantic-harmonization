@@ -68,7 +68,9 @@ def main():
     print('Main-PDF figure pages:',pages)
     hashes={name:sha(PAPER/name) for name in ['main.pdf','review.pdf']}
     for name in ['final_results_audit.json','consistency_audit.json','sima_merge_audit.json']:
-        path=PAPER/name;value=json.loads(path.read_text());value['pdf_sha256']=hashes
+        path=PAPER/name
+        if not path.exists():continue
+        value=json.loads(path.read_text());value['pdf_sha256']=hashes
         value['figure_placement_update']='figure_placement_audit_20261215.json';path.write_text(json.dumps(value,indent=2)+'\n')
     audit.update(status='complete',pdf_sha256=hashes,main_pdf_figure_pages=pages)
     (PAPER/'figure_placement_audit_20261215.json').write_text(json.dumps(audit,indent=2)+'\n')

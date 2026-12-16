@@ -1,0 +1,15 @@
+{
+  "source_sha256": {
+    "results/experiments/corrected_threshold_20261215/benchmark_metrics.csv": "94662a23c3ab86f80cad828c2f0c15d8b05fc320ec3e4f07550f0468114ebc11",
+    "results/experiments/corrected_threshold_20261215/published_metrics.csv": "210aa0d0f7e75eb1ee33a6f1d20c1c3a7d0d806c33b14e0c37fb517231a2d8fd"
+  },
+  "our_runs": 28,
+  "published_runs": 168,
+  "plot_comparator": "gemini-3-pro-preview",
+  "strict_best_comparator": "gemini-3-pro-preview",
+  "formula": "TP = predicted required; FP = all other predictions, including optional; FN = missing required; F1 = 2*TP/(predicted_total+required_total)",
+  "averaging": "F1 per run, then mean across repeats, then equally across phenotypes and corpus scopes.",
+  "checks": "Counts valid; recall unchanged; strict precision and F1 never increase; original F1 reproduced.",
+  "model_calls": 0,
+  "manuscript_modified": false
+}
