@@ -262,7 +262,7 @@
     },
     "Table A13": {
       "file": "benchmark_table_appendix.tex",
-      "title": "Published-benchmark results after selective review, including parallel CodeMapper retrieval in both branches. Recall uses required references; precision accepts required or optional codes. Required is the number of reference positives in that corpus. Whole-list grades are C (all required codes, no reference-negative additions), P (all required codes with reference-negative additions), or I (one or more required codes missing).",
+      "title": "Published-benchmark results after selective review.",
       "main_text_references": [
         {
           "file": "study_results.tex",
@@ -273,7 +273,7 @@
     },
     "Table A14": {
       "file": "related_work_appendix.tex",
-      "title": "Related approaches by task, evaluation and comparison with this study. Read across each row to distinguish output units, study designs and limits of direct performance comparisons. CUI, UMLS concept unique identifier; OMOP, Observational Medical Outcomes Partnership.",
+      "title": "Related approaches by task, evaluation and comparison with this study.",
       "main_text_references": [
         {
           "file": "related_work.tex",

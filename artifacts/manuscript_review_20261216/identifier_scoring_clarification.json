@@ -1,0 +1,18 @@
+{
+  "methods": {
+    "before": "This deterministic grading differs from the model-based grading in the published study.",
+    "after": "Matthewman et al. used an LLM judge to grade whole codelists; our rescoring uses deterministic identifier matching."
+  },
+  "table_a9": {
+    "before": "Each row averages the same 21 published submissions. Strict scoring requires literal browser identifiers. Normalized scoring additionally accepts missing ESCT carets and Read trailing-dot padding when the alias identifies one browser entry in scope. Alias rules are based on the browser, independently of reference labels; case and code spelling are preserved. Native SNOMED identifiers are outside these formatting rules. Changed runs contain at least one normalized identifier. All original submissions and both scoring versions are retained.\n\nFor example, restoring ESCT carets changes the second Gemini 3 Flash full-corpus eosinophilic oesophagitis submission from 33.3\\% to 100\\% required-code recall. Its three primary recall scores after normalisation are 0\\%, 100\\% and 100\\%; the first submission is empty. These are verified formatting variants also accepted by the original evaluator in inspected cases. Native SNOMED identifiers were not translated because one concept identifier can correspond to multiple browser entries, changing the evaluation unit. An unresolved submitted identifier may therefore represent an alternative terminology identifier rather than a clinically incorrect concept. Reference changes, individual run scores and the aggregate formatting sensitivity are documented separately in Tables A7, A8 and A9.\n",
+    "after": "Each row averages the same 21 published submissions. R is recall of required reference codes; P is precision accepting required or optional codes. Strict R and Strict P require exact browser identifiers. Norm. R and Norm. P additionally accept verified formatting variants: missing ESCT caret prefixes (\\texttt{\\^{}}) and omitted Read trailing-dot padding, provided the variant identifies one browser entry in scope. These rules use the browser, independently of reference labels, and preserve case and code spelling. The main comparison uses the normalised scores; Changed runs counts submissions affected by normalisation.\n\nThis explicit normalisation was implemented for our rescoring. Matthewman et al.'s LLM judge also accepted formatting differences in inspected cases: it graded the second Gemini 3 Flash full-corpus eosinophilic oesophagitis submission as correct despite missing caret prefixes. Exact matching gives that submission 33.3\\% required-code recall; normalisation gives 100\\%. This supports accepting those verified variants, but does not establish that their judge applied identical rules consistently across submissions. Native SNOMED identifiers were not translated because one concept can correspond to multiple browser entries. All original submissions and both scoring versions are retained.\n"
+  },
+  "status": "complete",
+  "pdf_sha256": {
+    "main.pdf": "184326e304095c527158c994518f04fedd336c595ec92bddad2a1994ddacc11e",
+    "review.pdf": "645b180359085df99d554ebd65622999cd059cb2688cd9e27498d4e45962f9c4"
+  },
+  "numerical_results_changed": false,
+  "table_a9_page": 27,
+  "table_rows_verified": 154
+}

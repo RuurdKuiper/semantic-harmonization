@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "old_to_new_table_numbers": {
+    "1": 1,
+    "3": 2,
+    "9": 3,
+    "13": 4,
+    "14": 5
+  },
+  "removed_former_tables": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+  ],
+  "local_review_panel_removed": true,
+  "remaining_tables": 5,
+  "appendix_figures": 8,
+  "test_plot": "Figure A8, landscape, final reviewed + CodeMapper results only, average last",
+  "supplementary_folder": "additional_supplementary_material",
+  "scientific_results_unchanged": true,
+  "source_sha256": "3e4b7719fdfbbc9dd441cf9078c8e73af2dee4fc7beeb91be2901dcd537cbe6a"
+}

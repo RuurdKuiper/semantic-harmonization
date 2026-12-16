@@ -1,0 +1,115 @@
+table,row,verified
+A1,SNOMEDCT\_US,True
+A1,ICD10CM,True
+A1,RCD2,True
+A1,MDR,True
+A1,ICD9CM,True
+A1,ICPC,True
+A1,"CPRD Aurum, full corpus",True
+A1,"CPRD Aurum, Read-only subset",True
+A2,decision/ADEM/Jev 1.14.0,True
+A2,decision/ADEM/OpenAI Decisions,True
+A2,decision/ADEM/JPT-4B,True
+A2,decision/Acute myocardial infarction/Jev 1.14.0,True
+A2,decision/Acute myocardial infarction/OpenAI Decisions,True
+A2,decision/Acute myocardial infarction/JPT-4B,True
+A2,decision/Eczema vaccinatum/Jev 1.14.0,True
+A2,decision/Eczema vaccinatum/OpenAI Decisions,True
+A2,decision/Eczema vaccinatum/JPT-4B,True
+A2,decision/Erythema multiforme/Jev 1.14.0,True
+A2,decision/Erythema multiforme/OpenAI Decisions,True
+A2,decision/Erythema multiforme/JPT-4B,True
+A2,decision/Guillain–Barré syndrome/Jev 1.14.0,True
+A2,decision/Guillain–Barré syndrome/OpenAI Decisions,True
+A2,decision/Guillain–Barré syndrome/JPT-4B,True
+A2,decision/Kidney disease/Jev 1.14.0,True
+A2,decision/Kidney disease/OpenAI Decisions,True
+A2,decision/Kidney disease/JPT-4B,True
+A2,decision/Myocarditis/Jev 1.14.0,True
+A2,decision/Myocarditis/OpenAI Decisions,True
+A2,decision/Myocarditis/JPT-4B,True
+A2,review/ADEM/GPT-6 Luna,True
+A2,review/ADEM/GPT-6.1 Sol,True
+A2,review/ADEM/Qwen3.5-9B (8-bit),True
+A2,review/Acute myocardial infarction/GPT-6 Luna,True
+A2,review/Acute myocardial infarction/GPT-6.1 Sol,True
+A2,review/Acute myocardial infarction/Qwen3.5-9B (8-bit),True
+A2,review/Eczema vaccinatum/GPT-6 Luna,True
+A2,review/Eczema vaccinatum/GPT-6.1 Sol,True
+A2,review/Eczema vaccinatum/Qwen3.5-9B (8-bit),True
+A2,review/Erythema multiforme/GPT-6 Luna,True
+A2,review/Erythema multiforme/GPT-6.1 Sol,True
+A2,review/Erythema multiforme/Qwen3.5-9B (8-bit),True
+A2,review/Guillain–Barré syndrome/GPT-6 Luna,True
+A2,review/Guillain–Barré syndrome/GPT-6.1 Sol,True
+A2,review/Guillain–Barré syndrome/Qwen3.5-9B (8-bit),True
+A2,review/Kidney disease/GPT-6 Luna,True
+A2,review/Kidney disease/GPT-6.1 Sol,True
+A2,review/Kidney disease/Qwen3.5-9B (8-bit),True
+A2,review/Myocarditis/GPT-6 Luna,True
+A2,review/Myocarditis/GPT-6.1 Sol,True
+A2,review/Myocarditis/Qwen3.5-9B (8-bit),True
+A2,final/ADEM/Proprietary,True
+A2,final/ADEM/Proprietary + CodeMapper,True
+A2,final/Acute myocardial infarction/Proprietary,True
+A2,final/Acute myocardial infarction/Proprietary + CodeMapper,True
+A2,final/Eczema vaccinatum/Proprietary,True
+A2,final/Eczema vaccinatum/Proprietary + CodeMapper,True
+A2,final/Erythema multiforme/Proprietary,True
+A2,final/Erythema multiforme/Proprietary + CodeMapper,True
+A2,final/Guillain–Barré syndrome/Proprietary,True
+A2,final/Guillain–Barré syndrome/Proprietary + CodeMapper,True
+A2,final/Kidney disease/Proprietary,True
+A2,final/Kidney disease/Proprietary + CodeMapper,True
+A2,final/Myocarditis/Proprietary,True
+A2,final/Myocarditis/Proprietary + CodeMapper,True
+A2,final/ADEM/Local,True
+A2,final/ADEM/Local + CodeMapper,True
+A2,final/Acute myocardial infarction/Local,True
+A2,final/Acute myocardial infarction/Local + CodeMapper,True
+A2,final/Eczema vaccinatum/Local,True
+A2,final/Eczema vaccinatum/Local + CodeMapper,True
+A2,final/Erythema multiforme/Local,True
+A2,final/Erythema multiforme/Local + CodeMapper,True
+A2,final/Guillain–Barré syndrome/Local,True
+A2,final/Guillain–Barré syndrome/Local + CodeMapper,True
+A2,final/Kidney disease/Local,True
+A2,final/Kidney disease/Local + CodeMapper,True
+A2,final/Myocarditis/Local,True
+A2,final/Myocarditis/Local + CodeMapper,True
+A4,Atopic eczema/full/Local,True
+A4,Eosinophilic esophagitis/full/Local,True
+A4,Hidradenitis suppurativa/full/Local,True
+A4,Myocardial infarction/full/Local,True
+A4,Psoriasis/full/Local,True
+A4,Vascular dementia/full/Local,True
+A4,Wrist fracture/full/Local,True
+A4,Atopic eczema/read/Local,True
+A4,Eosinophilic esophagitis/read/Local,True
+A4,Hidradenitis suppurativa/read/Local,True
+A4,Myocardial infarction/read/Local,True
+A4,Psoriasis/read/Local,True
+A4,Vascular dementia/read/Local,True
+A4,Wrist fracture/read/Local,True
+A4,Atopic eczema/full/Proprietary,True
+A4,Eosinophilic esophagitis/full/Proprietary,True
+A4,Hidradenitis suppurativa/full/Proprietary,True
+A4,Myocardial infarction/full/Proprietary,True
+A4,Psoriasis/full/Proprietary,True
+A4,Vascular dementia/full/Proprietary,True
+A4,Wrist fracture/full/Proprietary,True
+A4,Atopic eczema/read/Proprietary,True
+A4,Eosinophilic esophagitis/read/Proprietary,True
+A4,Hidradenitis suppurativa/read/Proprietary,True
+A4,Myocardial infarction/read/Proprietary,True
+A4,Psoriasis/read/Proprietary,True
+A4,Vascular dementia/read/Proprietary,True
+A4,Wrist fracture/read/Proprietary,True
+A3,Gemini 3 Pro/full,True
+A3,Gemini 3 Pro/read,True
+A3,Gemini 3 Flash/full,True
+A3,Gemini 3 Flash/read,True
+A3,GPT-5.2/full,True
+A3,GPT-5.2/read,True
+A3,Claude Sonnet 4.6/full,True
+A3,Claude Sonnet 4.6/read,True

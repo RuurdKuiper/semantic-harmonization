@@ -200,6 +200,8 @@ def update_text_and_figures(frames,tests,benchmark,published):
 def publish():
  stage();ok,states=ready()
  if not ok:raise RuntimeError('Corrected grids incomplete: '+str(states))
+ from experiments.appendix_streamline_20261216.update import prepare_regeneration
+ prepare_regeneration(PAPER)
  from experiments.review_extension_20261215.run import verify
  for path in [OUT/'protocol.json',EXTENSION/'protocol.json',BENCHMARK/'protocol.json']:verify(json.loads(path.read_text())['source_hashes'])
  frames,tests,benchmark,published=corrected_results();validation_pages(frames)
@@ -218,6 +220,11 @@ def publish():
   text=path.read_text().replace('confidence below 0.3,','confidence below 0.70,').replace('confidence below 0.30','confidence below 0.70')
   path.write_text(text)
  placement(PAPER,redraw_counts=False)
+ # Retain the approved background-first appendix explanations on result rebuilds.
+ from experiments.manuscript_review_20261216.appendix_guidance import apply as appendix_guidance
+ appendix_guidance(PAPER)
+ from experiments.appendix_streamline_20261216.update import apply as streamline_appendix
+ streamline_appendix(PAPER)
  with (PAPER/'corrected_threshold_build.log').open('w') as log:
   subprocess.run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error','main.tex','review.tex'],cwd=PAPER,stdout=log,stderr=subprocess.STDOUT,check=True)
  for name in ['main.log','review.log']:

@@ -92,7 +92,9 @@ def inventory(target):
         text=texts[name];number=re.search(r'\\renewcommand\{\\thetable\}\{A(\d+)\}',text)[1]
         label=re.search(r'\\label\{([^}]+)\}',text)[1]
         label_targets[label]='Table A'+number
-        declared['Table A'+number]={'file':name,'title':re.search(r'\\caption\{([^}]+)',text)[1]}
+        title=re.search(r'\\caption\{([^}]+)',text)
+        if title is None:title=re.search(r'\\section\*\{Table A\d+\.\s*([^}]+)',text)
+        declared['Table A'+number]={'file':name,'title':title[1]}
     for name in MAIN:
         for line,value in enumerate(texts[name].splitlines(),1):
             location={'file':name,'line':line,'text':value}

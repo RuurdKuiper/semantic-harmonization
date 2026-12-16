@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "pdf_pages": 35,
+  "remaining_tables": 5,
+  "appendix_figures": 8,
+  "average_position": "right",
+  "numeric_table_rows_checked": 114,
+  "landscape_bar_values_checked": 90,
+  "final_pipelines_rescored": 42,
+  "edf_metric_rows_checked": 189,
+  "benchmark_rows_checked": 28,
+  "frozen_source_hashes_verified": 415,
+  "regeneration_roundtrip": "identical text ignoring whitespace",
+  "rendered_pages_checked": [
+    23,
+    24,
+    32
+  ],
+  "pdf_sha256": {
+    "main.pdf": "347e02f42ec6497e6a01055e84a560c35610ff25b7d79ad03dddc8622e7c25d2",
+    "review.pdf": "3370f679da89398f86f5d44c4474cfd02355c26afa6fbef905b8ba661330e3dd"
+  }
+}
