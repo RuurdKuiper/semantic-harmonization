@@ -5,6 +5,10 @@ import pandas as pd
 ROOT=Path(__file__).resolve().parents[2];P=ROOT/'manuscript/preprint_corrected_threshold_20261215';B=ROOT/'results/experiments/corrected_threshold_20261215';OUT=ROOT/'artifacts/manuscript_review_20261216'
 def norm(s):return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower())
 labels={'ADEM':'acute_disseminated_encephalomyelitis','Acute myocardial infarction':'acute_myocardial_infarction','Eczema vaccinatum':'eczema_vaccinatum','Erythema multiforme':'erythema_multiforme','Guillain–Barré syndrome':'guillain_barre','Kidney disease':'kidney_disease','Myocarditis':'myocarditis'}
+if (P/'appendix_organization_20261216.json').exists():
+ from experiments.appendix_organization_20261216.audit import audit
+ audit(P)
+ raise SystemExit(0)
 if (P/'appendix_structure_20261216.json').exists():
  from experiments.appendix_streamline_20261216.audit import audit
  audit(P)

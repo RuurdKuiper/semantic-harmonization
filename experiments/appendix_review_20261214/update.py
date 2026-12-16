@@ -81,6 +81,9 @@ def expand_numbers(mention):
 
 
 def inventory(target):
+    if (target/'appendix_organization_20261216.json').exists():
+        from experiments.appendix_organization_20261216.inventory import inventory as organised_inventory
+        return organised_inventory(target)
     texts={name:(target/name).read_text() for name in FILES if (target/name).exists()}
     declared={};refs={};sections={}
     for name,text in texts.items():

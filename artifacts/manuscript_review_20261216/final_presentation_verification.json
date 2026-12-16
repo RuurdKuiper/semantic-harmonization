@@ -19,5 +19,6 @@
   "pdf_sha256": {
     "main.pdf": "347e02f42ec6497e6a01055e84a560c35610ff25b7d79ad03dddc8622e7c25d2",
     "review.pdf": "3370f679da89398f86f5d44c4474cfd02355c26afa6fbef905b8ba661330e3dd"
-  }
+  },
+  "superseded_by": "appendix_organization_verification.json"
 }

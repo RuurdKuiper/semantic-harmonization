@@ -1,0 +1,275 @@
+{
+  "numbered_elements": {
+    "Table S1": {
+      "file": "appendix.tex",
+      "title": "Terminology sources and corpus sizes",
+      "main_text_references": [
+        {
+          "file": "methods_merged.tex",
+          "line": 10,
+          "text": "The terminology corpus was the searchable collection of code identifiers and descriptions from the six included terminologies: ICD-9-CM, ICD-10-CM, ICPC, SNOMED CT US, MedDRA and Read version 2. It comprised 619,527 distinct code--vocabulary pairs after preprocessing. Source identifiers and searchable-entry counts are reported in Appendix Table S1. The same six terminology exports were used in Phases 1 and 2; Phase 3 used the separate CPRD browser described below. Rows without a code or description were omitted, surrounding whitespace and quotes were trimmed, and parsed code-range rows were removed. Code identifiers were standardised and code--vocabulary pairs deduplicated, retaining the first description. Ranking used that description; separate terminology synonym, hierarchy and active-status fields were not loaded. The complete corpus of all six terminologies was used during Phase 1 and 2."
+        }
+      ]
+    },
+    "Table S2": {
+      "file": "appendix.tex",
+      "title": "Phase 3: formatting sensitivity",
+      "main_text_references": [
+        {
+          "file": "methods_merged.tex",
+          "line": 79,
+          "text": "We harmonised the reference lists by reconciling differences in code membership and required/optional labels between archived evaluation targets and the fixed lists, then restricting each list to its tested corpus. Appendix Table S2 shows identifier-formatting sensitivity; Original per-run outputs and grades are reported by Matthewman et al.\\cite{matthewman2026} Our per-run rescoring and original-versus-rescored grading summaries are retained in the additional supplementary material. Our pipelines had one run per configuration, whereas published code-level means used three runs. The comparison therefore describes complete model--workflow combinations under common references, without isolating the effect of workflow or model choice."
+        },
+        {
+          "file": "study_results.tex",
+          "line": 83,
+          "text": "Gemini 3 Pro was selected once using the highest overall mean F1 across both scopes and all seven phenotypes. The 168 archived primary RAG submissions from all four published models were rescored against common references. Published metrics are calculated per run before averaging three runs per phenotype; our pipelines have one run per configuration. Appendix Table S2 documents identifier-formatting sensitivity."
+        }
+      ]
+    },
+    "Table S3": {
+      "file": "appendix.tex",
+      "title": "Phase 1: per-EDF confusion counts",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 40,
+          "text": "Reviewing the same selected OpenAI Decisions outputs yielded mean F1 values of 85.6\\% for GPT-6 Luna, 85.8\\% for GPT-6.1 Sol, 86.0\\% for Qwen3.5-9B (8-bit) (Figure~\\ref{fig:study-review_overall}). GPT-6.1 Sol was retained as the best-performing hosted reviewer for the proprietary branch; model choices were fixed before correcting the review threshold. For the local pipeline, Qwen reviewed JPT-4B decisions under the same MiniLM 30:70 configuration used in Figures~\\ref{fig:study-decision_models} and~\\ref{fig:study-mapping_branches}. Mean F1 changed from 74.1\\% to 79.9\\%. Appendix Figure S4 shows this branch-compatible review comparison; Table S3 gives the underlying confusion counts."
+        }
+      ]
+    },
+    "Figure S1": {
+      "file": "appendix.tex",
+      "title": "Phase 1: MiniLM and OpenAI ranking-weight sweeps",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 16,
+          "text": "MiniLM selected 30:70 lexical/semantic weighting by equally weighted mean validation average precision (0.642); OpenAI embeddings selected 45:55 (0.643). At 50:50, mean AP was 0.638 for MiniLM and 0.641 for OpenAI (Figure~\\ref{fig:study-retrieval}). Both encoders used the same updated EDF query strings, reference lists and corpus. Appendix Figure S1 reports the full AP weight sweeps; Figure S2 provides supplementary reference-code coverage at fixed ranking cutoffs."
+        }
+      ]
+    },
+    "Figure S2": {
+      "file": "appendix.tex",
+      "title": "Phase 1: ranking coverage at fixed cutoffs",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 16,
+          "text": "MiniLM selected 30:70 lexical/semantic weighting by equally weighted mean validation average precision (0.642); OpenAI embeddings selected 45:55 (0.643). At 50:50, mean AP was 0.638 for MiniLM and 0.641 for OpenAI (Figure~\\ref{fig:study-retrieval}). Both encoders used the same updated EDF query strings, reference lists and corpus. Appendix Figure S1 reports the full AP weight sweeps; Figure S2 provides supplementary reference-code coverage at fixed ranking cutoffs."
+        }
+      ]
+    },
+    "Figure S3": {
+      "file": "appendix.tex",
+      "title": "Phase 1: controlled embedding comparison after selective review",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 18,
+          "text": "Using the same selected OpenAI Decisions preliminary model and GPT-6.1 Sol reviewer, mean post-review F1 was 81.3\\% with MiniLM 50:50, 83.3\\% with MiniLM 30:70, 85.6\\% with OpenAI 50:50, 85.8\\% with OpenAI 45:55. Appendix Figure S3 shows the controlled embedding comparison. The local branch retains MiniLM 30:70, and the proprietary branch uses OpenAI 45:55 throughout the component and final-pipeline comparisons."
+        }
+      ]
+    },
+    "Figure S4": {
+      "file": "appendix.tex",
+      "title": "Phase 1: local-pipeline selective review",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 40,
+          "text": "Reviewing the same selected OpenAI Decisions outputs yielded mean F1 values of 85.6\\% for GPT-6 Luna, 85.8\\% for GPT-6.1 Sol, 86.0\\% for Qwen3.5-9B (8-bit) (Figure~\\ref{fig:study-review_overall}). GPT-6.1 Sol was retained as the best-performing hosted reviewer for the proprietary branch; model choices were fixed before correcting the review threshold. For the local pipeline, Qwen reviewed JPT-4B decisions under the same MiniLM 30:70 configuration used in Figures~\\ref{fig:study-decision_models} and~\\ref{fig:study-mapping_branches}. Mean F1 changed from 74.1\\% to 79.9\\%. Appendix Figure S4 shows this branch-compatible review comparison; Table S3 gives the underlying confusion counts."
+        },
+        {
+          "file": "study_results.tex",
+          "line": 45,
+          "text": "\\caption{Phase 1, selective review: all three reviewers assess the same selected proprietary preliminary outputs, ranked with OpenAI embeddings at 45:55. The separate branch-compatible Qwen review of JPT-4B uses MiniLM 30:70 (Appendix Figure S4). All comparisons use the same seven updated validation EDF/reference pairs. Review uses confidence below 0.70, at most 300 candidates per EDF and reasoning enabled.}"
+        }
+      ]
+    },
+    "Figure S5": {
+      "file": "appendix.tex",
+      "title": "Phase 2: final per-EDF recall, precision and F1",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 68,
+          "text": "Means weight the fourteen EDFs equally; F1 is calculated per EDF before averaging. Appendix Figure S5 shows final per-EDF recall, precision and F1 for both pipelines including parallel CodeMapper retrieval. These phenotypes had prior developmental or exploratory exposure and do not constitute an independent hold-out."
+        }
+      ]
+    },
+    "Figure S6": {
+      "file": "appendix.tex",
+      "title": "Phase 3: phenotype-level recall",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 79,
+          "text": "Both pipelines were evaluated on seven published phenotypes and two corpus scopes, including parallel CodeMapper retrieval and the corrected 0.70 review threshold. Figure~\\ref{fig:study-published_benchmark} shows mean recall, precision and F1 across the seven phenotypes for each corpus scope, comparing our pipelines with Gemini 3 Pro, the published model with the highest overall mean F1. Recall uses required reference codes; precision accepts required or optional codes. Appendix Figures S6--S8 show the phenotype-level recall, precision and F1 results, respectively. Appendix Table~\\ref{tab:study-benchmark} retains our detailed results."
+        },
+        {
+          "file": "study_results.tex",
+          "line": 88,
+          "text": "\\caption{Phase 3: mean recall, precision and F1 across seven published benchmark phenotypes, separately for the full CPRD and Read-only corpora. Both study pipelines include parallel CodeMapper retrieval. Recall uses required reference codes; precision accepts required or optional codes. Each phenotype receives equal weight; F1 is calculated per run before averaging. Gemini 3 Pro was selected once by overall mean F1 across both scopes. Its metrics average three runs per phenotype; our pipelines have one run per configuration. Phenotype-level results appear in Appendix Figures S6--S8.}"
+        }
+      ]
+    },
+    "Figure S7": {
+      "file": "appendix.tex",
+      "title": "Phase 3: phenotype-level precision",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 79,
+          "text": "Both pipelines were evaluated on seven published phenotypes and two corpus scopes, including parallel CodeMapper retrieval and the corrected 0.70 review threshold. Figure~\\ref{fig:study-published_benchmark} shows mean recall, precision and F1 across the seven phenotypes for each corpus scope, comparing our pipelines with Gemini 3 Pro, the published model with the highest overall mean F1. Recall uses required reference codes; precision accepts required or optional codes. Appendix Figures S6--S8 show the phenotype-level recall, precision and F1 results, respectively. Appendix Table~\\ref{tab:study-benchmark} retains our detailed results."
+        },
+        {
+          "file": "study_results.tex",
+          "line": 88,
+          "text": "\\caption{Phase 3: mean recall, precision and F1 across seven published benchmark phenotypes, separately for the full CPRD and Read-only corpora. Both study pipelines include parallel CodeMapper retrieval. Recall uses required reference codes; precision accepts required or optional codes. Each phenotype receives equal weight; F1 is calculated per run before averaging. Gemini 3 Pro was selected once by overall mean F1 across both scopes. Its metrics average three runs per phenotype; our pipelines have one run per configuration. Phenotype-level results appear in Appendix Figures S6--S8.}"
+        }
+      ]
+    },
+    "Figure S8": {
+      "file": "appendix.tex",
+      "title": "Phase 3: phenotype-level F1",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 79,
+          "text": "Both pipelines were evaluated on seven published phenotypes and two corpus scopes, including parallel CodeMapper retrieval and the corrected 0.70 review threshold. Figure~\\ref{fig:study-published_benchmark} shows mean recall, precision and F1 across the seven phenotypes for each corpus scope, comparing our pipelines with Gemini 3 Pro, the published model with the highest overall mean F1. Recall uses required reference codes; precision accepts required or optional codes. Appendix Figures S6--S8 show the phenotype-level recall, precision and F1 results, respectively. Appendix Table~\\ref{tab:study-benchmark} retains our detailed results."
+        },
+        {
+          "file": "study_results.tex",
+          "line": 88,
+          "text": "\\caption{Phase 3: mean recall, precision and F1 across seven published benchmark phenotypes, separately for the full CPRD and Read-only corpora. Both study pipelines include parallel CodeMapper retrieval. Recall uses required reference codes; precision accepts required or optional codes. Each phenotype receives equal weight; F1 is calculated per run before averaging. Gemini 3 Pro was selected once by overall mean F1 across both scopes. Its metrics average three runs per phenotype; our pipelines have one run per configuration. Phenotype-level results appear in Appendix Figures S6--S8.}"
+        }
+      ]
+    },
+    "Table S4": {
+      "file": "benchmark_table_appendix.tex",
+      "title": "Phase 3: published-benchmark results after selective review",
+      "main_text_references": [
+        {
+          "file": "study_results.tex",
+          "line": 79,
+          "text": "Both pipelines were evaluated on seven published phenotypes and two corpus scopes, including parallel CodeMapper retrieval and the corrected 0.70 review threshold. Figure~\\ref{fig:study-published_benchmark} shows mean recall, precision and F1 across the seven phenotypes for each corpus scope, comparing our pipelines with Gemini 3 Pro, the published model with the highest overall mean F1. Recall uses required reference codes; precision accepts required or optional codes. Appendix Figures S6--S8 show the phenotype-level recall, precision and F1 results, respectively. Appendix Table~\\ref{tab:study-benchmark} retains our detailed results."
+        }
+      ]
+    },
+    "Table S5": {
+      "file": "related_work_appendix.tex",
+      "title": "Related approaches by task, evaluation and comparison with this study",
+      "main_text_references": [
+        {
+          "file": "related_work.tex",
+          "line": 2,
+          "text": "Matthewman et al. and Chen et al. address codelist or concept-set authoring; CUI-Curate selects UMLS concepts for NLP, while PhenotypeRefiner and DARWIN EU extend concept selection to executable cohorts.\\cite{matthewman2026,chen2026,blake2026,houghtaling2026,rijnbeek2026} Their output units and evaluation targets differ (Appendix Table~\\ref{tab:related-work})."
+        }
+      ]
+    }
+  },
+  "standalone_sections": {
+    "app:ranking-metrics": {
+      "appendix": "A",
+      "main_text_references": [
+        {
+          "file": "methods_merged.tex",
+          "line": 60,
+          "text": "Ranking quality was assessed by average precision (AP): precision was calculated at each rank occupied by an evaluated Narrow reference code and averaged over those reference codes. AP therefore rewards placing relevant codes early in the ranking.\\cite{manning2008ir} Mean average precision (MAP) averaged AP across the seven validation EDFs, giving each EDF equal weight. The lexical weight with the highest MAP was selected. Coverage at fixed ranking cutoffs was assessed as a supplementary measure. \\hyperlink{app:ranking-metrics}{Appendix A} defines AP and the classification and final-codelist metrics, with a concise AP example."
+        }
+      ]
+    },
+    "app:example-edf": {
+      "appendix": "B",
+      "main_text_references": [
+        {
+          "file": "edf_preparation_merged.tex",
+          "line": 8,
+          "text": "\\hyperlink{app:example-edf}{Appendix B} reproduces a complete populated acute myocardial infarction specification. Exact EDF and reference-file versions used for the current analyses are retained in the input manifests."
+        }
+      ]
+    },
+    "app:edf-fields": {
+      "appendix": "C",
+      "main_text_references": [
+        {
+          "file": "methods_merged.tex",
+          "line": 30,
+          "text": "The ranking stage combined lexical matching and embedding-based semantic similarity. BM25 was used for lexical matching. The BM25 query concatenated the preferred phenotype name and distinct EDF synonyms and matched them to codelist descriptions. Queries and indexed descriptions were lowercased, punctuation was replaced by spaces, and whitespace-delimited tokens of more than one character were retained, without stemming or lemmatisation. The semantic query concatenated labelled fields from the reviewed EDF: preferred name, Narrow definition and rules, synonyms, candidate anchor codes, morphology and anatomical location, when present. Exclusion criteria were omitted from this embedding query to avoid prioritising concepts mentioned only as exclusions. The general definition and inclusion-criteria fields were also omitted from ranking; the embedding query used the dedicated Narrow definition and Narrow rules. \\hyperlink{app:edf-fields}{Appendix C} gives the complete field-by-field allocation to lexical ranking, semantic ranking and classification. "
+        }
+      ]
+    },
+    "app:execution-details": {
+      "appendix": "D",
+      "main_text_references": [
+        {
+          "file": "methods_merged.tex",
+          "line": 43,
+          "text": "Model responses were checked for valid structure and complete candidate coverage before scoring. Implementation settings and recovery procedures are reported in \\hyperlink{app:execution-details}{Appendix D}. Classification and selective-review prompt templates are reproduced in \\hyperlink{app:model-prompts}{Appendix E}."
+        },
+        {
+          "file": "study_model_provenance.tex",
+          "line": 3,
+          "text": "All validation, retrospective-test and renewed benchmark analyses use fixed model identifiers \\texttt{jev-1.14.0}, \\texttt{gpt-6-luna} and \\texttt{gpt-6.1-sol}, with pinned revisions of JPT-4B, Qwen3.5-9B-8bit and MiniLM. The local branch retains MiniLM 30:70 and the proprietary branch OpenAI text-embedding-3-large at 45:55. EDFs, reference files and configurations are versioned; provider-returned model identifiers and execution dates are archived. Exact revisions, checkpoint-reuse criteria and execution details are provided in \\hyperlink{app:execution-details}{Appendix D}."
+        }
+      ]
+    },
+    "app:model-prompts": {
+      "appendix": "E",
+      "main_text_references": [
+        {
+          "file": "methods_merged.tex",
+          "line": 43,
+          "text": "Model responses were checked for valid structure and complete candidate coverage before scoring. Implementation settings and recovery procedures are reported in \\hyperlink{app:execution-details}{Appendix D}. Classification and selective-review prompt templates are reproduced in \\hyperlink{app:model-prompts}{Appendix E}."
+        }
+      ]
+    }
+  },
+  "unreferenced_elements": [],
+  "references_to_absent_elements": [],
+  "first_citation_order": {
+    "Table": [
+      "Table S1",
+      "Table S2",
+      "Table S3",
+      "Table S4",
+      "Table S5"
+    ],
+    "Figure": [
+      "Figure S1",
+      "Figure S2",
+      "Figure S3",
+      "Figure S4",
+      "Figure S5",
+      "Figure S6",
+      "Figure S7",
+      "Figure S8"
+    ]
+  },
+  "text_appendix_first_citation_order": [
+    "B",
+    "C",
+    "D",
+    "E",
+    "A"
+  ],
+  "table_first_citations_in_order": true,
+  "figure_first_citations_in_order": true,
+  "generic_additional_material_listing_counted_as_reference": false,
+  "status": "complete",
+  "checked_table_rows": 114,
+  "landscape_bar_values_checked": 90,
+  "metrics_appendix_first_by_author_preference": true,
+  "pdf_pages": 35,
+  "tn_wording": "TN definition retained in Appendix A and Table S3 guidance; removed from main Methods; Possible, Exclude and unlisted model exclusions all count as TN; unclassified codes do not.",
+  "tn_scoring_check": "passed",
+  "regeneration_roundtrip": "passed: source text identical ignoring whitespace",
+  "rendered_pages_checked": [
+    16
+  ],
+  "pdf_sha256": {
+    "main.pdf": "361f1d54c6d59e041a2ac9961cd664f6b390c638ec1a3724f668e3b63c89618a",
+    "review.pdf": "6f0935a00fab0ad32efe8bf0b2096f91a428801a6e6cd8904f9717b53112e3c7"
+  }
+}

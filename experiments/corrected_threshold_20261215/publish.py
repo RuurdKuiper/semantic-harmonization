@@ -225,6 +225,8 @@ def publish():
  appendix_guidance(PAPER)
  from experiments.appendix_streamline_20261216.update import apply as streamline_appendix
  streamline_appendix(PAPER)
+ from experiments.appendix_organization_20261216.update import apply as organise_appendix
+ organise_appendix(PAPER)
  with (PAPER/'corrected_threshold_build.log').open('w') as log:
   subprocess.run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error','main.tex','review.tex'],cwd=PAPER,stdout=log,stderr=subprocess.STDOUT,check=True)
  for name in ['main.log','review.log']:

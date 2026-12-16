@@ -23,6 +23,8 @@ def table_block(text,num):
 
 def prepare_regeneration(target=PAPER):
  """Restore only the generated table template before the original full-result writer."""
+ from experiments.appendix_organization_20261216.update import restore
+ restore(target)
  marker=target/'appendix_structure_20261216.json'
  if not marker.exists() or r'\section*{Table A11.' in (target/'appendix.tex').read_text():return
  saved=target/'legacy/editorial_snapshots/appendix_before_streamline_20261216'
