@@ -1,0 +1,29 @@
+\hypertarget{app:ranking-metrics}{}
+\section*{Performance metrics for retrieval and final codelists}
+The evaluation unit is a code--vocabulary pair. EDF reference positives are Narrow codes present in the evaluated terminology corpus. Possible, Exclude and unlisted codes are negative within the scoring scope; explicitly unlabelled reference entries are unscored.
+
+\subsection*{Final-codelist and conditional classification metrics}
+True positives (TP) are included reference positives; false positives (FP) are included reference negatives. False negatives (FN) include both excluded and never-classified reference positives. For each EDF,
+\[
+\mathrm{Recall}=\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FN}},\qquad
+\mathrm{Precision}=\frac{\mathrm{TP}}{\mathrm{TP}+\mathrm{FP}},\qquad
+\mathrm{F1}=\frac{2\,\mathrm{Precision}\,\mathrm{Recall}}{\mathrm{Precision}+\mathrm{Recall}}.
+\]
+Recall is sensitivity; precision is positive predictive value (PPV). Precision is distinct from specificity, $\mathrm{TN}/(\mathrm{TN}+\mathrm{FP})$, where TN denotes assessed reference-negative codes correctly excluded. Specificity is not a primary endpoint. Empty predicted lists receive precision and F1 of zero.
+
+The main figures report end-to-end metrics. Conditional classification recall instead uses only reference positives submitted for classification: $\mathrm{TP}/(\mathrm{TP}+\mathrm{FN}_{\mathrm{classified}})$. Conditional precision is unchanged for the same predictions; conditional F1 combines this precision with conditional recall. Conditional recall omits losses before classification and should not be interpreted as final-codelist coverage.
+
+For the published benchmark, let $S$ be the predicted set, $R$ the required reference set and $O$ the optional reference set, within the tested corpus. Recall is $|S\cap R|/|R|$, whereas acceptable-code precision is $|S\cap(R\cup O)|/|S|$. Their harmonic mean gives benchmark F1. Thus optional codes are accepted for precision but do not enter the recall denominator; this rule applies equally to our outputs and the archived published submissions.
+
+\subsection*{Retrieval recall and average precision}
+For an EDF, let $M$ be the number of corpus entries, $y_k$ indicate a positive reference hit at rank $k$, and $R_e=\sum_{k=1}^{M}y_k$ be the number of reference positives. Precision within the first $k$ entries is $P(k)=\sum_{i=1}^{k}y_i/k$. Then
+\[
+\mathrm{Recall@}K=\frac{\sum_{k=1}^{\min(K,M)}y_k}{R_e},\qquad
+\mathrm{AP}_e=\frac{1}{R_e}\sum_{k=1}^{M}y_kP(k).
+\]
+Average precision (AP) rewards early positive hits. For three positives at ranks 1, 3 and 5, $\mathrm{AP}=(1+2/3+3/5)/3=0.756$; at ranks 1, 2 and 3 it equals 1. AP is a ranking score, not the proportion of correct codes in the final list.\cite{manning2008ir}
+
+\subsection*{Averaging and configuration selection}
+Mean average precision is $\mathrm{MAP}=E^{-1}\sum_{e=1}^{E}\mathrm{AP}_e$, with $E=7$ validation EDFs. The lexical weight with the highest MAP was selected. AP uses the full ranking before adaptive stopping or the candidate ceiling; ranking scores were rounded to six decimal places, tied scores retained corpus order, and tied MAP values favoured the lower lexical weight. All evaluated EDFs have positive references; the AP implementation returns zero if none are present.
+
+Recall, precision and F1 are likewise calculated per EDF before equally weighted averaging, rather than pooling confusion counts. Benchmark metrics are calculated per run, averaged across the three published repeats within each phenotype, and then averaged equally across phenotypes; our pipelines have one run per configuration. Mean F1 is therefore generally different from the harmonic mean of mean recall and mean precision.

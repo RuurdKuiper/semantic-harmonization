@@ -1,0 +1,12 @@
+edf,v01_files,v02_files,reason
+Acute Myocarditis,[],[],Requires exactly one identifiable CSV for each version
+Any malignancy excluding malignant nonmelanoma neoplasm of skin,[],[],Requires exactly one identifiable CSV for each version
+Autoimmune hepatitis,[],[],Requires exactly one identifiable CSV for each version
+Bell's palsy,[],[],Requires exactly one identifiable CSV for each version
+Eczema vaccinatum,[],[],Requires exactly one identifiable CSV for each version
+Erythema Multiforme,['Ref-set-V.01.csv'],[],Requires exactly one identifiable CSV for each version
+Guillain barre syndrome (GBS),[],[],Requires exactly one identifiable CSV for each version
+Major congenital anomaly of orofacial cleft,[],[],Requires exactly one identifiable CSV for each version
+Severe Acute Liver Injury,[],[],Requires exactly one identifiable CSV for each version
+Solid Organ or Hematopoietic Transplantation,[],[],Requires exactly one identifiable CSV for each version
+Thrombocytopenia,[],[],Requires exactly one identifiable CSV for each version

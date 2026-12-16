@@ -1,0 +1,18 @@
+Preferred name: Guillain-Barré syndrome
+Synonyms: Guillain-Barré syndrome, Guillain-Barre syndrome, GBS, Guillain-Barré-Strohl syndrome, Acute infective polyneuritis, Facial diplegia with paresthesia
+Narrow decision rules:
+  - INCLUDE explicitly diagnosed Guillain-Barré syndrome.
+  - INCLUDE accepted GBS variants, including acute inflammatory demyelinating polyneuropathy (AIDP), acute motor axonal neuropathy (AMAN), and acute motor and sensory axonal neuropathy (AMSAN).
+  - INCLUDE Miller Fisher syndrome and explicitly diagnosed GBS/Miller Fisher overlap syndrome.
+  - INCLUDE acute GBS regardless of preceding infection, vaccination, or other associated exposure.
+Candidate anchor codes:
+  - "ICD-10-CM: G61.0 — Guillain-Barré syndrome"
+  - "ICD-9-CM: 357.0 — Acute infective polyneuritis"
+  - "MedDRA: 10018767 — Guillain-Barré syndrome"
+  - "MedDRA: 10018766 — Guillain Barre syndrome"
+  - "MedDRA: 10042812 — Syndrome Guillain-Barre"
+  - "MedDRA: 10000813 — Acute infective polyneuritis"
+  - "MedDRA: 10067898 — Acute inflammatory demyelinating polyradiculoneuropathy"
+  - "MedDRA: 10049567 — Miller Fisher syndrome"
+Morphology/pathology: Acute inflammatory demyelinating or axonal peripheral nerve injury.
+Anatomical location: Peripheral nerves and spinal nerve roots.

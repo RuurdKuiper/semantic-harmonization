@@ -1,5 +1,6 @@
 """Add per-EDF final test metrics for the two complete parallel-retrieval pipelines."""
 import json
+import re
 from pathlib import Path
 import subprocess
 import numpy as np
@@ -42,14 +43,11 @@ def apply(target=PAPER):
     plt.close(fig)
     final[['branch','phenotype','recall','precision','f1']].to_csv(target/'test_appendix_figure_metrics.csv',index=False)
     path=target/'appendix.tex';text=path.read_text()
-    if r'\section*{Figure A8.' in text:
-        first=text.index('\\clearpage\n\\section*{Figure A8.')
-        last=text.index(r'\input{execution_details_appendix.tex}',first)
-        text=text[:first]+text[last:]
+    text=re.sub(r'\\clearpage\s*\\section\*\{Figure A8\.[^}]*\}.*?\\end\{center\}\s*','',text,flags=re.S)
     blocks=[r'\clearpage',r'\section*{Figure A8. Retrospective test: per-EDF recall, precision and F1}',
         'Final reviewed results for all fourteen test EDFs: (A) recall, (B) precision and (C) F1. Each EDF has two bars, for the proprietary and local pipelines including parallel CodeMapper retrieval. Recall uses evaluated Narrow references; precision accepts Narrow references, with Possible, Exclude and unlisted codes treated as negative within the evaluated scope. F1 is calculated per EDF. Each pipeline has one run per EDF. Average weights the fourteen EDFs equally; F1 is calculated per EDF before averaging.',
         r'\begin{center}\includegraphics[width=\textwidth]{figures/study_test_edf_summary.pdf}\end{center}','']
-    anchor=r'\input{execution_details_appendix.tex}';assert text.count(anchor)==1
+    anchor=r'\input{model_prompts_appendix.tex}' if r'\input{model_prompts_appendix.tex}' in text else r'\input{execution_details_appendix.tex}';assert text.count(anchor)==1
     path.write_text(text.replace(anchor,'\n'.join(blocks)+'\n'+anchor))
     path=target/'study_results.tex';text=path.read_text()
     sentence='Appendix Figure A8 shows final per-EDF recall, precision and F1 for both pipelines including parallel CodeMapper retrieval.'

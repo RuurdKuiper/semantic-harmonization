@@ -1,0 +1,16 @@
+{
+  "raw_file": "data/codes/csv/SNOMEDCT_US@2025_09_01-codes.csv",
+  "columns": [
+    "code",
+    "term"
+  ],
+  "codes_with_multiple_descriptions": 382940,
+  "codes_with_distinct_base_terms_heuristic": 94119,
+  "target_code": "766049000",
+  "target_terms": [
+    "Acute sensory ataxic neuropathy",
+    "Acute sensory ataxic neuropathy (disorder)"
+  ],
+  "loader_behavior": "src/data/code_systems.py drops duplicate code/vocabulary pairs, keeping the first description.",
+  "caveat": "The export does not identify description type, active status, language acceptability or hierarchy. Distinct base terms remove a final parenthetical qualifier heuristically and are not an adjudicated synonym count."
+}

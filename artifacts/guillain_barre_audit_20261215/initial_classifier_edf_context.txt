@@ -1,0 +1,44 @@
+Phenotype definition:
+Preferred name: Guillain-Barré syndrome
+Definition: Guillain-Barré syndrome (GBS) is an acute immune-mediated peripheral polyradiculoneuropathy characterized by rapidly progressive flaccid weakness and reduced or absent deep tendon reflexes. The illness typically follows a monophasic course. Clinical diagnosis may be supported by cerebrospinal fluid analysis and electrophysiological findings, but these are not required for semantic classification of an explicit diagnosis code.
+Criteria for Narrow classification:
+  - INCLUDE explicitly diagnosed Guillain-Barré syndrome.
+  - INCLUDE accepted GBS variants, including acute inflammatory demyelinating polyneuropathy (AIDP), acute motor axonal neuropathy (AMAN), and acute motor and sensory axonal neuropathy (AMSAN).
+  - INCLUDE Miller Fisher syndrome and explicitly diagnosed GBS/Miller Fisher overlap syndrome.
+  - INCLUDE acute GBS regardless of preceding infection, vaccination, or other associated exposure.
+Criteria that are insufficient for Narrow classification (classify as Exclude because Possible is disabled):
+  - POSSIBLE acute inflammatory polyneuropathy or polyradiculoneuropathy without a specific GBS diagnosis.
+  - POSSIBLE acute flaccid paralysis, ascending paralysis, or related neurological presentations without explicit GBS.
+  - POSSIBLE suspected or probable GBS without a confirmed diagnosis.
+Criteria for Exclude classification:
+  - EXCLUDE chronic inflammatory demyelinating polyneuropathy (CIDP) without an explicitly diagnosed acute GBS episode.
+  - EXCLUDE historical or resolved GBS and residual sequelae without a current acute episode.
+  - EXCLUDE distinct neurological or neuromuscular disorders without an explicit GBS diagnosis or sufficiently related Possible concept.
+  - DO NOT infer GBS from weakness, reduced reflexes, cerebrospinal fluid abnormalities, nerve conduction studies, infections, vaccination, or treatment alone.
+Synonyms: Guillain-Barré syndrome, Guillain-Barre syndrome, GBS, Guillain-Barré-Strohl syndrome, Acute infective polyneuritis, Facial diplegia with paresthesia
+Anatomical location: Peripheral nerves and spinal nerve roots.
+Temporal characteristics: Incident acute GBS, including recurrent acute episodes and unspecified acuity without explicit chronicity.
+Etiology: Immune-mediated, frequently following infection; may occur following vaccination.
+Morphology/pathology: Acute inflammatory demyelinating or axonal peripheral nerve injury.
+Administrative/historical context: Variable role: Incident outcome
+Candidate anchor codes:
+  - "ICD-10-CM: G61.0 — Guillain-Barré syndrome"
+  - "ICD-9-CM: 357.0 — Acute infective polyneuritis"
+  - "MedDRA: 10018767 — Guillain-Barré syndrome"
+  - "MedDRA: 10018766 — Guillain Barre syndrome"
+  - "MedDRA: 10042812 — Syndrome Guillain-Barre"
+  - "MedDRA: 10000813 — Acute infective polyneuritis"
+  - "MedDRA: 10067898 — Acute inflammatory demyelinating polyradiculoneuropathy"
+  - "MedDRA: 10049567 — Miller Fisher syndrome"
+References:
+  - >
+  - Sejvar JJ, Kohl KS, Gidudu J, Amato A, Bakshi N, Baxter R,
+  - et al. Guillain-Barré syndrome and Fisher syndrome: case
+  - definitions and guidelines for collection, analysis, and
+  - presentation of immunization safety data.
+  - Vaccine. 2011;29(3):599-612.
+  - https://doi.org/10.1016/j.vaccine.2010.06.003
+  - >
+  - Law B. Guillain Barré and Miller Fisher Syndromes.
+  - SPEAC AESI Case Definition Companion Guide for 1st Tier AESI.
+  - SO2-D2.5.2.1, Version 1.0. February 2021.

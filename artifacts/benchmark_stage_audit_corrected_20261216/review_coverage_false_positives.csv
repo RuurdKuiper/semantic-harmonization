@@ -1,0 +1,15 @@
+scope,phenotype,remaining_fp,fp_reviewed,fp_unreviewed,fp_unreviewed_below07
+full,wrist_fracture,1482,3,1479,1338
+full,vascular_dementia,19,6,13,13
+full,myocardial_infarction,390,0,390,382
+full,hidradenitis_suppurativa,2,2,0,0
+full,psoriasis,39,12,27,22
+full,atopic_eczema,45,2,43,43
+full,eosinophilic_esophagitis,3,3,0,0
+read,wrist_fracture,855,0,855,806
+read,vascular_dementia,4,2,2,2
+read,myocardial_infarction,58,0,58,57
+read,hidradenitis_suppurativa,7,5,2,1
+read,psoriasis,11,5,6,6
+read,atopic_eczema,14,0,14,14
+read,eosinophilic_esophagitis,0,0,0,0

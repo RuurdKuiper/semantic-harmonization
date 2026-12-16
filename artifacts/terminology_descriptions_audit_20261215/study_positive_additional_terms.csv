@@ -1,0 +1,1018 @@
+phenotype,code,used_description,additional_terms,proprietary,local
+acute_disseminated_encephalomyelitis,182961000119101,Acute disseminated encephalomyelitis following infectious disease,Acute disseminated infectious encephalomyelitis,Narrow,Narrow
+acute_heart_failure,15964701000119109,Acute cor pulmonale co-occurrent and due to saddle embolus of pulmonary artery (disorder),Saddle embolus of pulmonary artery with acute cor pulmonale,Unclassified,Unclassified
+acute_heart_failure,15629541000119106,Congestive heart failure stage C due to ischemic cardiomyopathy (disorder),Congestive heart failure stage C due to ischaemic cardiomyopathy,Narrow,Exclude
+acute_heart_failure,1208843003,Right ventricular failure due to heart valve disorder (disorder),Right ventricular failure due to valvular heart disease,Narrow,Narrow
+acute_heart_failure,15629591000119103,Congestive heart failure stage B due to ischemic cardiomyopathy (disorder),Congestive heart failure stage B due to ischaemic cardiomyopathy,Exclude,Exclude
+acute_heart_failure,462175008,Fetal heart failure with redistribution of cardiac output (disorder),Foetal heart failure with redistribution of cardiac output,Exclude,Exclude
+acute_heart_failure,416683003,Admit heart failure emergency,Emergency hospital admission for heart failure | Emergency hospital admission for heart failure (procedure),Exclude,Narrow
+acute_heart_failure,1208846006,Right ventricular failure due to pulmonary disease,Right ventricular failure due to disorder of lung (disorder),Narrow,Narrow
+acute_heart_failure,1208848007,Right ventricular failure due to pulmonary vascular disease,Right ventricular failure due to disorder of pulmonary circulation (disorder),Narrow,Narrow
+acute_heart_failure,1204203009,Left ventricular failure with normal ejection fraction due to coronary artery disease,Left ventricular failure with normal ejection fraction due to coronary arteriosclerosis (disorder),Narrow,Narrow
+acute_heart_failure,55565007,Cardiac failure after obstetrical surgery AND/OR other procedure including delivery,Heart failure following obstetric procedure | Heart failure following obstetric procedure (disorder),Narrow,Narrow
+acute_heart_failure,1264003007,Acute right ventricular failure following incision of heart (disorder),Postcardiotomy acute right ventricular failure,Narrow,Narrow
+acute_heart_failure,15629741000119102,Systolic heart failure stage C due to ischemic cardiomyopathy (disorder),Systolic heart failure stage C due to ischaemic cardiomyopathy,Exclude,Exclude
+acute_heart_failure,15629641000119107,Systolic heart failure stage B due to ischemic cardiomyopathy (disorder),Systolic heart failure stage B due to ischaemic cardiomyopathy,Exclude,Exclude
+acute_heart_failure,360371003,Acute cardiac pulmonary oedema,Acute cardiac pulmonary edema (disorder) | Acute cardiac pulmonary edema,Unclassified,Unclassified
+acute_myocardial_infarction,44821000087100,Acute ST segment elevation myocardial infarction due to occlusion of mid portion of circumflex branch of left coronary artery (disorder),Acute ST segment elevation myocardial infarction due to mid left circumflex coronary artery occlusion,Narrow,Narrow
+acute_myocardial_infarction,44811000087108,Acute ST segment elevation myocardial infarction due to distal left circumflex coronary artery occlusion,Acute ST segment elevation myocardial infarction due to occlusion of distal portion of circumflex branch of left coronary artery (disorder),Narrow,Narrow
+acute_myocardial_infarction,44831000087103,Acute ST segment elevation myocardial infarction due to occlusion of obtuse marginal branch of circumflex branch of left coronary artery (disorder),Acute ST segment elevation myocardial infarction due to obtuse marginal branch of left circumflex coronary artery occlusion,Narrow,Narrow
+acute_myocardial_infarction,44841000087109,Acute ST segment elevation myocardial infarction due to posterolateral branch of left circumflex coronary artery occlusion,Acute ST segment elevation myocardial infarction due to occlusion of posterior lateral branch of circumflex branch of left coronary artery (disorder),Narrow,Narrow
+acute_myocardial_infarction,194862000,Hemopericardium due to and following acute myocardial infarction (disorder),Haemopericardium due to and following acute myocardial infarction,Narrow,Narrow
+acute_myocardial_infarction,194865003,Rupture of cardiac wall without haemopericardium as current complication following acute myocardial infarction,Rupture of cardiac wall without hemopericardium as current complication following acute myocardial infarction | Rupture of cardiac wall without hemopericardium as current complication following acute myocardial infarction (disorder),Narrow,Narrow
+acute_myocardial_infarction,44851000087107,Acute ST segment elevation myocardial infarction due to occlusion of proximal portion of circumflex branch of left coronary artery (disorder),Acute ST segment elevation myocardial infarction due to proximal left circumflex coronary artery occlusion,Narrow,Narrow
+acute_myocardial_infarction,703164000,Acute ST segment elevation myocardial infarction of anterior wall (disorder),Acute anterior ST segment elevation myocardial infarction,Narrow,Narrow
+acute_myocardial_infarction,194809007,Acute myocardial infarction of atrium,Acute atrial infarction (disorder),Narrow,Narrow
+acute_myocardial_infarction,70998009,Acute myocardial infarction of posterobasal wall,Acute myocardial infarction of basal inferior segment of left ventricle (disorder),Narrow,Narrow
+acute_myocardial_infarction,840309000,Acute ST segment elevation myocardial infarction due to occlusion of proximal portion of anterior descending branch of left coronary artery (disorder),Acute ST segment elevation myocardial infarction due to proximal left anterior descending coronary artery occlusion,Narrow,Narrow
+acute_myocardial_infarction,840312002,Acute ST segment elevation myocardial infarction due to mid left anterior descending coronary artery occlusion,Acute ST segment elevation myocardial infarction due to occlusion of mid portion of anterior descending branch of left coronary artery (disorder),Narrow,Narrow
+acute_myocardial_infarction,840316004,Acute ST segment elevation myocardial infarction due to occlusion of distal portion of anterior descending branch of left coronary artery (disorder),Acute ST segment elevation myocardial infarction due to distal left anterior descending coronary artery occlusion,Narrow,Narrow
+myocarditis,142951000119106,Myocarditis caused by Influenza A virus subtype H1N1 (disorder),Myocarditis due to Influenza A virus subtype H1N1,Narrow,Narrow
+myocarditis,194709000,Acute rheumatic myocarditis,Acute rheumatic fever with myocarditis (disorder),Narrow,Narrow
+myocarditis,79096004,Myocarditis caused by physical agent (disorder),Myocarditis due to physical agent,Narrow,Narrow
+myocarditis,72527006,Myocarditis due to drug,Myocarditis caused by drug (disorder) | Myocarditis caused by drug,Narrow,Narrow
+myocarditis,194947001,Acute myocarditis caused by Treponema pallidum (disorder),Acute syphilitic myocarditis | Acute myocarditis - syphilitic,Narrow,Narrow
+myocarditis,1052287002,Gonococcal myocarditis,Myocarditis caused by Neisseria gonorrhoeae (disorder),Narrow,Narrow
+myocarditis,1240531000000103,Myocarditis due to disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),Myocarditis due to COVID-19,Narrow,Narrow
+myocarditis,10629351000119108,Myocarditis caused by Influenza A virus,Myocarditis due to Influenza A virus | Myocarditis due to influenza A,Narrow,Narrow
+myocarditis,421272004,Subacute myocarditis with acquired immunodeficiency syndrome (disorder),Subacute myocarditis associated with AIDS | Subacute myocarditis with AIDS (acquired immunodeficiency syndrome),Narrow,Narrow
+myocarditis,88782004,Myocarditis due to radiation,Myocarditis caused by radiation (disorder) | Myocarditis caused by radiation,Narrow,Narrow
+myocarditis,421929001,Myocarditis with acquired immunodeficiency syndrome (disorder),Myocarditis with AIDS (acquired immunodeficiency syndrome) | Myocarditis associated with AIDS,Narrow,Narrow
+myocarditis,460345001,Myocarditis due to echovirus,Myocarditis caused by echovirus (disorder) | Myocarditis caused by echovirus,Narrow,Narrow
+myocarditis,460338001,Myocarditis due to Genus Aspergillus,Myocarditis caused by Aspergillus | Myocarditis caused by Aspergillus (disorder),Narrow,Narrow
+myocarditis,460329003,Myocarditis caused by Candida,Myocarditis due to Genus Candida,Narrow,Narrow
+myocarditis,460352004,Myocarditis caused by Spirochaetales,Myocarditis due to Order Spirochaetales,Narrow,Narrow
+myocarditis,460317007,Myocarditis caused by Rickettsia,Myocarditis due to Genus Rickettsia,Narrow,Narrow
+myocarditis,472707009,Fetal myocarditis,Foetal myocarditis,Narrow,Narrow
+myocarditis,78046005,Myocarditis caused by influenza virus (disorder),Myocarditis due to influenza virus,Narrow,Narrow
+myocarditis,460620006,Myocarditis caused by Borrelia (disorder),Myocarditis due to Genus Borrelia,Narrow,Narrow
+myocarditis,4082005,Myocarditis caused by Treponema pallidum (disorder),Syphilitic myocarditis,Narrow,Narrow
+acute_respiratory_distress_syndrome_ards,674814021000119106,Acute respiratory distress syndrome due to disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),Acute respiratory distress syndrome due to COVID-19,Narrow,Narrow
+anaphylaxis,441492003,Anaphylaxis due to seed,Anaphylaxis caused by seed (disorder) | Anaphylaxis caused by seed,Narrow,Narrow
+anaphylaxis,430980000,Anaphylaxis caused by hymenoptera venom (disorder),Anaphylaxis due to hymenoptera venom,Narrow,Narrow
+anaphylaxis,428241000124101,Anaphylaxis due to human papillomavirus vaccine,Anaphylaxis caused by vaccine product containing Human papillomavirus antigen (disorder) | Anaphylaxis caused by vaccine product containing Human papillomavirus antigen,Narrow,Narrow
+anaphylaxis,428281000124107,Anaphylaxis caused by vaccine product containing only Clostridium tetani and Corynebacterium diphtheriae antigens,Anaphylaxis due to diphtheria and tetanus vaccine,Narrow,Narrow
+anaphylaxis,428291000124105,Anaphylaxis caused by component of vaccine product containing low dose acellular Bordetella pertussis and Clostridium tetani and low dose Corynebacterium diphtheriae antigens,"Anaphylaxis due to tetanus, diphtheria and acellular pertussis vaccine",Narrow,Narrow
+anaphylaxis,428301000124106,Anaphylaxis caused by vaccine product containing only Neisseria meningitidis antigen (disorder),Anaphylaxis due to meningococcal vaccine,Narrow,Narrow
+anaphylaxis,428331000124103,Anaphylaxis due to rotavirus vaccine,Anaphylaxis caused by rotavirus vaccine | Anaphylaxis caused by rotavirus vaccine (disorder),Narrow,Narrow
+anaphylaxis,15919521000119106,Anaphylaxis caused by anesthetic (disorder),Anaphylaxis caused by anaesthetic,Narrow,Narrow
+anaphylaxis,1217476001,Anaphylaxis caused by component of vaccine product (disorder),Anaphylactic reaction due to component of vaccine product,Narrow,Narrow
+anaphylaxis,441495001,Anaphylaxis caused by tree nut,Anaphylaxis due to tree nut,Narrow,Narrow
+anaphylaxis,428795003,Anaphylaxis due to vegetable,Anaphylaxis caused by vegetable (disorder) | Anaphylaxis caused by vegetable,Narrow,Narrow
+anaphylaxis,1003758002,Anaphylaxis caused by Hevea brasiliensis latex protein,Anaphylaxis due to Hevea brasiliensis latex protein,Narrow,Narrow
+anaphylaxis,14654002,Localized anaphylaxis,Localised anaphylaxis,Exclude,Narrow
+anaphylaxis,1144980001,Exercise anaphylaxis induced by food (disorder),Food-dependent exercise-induced anaphylaxis,Narrow,Narrow
+anaphylaxis,427903006,Anaphylaxis caused by fish,Anaphylaxis due to fish,Narrow,Narrow
+anaphylaxis,735173007,Shock due to anaphylaxis (disorder),Anaphylactic shock,Narrow,Narrow
+anaphylaxis,213320003,Anaphylactic shock due to serum,Anaphylactic shock caused by serum | Anaphylactic shock caused by serum (disorder),Narrow,Narrow
+anaphylaxis,871554001,Non-allergic anaphylaxis due to transfusion of blood product (disorder),Blood product-induced anaphylactoid reaction,Narrow,Narrow
+anaphylaxis,15919741000119109,Anaphylaxis caused by radiographic contrast media,Anaphylaxis caused by contrast media (disorder),Narrow,Narrow
+anaphylaxis,442052005,Anaphylaxis due to shellfish,Anaphylaxis caused by shellfish (disorder) | Anaphylaxis caused by shellfish,Narrow,Narrow
+anaphylaxis,402390008,Anaphylaxis caused by ingested food (disorder),Anaphylaxis due to ingested food,Narrow,Narrow
+anaphylaxis,428251000124104,Anaphylaxis due to Hemophilus influenzae type b vaccine,Administration of vaccine product containing only low dose acellular Bordetella pertussis and Clostridium tetani and low dose Corynebacterium diphtheriae antigens (procedure) | Administration of vaccine product containing only low dose acellular Bordetella pertussis and Clostridium tetani and low dose Corynebacterium diphtheriae antigens,Narrow,Narrow
+anaphylaxis,402395003,Iatrogenic non-allergic anaphylaxis,"Anaphylactoid reaction, iatrogenic",Narrow,Narrow
+anaphylaxis,429751004,Anaphylaxis caused by fruit (disorder),Anaphylaxis due to fruit,Narrow,Narrow
+anaphylaxis,1268344005,Postoperative anaphylaxis,Anaphylaxis following surgical procedure (disorder),Narrow,Narrow
+anaphylaxis,716374005,Anaphylaxis caused by sulfur dioxide,Anaphylaxis caused by sulphur dioxide,Narrow,Narrow
+anaphylaxis,715887004,Anaphylaxis caused by sulfite salt,Anaphylaxis caused by sulphite salt,Narrow,Narrow
+depressive_disorder,838529004,Mood disorder with mixed depressive and manic symptoms caused by amphetamine and amphetamine derivative,Mood disorder with mixed depressive and manic symptoms caused by amfetamine and/or amfetamine derivative (disorder) | Mood disorder with mixed depressive and manic symptoms caused by amphetamine and/or amphetamine derivative | Mood disorder with mixed depressive and manic symptoms caused by amfetamine and amfetamine derivative,Exclude,Exclude
+depressive_disorder,838530009,Mood disorder with depressive symptoms caused by amfetamine and amfetamine derivative,Mood disorder with depressive symptoms caused by amphetamine and/or amphetamine derivative | Mood disorder with depressive symptoms caused by amfetamine and/or amfetamine derivative (disorder) | Mood disorder with depressive symptoms caused by amphetamine and amphetamine derivative,Narrow,Exclude
+depressive_disorder,112001000119100,Positive screening for depression on Patient Health Questionnaire 9 (finding),Positive screening for depression on PHQ-9 (Patient Health Questionnaire 9) | Positive screening for depression on PHQ-9,Exclude,Exclude
+depressive_disorder,871840004,Episode of depression (finding),Depressive episode,Exclude,Exclude
+depressive_disorder,395072006,Postnatal depression counseling,Counseling for postnatal depression (procedure) | Postnatal depression counselling,Exclude,Exclude
+depressive_disorder,724757005,Depressive symptoms due to primary psychotic disorder (disorder),Depressive symptoms co-occurrent and due to primary psychotic disorder,Exclude,Exclude
+depressive_disorder,401174001,Depression management programme,Depression management program | Depression management program (regime/therapy),Exclude,Exclude
+depressive_disorder,1260298008,Postmenopausal depression,Depression following menopause (disorder),Narrow,Narrow
+depressive_disorder,87414006,Reactive depression (situational),Reactive depression (situational) (disorder),Narrow,Exclude
+eczema_vaccinatum,262781009,Kaposi's varicelliform eruption due to vaccinia virus,Kaposi's varicelliform eruption caused by Vaccinia virus (disorder) | Kaposi's varicelliform eruption caused by Vaccinia virus,Narrow,Narrow
+erythema_multiforme,713229006,Gingival disease due to erythema multiforme,Gingival disease co-occurrent and due to erythema multiforme,Narrow,Narrow
+fever,403833009,Tumor necrosis factor receptor-associated periodic fever syndrome (disorder),TNF receptor-associated periodic fever syndrome (TRAPS),Exclude,Exclude
+fever,717231003,Periodic fever and aphthous stomatitis with pharyngitis and cervical lymphadenitis syndrome (disorder),PFAPA syndrome,Exclude,Exclude
+fever,365977007,Pattern of fever - finding,Finding of pattern of fever (finding),Exclude,Exclude
+fever,213026003,Malignant hyperthermia caused by anaesthetic,Malignant hyperpyrexia due to anesthetic | Malignant hyperthermia caused by anesthetic (disorder) | Malignant hyperthermia caused by anesthetic | Malignant hyperpyrexia due to anaesthetic,Unclassified,Unclassified
+fever,365989009,Phase of fever - finding,Finding of phase of fever (finding),Exclude,Exclude
+fever,427245000,Febrile leukopenia,Febrile leucopenia,Exclude,Exclude
+fever,123471000119103,Fever caused by component of vaccine product (disorder),Fever caused by vaccine,Exclude,Narrow
+fever,416113008,Febrile disorder (disorder),Disorder characterized by fever | Disorder characterised by fever,Exclude,Exclude
+fever,267340006,Maternal pyrexia in labor,Maternal pyrexia in labour,Narrow,Narrow
+fever,783146009,NLRP12-associated hereditary periodic fever syndrome,NLR family pyrin domain containing 12-associated hereditary periodic fever syndrome (disorder),Exclude,Exclude
+fever,402747005,Sweet's disease due to drug,Sweet's disease caused by drug (disorder) | Sweet's disease caused by drug,Unclassified,Unclassified
+fever,10151000132103,Fever caused by virus (finding),Viral fever,Narrow,Narrow
+fever,698579002,Fever caused by component of vaccine product containing Corynebacterium diphtheriae antigen (disorder),Fever caused by diphtheria vaccine,Exclude,Narrow
+fever,699688008,Genetic epilepsy with febrile seizures plus (disorder),Generalized epilepsy with febrile seizures plus,Exclude,Unclassified
+fever,95627000,Fever of newborn (finding),Fever of the newborn,Narrow,Narrow
+fever,698580004,Fever caused by tetanus vaccine,Fever caused by component of vaccine product containing Clostridium tetani antigen (disorder),Exclude,Narrow
+fever,698581000,Fever caused by component of vaccine product containing Bordetella pertussis antigen (disorder),Fever caused by pertussis vaccine,Exclude,Exclude
+fever,119751000146104,Fever caused by Severe acute respiratory syndrome coronavirus 2,Fever caused by SARS-CoV-2,Exclude,Exclude
+fever,698578005,"Post diphtheria,tetanus and pertussis vaccination fever",Fever caused by vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens | Fever caused by vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (disorder),Exclude,Exclude
+gestational_diabetes,75022004,"Gestational diabetes mellitus, class A<sub>1</sub>","Gestational diabetes mellitus class A1 | Gestational diabetes mellitus, class A1 | Gestational diabetes mellitus class A1 (disorder) | Gestational diabetes mellitus, class A>1<",Narrow,Narrow
+gestational_diabetes,46894009,Gestational diabetes mellitus class A2 (disorder),"Gestational diabetes mellitus, class A<sub>2</sub> | Gestational diabetes mellitus, class A>2< | Gestational diabetes mellitus, class A2",Narrow,Narrow
+gestational_diabetes,71546005,"Gestational diabetes mellitus, class B<sub>1</sub>","Gestational diabetes mellitus, class B1",Narrow,Narrow
+gout,16010751000119107,Bilateral gouty arthritis of great toes,Gouty arthritis of bilateral great toes (disorder),Narrow,Narrow
+gout,161451004,H/O: gout,History of gout (situation),Narrow,Narrow
+gout,16040031000119108,Chronic tophaceous gout of bilateral elbows (disorder),Bilateral chronic tophaceous gout of elbows,Narrow,Narrow
+gout,16040071000119106,Bilateral chronic tophaceous gout of hands,Chronic tophaceous gout of bilateral hands (disorder),Narrow,Narrow
+gout,190842000,Gouty tophi of hand,Chronic tophaceous gout of hand | Chronic tophaceous gout of hand (disorder),Narrow,Narrow
+gout,1153363005,Acute lead-induced gout,Acute gout caused by lead (disorder),Narrow,Narrow
+gout,16015911000119102,Bilateral gouty arthritis of ankles,Gouty arthritis of bilateral ankles (disorder),Narrow,Narrow
+gout,190829000,Chronic urate nephropathy (disorder),Chronic gouty nephropathy,Narrow,Narrow
+gout,14763005,Gouty tophi of ear,Gouty tophus of pinna | Gouty tophus of pinna (disorder),Narrow,Narrow
+gout,15933861000119105,Gouty tophus of left ear,Tophus of left pinna co-occurrent and due to gout (disorder),Narrow,Narrow
+gout,15933901000119104,Tophus of bilateral pinnas co-occurrent and due to gout (disorder),Gouty tophus of bilateral ears,Narrow,Narrow
+gout,15933941000119102,Gouty tophus of right ear,Tophus of right pinna co-occurrent and due to gout (disorder),Narrow,Narrow
+gout,16005951000119104,Tophus of bilateral olecranon bursae co-occurrent and due to gout (disorder),Gouty tophus of bilateral olecranon bursae,Narrow,Narrow
+gout,201663006,Gouty arthritis of the shoulder region,Gouty arthritis of shoulder region (disorder) | Gouty arthritis of shoulder region,Narrow,Narrow
+gout,201667007,Gouty arthritis of pelvic region and thigh,Gouty arthritis of the pelvic region and thigh,Narrow,Narrow
+gout,1153364004,Acute gout caused by drug (disorder),Acute drug-induced gout,Narrow,Narrow
+gout,46785007,Familial juvenile hyperuricemic nephropathy (disorder),Familial juvenile hyperuricaemic nephropathy | Familial juvenile hyperuricaemia nephropathy,Exclude,Exclude
+gout,27277001,Gouty tophus of heart,Gouty tophi of heart,Narrow,Narrow
+gout,239845005,Gout caused by drug (disorder),Gout secondary to drug,Narrow,Narrow
+guillain_barre,716722005,Acute motor sensory axonal Guillain-Barré syndrome (disorder),Acute motor sensory axonal neuropathy,Narrow,Narrow
+guillain_barre,1172701002,Facial diplegia with paresthesia (disorder),Facial diplegia with paraesthesia,Narrow,Exclude
+guillain_barre,716723000,Guillain-Barré syndrome acute inflammatory demyelinating polyradiculoneuropathic form (disorder),Acute inflammatory demyelinating polyradiculoneuropathy,Narrow,Narrow
+ischemic_stroke,16002071000119104,Cerebrovascular accident due to thrombus of right cerebellar artery (disorder),Right cerebellar artery thrombosis with stroke,Narrow,Narrow
+ischemic_stroke,16023911000119108,Cerebrovascular accident due to right carotid artery occlusion,Cerebrovascular accident due to occlusion of right carotid artery (disorder),Exclude,Narrow
+ischemic_stroke,230700009,Pure sensory lacunar infarction,Pure sensory stroke due to and following lacunar infarction (disorder),Narrow,Narrow
+ischemic_stroke,230701008,Pure sensorimotor motor hemiparesis due to and following lacunar infarction (disorder),Pure sensorimotor lacunar infarction,Exclude,Narrow
+ischemic_stroke,230699008,Pure motor hemiparesis due to and following lacunar infarction (disorder),Pure motor lacunar infarction,Exclude,Exclude
+ischemic_stroke,230691006,Cerebrovascular accident due to occlusion of cerebral artery (disorder),CVA - cerebrovascular accident due to cerebral artery occlusion,Exclude,Narrow
+ischemic_stroke,422504002,Ischemic stroke (disorder),Ischaemic stroke,Narrow,Narrow
+ischemic_stroke,724426006,Cerebral ischemic stroke due to extracranial large artery atherosclerosis (disorder),Cerebral ischaemic stroke due to extracranial large artery atherosclerosis,Narrow,Exclude
+ischemic_stroke,724425005,Cerebral ischemic stroke due to intracranial large artery atherosclerosis,Cerebral ischaemic stroke due to intracranial large artery atherosclerosis,Narrow,Exclude
+ischemic_stroke,724424009,Cerebral ischemic stroke due to small artery occlusion (disorder),Cerebral ischaemic stroke due to small artery occlusion,Narrow,Narrow
+ischemic_stroke,652287331000119104,Cerebrovascular accident of brainstem (disorder),Acute cerebrovascular accident of brainstem,Exclude,Exclude
+ischemic_stroke,724994008,Cerebral ischaemic stroke due to stenosis of extracranial large artery,Cerebral ischemic stroke due to stenosis of extracranial large artery (disorder) | Cerebral ischemic stroke due to stenosis of extracranial large artery,Narrow,Narrow
+ischemic_stroke,724993002,Cerebral ischemic stroke due to occlusion of extracranial large artery (disorder),Cerebral ischaemic stroke due to occlusion of extracranial large artery,Narrow,Narrow
+ischemic_stroke,140911000119109,Ischemic stroke with coma (disorder),Ischaemic stroke with coma,Narrow,Narrow
+ischemic_stroke,140921000119102,Ischemic stroke without coma,Ischaemic stroke without coma,Narrow,Narrow
+ischemic_stroke,195185009,Cerebral infarct due to thrombosis of precerebral arteries,Cerebral infarct due to thrombosis of precerebral artery (disorder) | Cerebral infarct due to thrombosis of precerebral artery,Narrow,Narrow
+ischemic_stroke,20059004,Occlusion of cerebral artery (disorder),Cerebral artery occlusion,Exclude,Exclude
+ischemic_stroke,595899961000119100,Acute cerebrovascular accident of basal ganglia,Cerebrovascular accident of basal ganglia | Cerebrovascular accident of basal ganglia (disorder),Exclude,Exclude
+ischemic_stroke,1142056004,Neonatal ischaemic stroke,Neonatal ischemic stroke | Neonatal ischemic stroke (disorder),Narrow,Narrow
+ischemic_stroke,788882003,Cerebral ischemic stroke due to global hypoperfusion with watershed infarct,Cerebral ischaemic stroke due to global hypoperfusion with watershed infarct,Narrow,Narrow
+ischemic_stroke,788883008,Cerebral ischemic stroke due to hypercoagulable state,Cerebral ischaemic stroke due to hypercoagulable state,Narrow,Narrow
+ischemic_stroke,788884002,Cerebral ischaemic stroke co-occurrent with subarachnoid haemorrhage,Cerebral ischemic stroke due to subarachnoid hemorrhage (disorder) | Cerebral ischemic stroke due to subarachnoid hemorrhage,Exclude,Exclude
+ischemic_stroke,16002151000119107,Cerebrovascular accident due to nonpyogenic thrombus of cerebral vein (disorder),Nonpyogenic cerebral venous thrombosis with stroke,Narrow,Narrow
+ischemic_stroke,16002191000119102,Cerebrovascular accident due to thrombus of left cerebellar artery (disorder),Left cerebellar artery thrombosis with stroke,Narrow,Narrow
+ischemic_stroke,788881005,Cerebral ischemic stroke due to aortic arch embolism,Cerebral ischaemic stroke due to aortic arch embolism,Narrow,Narrow
+ischemic_stroke,725132001,Ischaemic stroke without residual deficits,Ischemic stroke without residual deficits (disorder) | Ischemic stroke without residual deficits,Exclude,Narrow
+ischemic_stroke,329401000119103,Cerebrovascular accident due to embolus of left anterior cerebral artery (disorder),Left anterior cerebral artery embolism with stroke,Narrow,Narrow
+ischemic_stroke,151161000119102,Bilateral cerebral infarction due to precerebral arterial occlusion,Bilateral cerebral infarction due to precererbral arterial occlusion,Narrow,Narrow
+ischemic_stroke,788880006,Cerebral ischemic stroke due to dissection of artery,Cerebral ischaemic stroke due to dissection of artery,Narrow,Narrow
+ischemic_stroke,1344635001,Iatrogenic ischemic cerebral infarction,Iatrogenic ischemic infarct of cerebrum (disorder) | Iatrogenic ischaemic cerebral infarction,Narrow,Narrow
+ischemic_stroke,292681000119101,Cerebrovascular accident due to right vertebral artery occlusion,Cerebrovascular accident due to occlusion of right vertebral artery (disorder),Exclude,Narrow
+ischemic_stroke,722929005,Perinatal arterial ischemic stroke of fetus and/or neonate,Perinatal arterial ischaemic stroke of fetus and/or neonate,Narrow,Narrow
+ischemic_stroke,1197363004,Paediatric arterial ischaemic stroke,Pediatric arterial ischemic stroke | Pediatric arterial ischemic stroke (disorder),Narrow,Narrow
+kidney_disease,705495003,Hemodialysis system cleaning cartridge,Haemodialysis system cleaning cartridge,Unclassified,Unclassified
+kidney_disease,78544004,Chronic hypertensive uremia,Chronic hypertensive uraemia,Narrow,Narrow
+kidney_disease,234348004,Anemia of renal disease,Anaemia of renal disease,Narrow,Exclude
+kidney_disease,284348003,Removal of rejected kidney,Excision of rejected transplanted kidney (procedure),Exclude,Narrow
+kidney_disease,4181000119109,Pyelonephritis due to obstruction of urinary tract (disorder),Obstructive pyelonephritis,Narrow,Narrow
+kidney_disease,1196993005,Imaging guided repositioning of peritoneal dialysis catheter,Repositioning of peritoneal dialysis catheter using imaging guidance (procedure),Unclassified,Unclassified
+kidney_disease,718030008,Fluoroscopy guided antegrade insertion of stent into transplanted ureter,Antegrade insertion of stent into transplanted ureter using fluoroscopic guidance (procedure),Unclassified,Unclassified
+kidney_disease,405044002,Hemodialysis access site status (observable entity),Haemodialysis access site status,Exclude,Unclassified
+kidney_disease,278904002,Hemodialysis diet,Haemodialysis diet,Unclassified,Unclassified
+kidney_disease,61740001,"Insertion of cannula for haemodialysis, vein to vein","Insertion of cannula for hemodialysis, vein to vein (procedure) | Insertion of cannula for hemodialysis, vein to vein",Unclassified,Unclassified
+kidney_disease,197605007,Nephrotic syndrome in diabetes mellitus,Nephrotic syndrome due to diabetes mellitus (disorder) | Nephrotic syndrome due to diabetes mellitus,Narrow,Narrow
+kidney_disease,237888005,Hypophosphatemic rickets with nephrotic-glycosuric dwarfism (disorder),Hypophosphataemic rickets with nephrotic-glycosuric dwarfism,Narrow,Narrow
+kidney_disease,237904006,Renal failure-associated hyperphosphatemia,Renal failure-associated hyperphosphataemia,Narrow,Narrow
+kidney_disease,1333890001,Antegrade insertion of stent into bilateral transplanted ureters using fluoroscopic guidance (procedure),Fluoroscopy guided antegrade insertion of stent into bilateral transplanted ureters,Unclassified,Unclassified
+kidney_disease,93425004,Discolouration of kidney,Discoloration of kidney | Discoloration of kidney (disorder),Exclude,Exclude
+kidney_disease,704205002,Nephropathy induced by tacrolimus,Nephropathy caused by tacrolimus (disorder),Narrow,Narrow
+kidney_disease,445646001,Prerenal azotemia (disorder),Prerenal azotaemia,Exclude,Unclassified
+kidney_disease,1333889005,Fluoroscopy guided antegrade insertion of stent into right transplanted ureter,Antegrade insertion of stent into right transplanted ureter using fluoroscopic guidance (procedure),Unclassified,Unclassified
+kidney_disease,1333888002,Fluoroscopy guided antegrade insertion of stent into left transplanted ureter,Antegrade insertion of stent into left transplanted ureter using fluoroscopic guidance (procedure),Unclassified,Unclassified
+kidney_disease,12245621000119102,Postprocedural acute renal failure,Acute renal failure following procedure (disorder),Narrow,Narrow
+kidney_disease,462976008,Haemodialysis dialyser reprocessing system,Hemodialysis dialyzer reprocessing system (physical object) | Hemodialysis dialyzer reprocessing system,Unclassified,Unclassified
+kidney_disease,1365978008,Minimal change nephrotic syndrome,Nephrotic syndrome due to minimal change disease (disorder),Narrow,Narrow
+kidney_disease,439516000,Hemodialysis therapy discontinued,Haemodialysis therapy discontinued,Unclassified,Narrow
+kidney_disease,704204003,Nephropathy caused by lead (disorder),Nephropathy induced by lead,Narrow,Narrow
+kidney_disease,27929005,Arteriovenous fistulisation,Arteriovenous fistulization (procedure) | Arteriovenous fistulization,Unclassified,Unclassified
+kidney_disease,95571006,Hemorrhage of kidney,Haemorrhage of kidney,Exclude,Exclude
+kidney_disease,405937008,"Nephroblastoma, favourable histology","Nephroblastoma, favorable histology | Nephroblastoma, favorable histology (morphologic abnormality)",Unclassified,Unclassified
+kidney_disease,11109001,Miscarriage with uremia (disorder),Miscarriage with uraemia,Exclude,Unclassified
+kidney_disease,722120008,Drug-induced membranous nephropathy,Membranous glomerulonephritis caused by drug (disorder),Narrow,Narrow
+kidney_disease,733342000,Ischemic contracture of kidney,Ischaemic contracture of kidney,Narrow,Exclude
+kidney_disease,1367667001,Glomerulopathy due to myeloproliferative disorder,Disorder of glomerulus due to myeloproliferative disorder (disorder),Narrow,Narrow
+kidney_disease,1148919002,Glomerular disease due to double heterozygous sickling disorder,Disorder of glomerulus due to double heterozygous sickling disorder (disorder),Narrow,Narrow
+kidney_disease,1148926002,Hypophosphatemia due to chronic kidney disease (disorder),Hypophosphataemia due to chronic kidney disease,Exclude,Narrow
+kidney_disease,1148928001,Hypocalcemia due to chronic kidney disease (disorder),Hypocalcaemia due to chronic kidney disease,Narrow,Narrow
+kidney_disease,1148934008,Hypercalcaemia due to chronic kidney disease,Hypercalcemia due to chronic kidney disease (disorder) | Hypercalcemia due to chronic kidney disease,Narrow,Narrow
+kidney_disease,1148936005,Hyperphosphatemia due to chronic kidney disease,Hyperphosphataemia due to chronic kidney disease,Exclude,Narrow
+kidney_disease,420279001,Renal disorder associated with type 2 diabetes mellitus,Renal disorder due to type 2 diabetes mellitus | Renal disorder due to type 2 diabetes mellitus (disorder),Narrow,Exclude
+kidney_disease,722078002,Acquired obstructive nephropathy due to neurogenic bladder,Obstructive nephropathy due to neurogenic bladder (disorder),Narrow,Narrow
+kidney_disease,722081007,Obstructive nephropathy due to prostate cancer,Obstructive nephropathy due to carcinoma of prostate (disorder),Narrow,Narrow
+kidney_disease,722082000,Obstructive nephropathy due to prostatic hypertrophy,Obstructive nephropathy due to benign prostatic hyperplasia (disorder),Narrow,Narrow
+kidney_disease,1092371000119103,Pyelonephritis caused by Salmonella (disorder),Salmonella pyelonephritis,Narrow,Narrow
+kidney_disease,722086002,Malignancy-associated membranous nephropathy,Membranous glomerulonephritis due to malignant neoplastic disease (disorder),Narrow,Narrow
+kidney_disease,402458002,Hemodialysis-associated secondary amyloidosis of skin (disorder),Haemodialysis-associated secondary amyloidosis of skin,Exclude,Exclude
+kidney_disease,722096006,Acute kidney injury due to hypovolaemia,Acute kidney injury due to hypovolemia (disorder) | Acute kidney injury due to hypovolemia,Narrow,Narrow
+kidney_disease,443993009,Quantitative measurement of creatinine in 2 hour postperitoneal dialysis fluid specimen,Quantitative measurement of mass concentration of creatinine in 2 hour postperitoneal dialysis fluid specimen (procedure),Unclassified,Exclude
+kidney_disease,367821000119106,Hypertension due to compression of renal parenchyma (disorder),Page kidney,Exclude,Narrow
+kidney_disease,427555000,Glomerulonephritis co-occurrent and due to Wegener's granulomatosis,Glomerulonephritis due to Wegener's granulomatosis | Glomerulonephritis due to granulomatosis with polyangiitis (disorder) | Glomerulonephritis due to granulomatosis with polyangiitis,Unclassified,Narrow
+kidney_disease,425455002,Glomerulonephritis due to diabetes mellitus (disorder),Diabetic glomerulonephritis,Narrow,Narrow
+kidney_disease,239932005,Primary pauci-immune necrotising and crescentic glomerulonephritis,Primary pauci-immune necrotizing and crescentic glomerulonephritis | Primary pauci-immune necrotizing and crescentic glomerulonephritis (disorder),Unclassified,Narrow
+kidney_disease,94181000119108,Congenital duplication of renal collecting system without obstruction (disorder),Duplicated collecting system without obstruction,Exclude,Exclude
+kidney_disease,725592009,Congenital membranous nephropathy due to maternal anti-neutral endopeptidase alloimmunisation,Congenital membranous nephropathy due to maternal anti-neutral endopeptidase alloimmunization | Congenital membranous nephropathy due to maternal anti-neutral endopeptidase alloimmunization (disorder),Narrow,Unclassified
+kidney_disease,254923001,Solitary fibrous tumour of kidney,Solitary fibrous tumor of kidney | Solitary fibrous tumor of kidney (disorder),Narrow,Narrow
+kidney_disease,710565001,Nephropathy due to ischemia (disorder),Ischaemic nephropathy | Ischemic nephropathy,Narrow,Narrow
+kidney_disease,152421000119107,Hemodialysis procedure done,Haemodialysis procedure done,Unclassified,Unclassified
+kidney_disease,282364005,Immunoglobulin A nephropathy associated with liver disease (disorder),IgA nephropathy associated with liver disease,Narrow,Narrow
+kidney_disease,1269225005,Hemolytic uremic syndrome with DGKE deficiency,Hemolytic uremic syndrome with diacylglycerol kinase epsilon deficiency (disorder) | Haemolytic uraemic syndrome with DGKE deficiency,Narrow,Narrow
+kidney_disease,233584001,Continuous arteriovenous hemofiltration,Continuous arteriovenous haemofiltration,Unclassified,Unclassified
+kidney_disease,1231474000,Solution for haemodialysis,Solution for hemodialysis | Conventional release solution for hemodialysis (dose form),Unclassified,Narrow
+kidney_disease,276634002,Idiopathic hyperphosphatasemia,Idiopathic hyperphosphatasaemia,Unclassified,Exclude
+kidney_disease,444423002,Quantitative measurement of mass concentration of glucose in predialysis peritoneal dialysis fluid specimen (procedure),Quantitative measurement of glucose in predialysis peritoneal dialysis fluid specimen,Unclassified,Unclassified
+kidney_disease,704203009,Nephropathy caused by ciclosporin (disorder),Nephropathy induced by cyclosporine,Narrow,Narrow
+kidney_disease,233579007,Continuous arteriovenous hemodialysis (procedure),Continuous arteriovenous haemodialysis,Unclassified,Unclassified
+kidney_disease,233580005,Continuous venovenous hemodialysis (procedure),Continuous venovenous haemodialysis,Unclassified,Narrow
+kidney_disease,233582002,Intermittent haemofiltration,Intermittent hemofiltration (procedure) | Intermittent hemofiltration,Unclassified,Unclassified
+kidney_disease,233583007,Continuous hemofiltration (procedure),Continuous haemofiltration,Unclassified,Unclassified
+kidney_disease,233576000,Intermittent haemodialysis with sequential ultrafiltration,Intermittent hemodialysis with sequential ultrafiltration (procedure) | Intermittent hemodialysis with sequential ultrafiltration,Unclassified,Narrow
+kidney_disease,233577009,Intermittent hemodialysis with continuous ultrafiltration (procedure),Intermittent haemodialysis with continuous ultrafiltration,Unclassified,Exclude
+kidney_disease,233578004,Continuous haemodialysis,Continuous hemodialysis | Continuous hemodialysis (procedure),Exclude,Narrow
+kidney_disease,63421002,Insertion of cannula for hemodialysis (procedure),Insertion of cannula for haemodialysis,Unclassified,Unclassified
+kidney_disease,233575001,Intermittent hemodialysis (procedure),Intermittent haemodialysis,Exclude,Narrow
+kidney_disease,838314000,Calcific arteriolopathy due to uremia,Calcific arteriolopathy due to uraemia,Narrow,Narrow
+kidney_disease,704055002,Nephropathy caused by amphotericin (disorder),Nephropathy induced by amphotericin,Narrow,Narrow
+kidney_disease,717787005,Familial hypomagnesemia hypercalciuria nephrocalcinosis with severe ocular involvement,Familial hypomagnesaemia hypercalciuria nephrocalcinosis with severe ocular involvement,Unclassified,Unclassified
+kidney_disease,431781000,Fluoroscopy guided insertion of tunnelled dialysis catheter,Insertion of tunneled dialysis catheter using fluoroscopic guidance with contrast (procedure) | Fluoroscopy guided insertion of tunneled dialysis catheter | Insertion of tunnelled dialysis catheter using fluoroscopic guidance,Unclassified,Unclassified
+kidney_disease,783187005,Aseptic peritoneal eosinophilia due to and following dialysis (disorder),Aseptic peritoneal eosinophilia after dialysis,Exclude,Exclude
+kidney_disease,1304111007,Familial primary hypomagnesemia with hypercalciuria and nephrocalcinosis,Familial primary hypomagnesaemia with hypercalciuria and nephrocalcinosis,Unclassified,Unclassified
+kidney_disease,1284922006,Hemodialysis catheter care,Haemodialysis catheter care,Unclassified,Exclude
+kidney_disease,432509002,Insertion of dialysis catheter using Doppler ultrasound guidance (procedure),Doppler ultrasound guided insertion of dialysis catheter,Unclassified,Unclassified
+kidney_disease,68779003,Primary IgA nephropathy,Primary immunoglobulin A nephropathy (disorder),Unclassified,Narrow
+kidney_disease,236407003,IgA nephropathy,Immunoglobulin A nephropathy (disorder),Narrow,Narrow
+kidney_disease,1148876001,Glomerular disease due to familial hematuria,Glomerular disease associated with familial haematuria | Disorder of glomerulus due to familial hematuria (disorder),Narrow,Narrow
+kidney_disease,1148871006,Glomerular disease due to Finnish type congenital nephrotic syndrome,Disorder of glomerulus due to Finnish type congenital nephrotic syndrome (disorder),Narrow,Narrow
+kidney_disease,1148873009,Glomerular disease due to hematological disease,Disorder of glomerulus due to hematological disease (disorder) | Glomerular disease due to haematological disease,Narrow,Narrow
+kidney_disease,1148867008,Disorder of glomerulus due to mitochondrial cytopathy (disorder),Glomerular disease due to mitochondrial cytopathy,Narrow,Narrow
+kidney_disease,765100000,Ribonucleotide reductase regulatory TP53 inducible subunit M2B-related mitochondrial deoxyribonucleic acid depletion syndrome encephalomyopathic form with renal tubulopathy (disorder),"RRM2B-related mitochondrial DNA depletion syndrome, encephalomyopathic form with renal tubulopathy",Narrow,Narrow
+kidney_disease,816156006,Relative hypovolemia,Relative hypovolaemia,Unclassified,Unclassified
+kidney_disease,225282005,Washing back through haemodialysis lines,Washing back through hemodialysis lines | Washing back through hemodialysis lines (procedure),Unclassified,Unclassified
+kidney_disease,1148869006,Disorder of glomerulus due to neoplastic disease (disorder),Glomerular disease due to neoplastic disease,Narrow,Narrow
+kidney_disease,408667000,Haemodialysis-associated hypotension,Hemodialysis-associated hypotension | Hemodialysis-associated hypotension (disorder),Unclassified,Exclude
+kidney_disease,1592005,Failed attempted termination of pregnancy with uremia,Failed attempted termination of pregnancy with uraemia | Failed attempted abortion with uremia (disorder),Unclassified,Unclassified
+kidney_disease,77186001,Failed attempted abortion with renal tubular necrosis (disorder),Failed attempted termination of pregnancy with renal tubular necrosis,Exclude,Narrow
+kidney_disease,17380002,Failed attempted termination of pregnancy with acute renal failure,Failed attempted abortion with acute renal failure (disorder),Exclude,Narrow
+kidney_disease,443143006,Dependence on hemodialysis,Dependence on haemodialysis,Narrow,Narrow
+kidney_disease,718331002,Hemodialysis care assessment (procedure),Haemodialysis care assessment,Exclude,Narrow
+kidney_disease,718330001,Haemodialysis care,Hemodialysis care (regime/therapy) | Hemodialysis care,Exclude,Narrow
+kidney_disease,714814006,Persistent hematuria co-occurrent and due to dense deposit disease (disorder),Persistent haematuria co-occurrent and due to dense deposit disease,Narrow,Narrow
+kidney_disease,714815007,Recurrent hematuria co-occurrent and due to diffuse crescentic glomerulonephritis (disorder),Recurrent haematuria co-occurrent and due to diffuse crescentic glomerulonephritis,Narrow,Narrow
+kidney_disease,714816008,Persistent hematuria co-occurrent and due to diffuse crescentic glomerulonephritis,Persistent haematuria co-occurrent and due to diffuse crescentic glomerulonephritis,Narrow,Narrow
+kidney_disease,714817004,Recurrent hematuria co-occurrent and due to diffuse endocapillary proliferative glomerulonephritis (disorder),Recurrent haematuria co-occurrent and due to diffuse endocapillary proliferative glomerulonephritis,Narrow,Narrow
+kidney_disease,714813000,Recurrent hematuria co-occurrent and due to dense deposit disease (disorder),Recurrent haematuria co-occurrent and due to dense deposit disease,Narrow,Narrow
+kidney_disease,714822004,Persistent hematuria co-occurrent and due to diffuse membranous glomerulonephritis (disorder),Persistent haematuria co-occurrent and due to diffuse membranous glomerulonephritis,Narrow,Narrow
+kidney_disease,714818009,Persistent haematuria co-occurrent and due to diffuse endocapillary proliferative glomerulonephritis,Persistent hematuria co-occurrent and due to diffuse endocapillary proliferative glomerulonephritis (disorder) | Persistent hematuria co-occurrent and due to diffuse endocapillary proliferative glomerulonephritis,Narrow,Narrow
+kidney_disease,714819001,Recurrent hematuria co-occurrent and due to diffuse mesangiocapillary glomerulonephritis (disorder),Recurrent haematuria co-occurrent and due to diffuse mesangiocapillary glomerulonephritis,Narrow,Narrow
+kidney_disease,714820007,Persistent hematuria co-occurrent and due to diffuse mesangiocapillary glomerulonephritis (disorder),Persistent haematuria co-occurrent and due to diffuse mesangiocapillary glomerulonephritis,Narrow,Narrow
+kidney_disease,714821006,Recurrent hematuria co-occurrent and due to diffuse membranous glomerulonephritis (disorder),Recurrent haematuria co-occurrent and due to diffuse membranous glomerulonephritis,Narrow,Narrow
+kidney_disease,714825002,Recurrent hematuria co-occurrent and due to diffuse mesangial proliferative glomerulonephritis (disorder),Recurrent haematuria co-occurrent and due to diffuse mesangial proliferative glomerulonephritis,Narrow,Narrow
+kidney_disease,714826001,Persistent hematuria co-occurrent and due to diffuse mesangial proliferative glomerulonephritis,Persistent haematuria co-occurrent and due to diffuse mesangial proliferative glomerulonephritis,Narrow,Narrow
+kidney_disease,714827005,Recurrent hematuria co-occurrent and due to focal and segmental glomerular lesions (disorder),Recurrent haematuria co-occurrent and due to focal and segmental glomerular lesions,Narrow,Narrow
+kidney_disease,714828000,Persistent hematuria co-occurrent and due to focal and segmental glomerular lesions,Persistent haematuria co-occurrent and due to focal and segmental glomerular lesions,Narrow,Narrow
+kidney_disease,714823009,Recurrent haematuria co-occurrent and due to minor glomerular abnormality,Recurrent hematuria co-occurrent and due to minor glomerular abnormality | Recurrent hematuria co-occurrent and due to minor glomerular abnormality (disorder),Unclassified,Exclude
+kidney_disease,714824003,Persistent hematuria co-occurrent and due to minor glomerular abnormality (disorder),Persistent haematuria co-occurrent and due to minor glomerular abnormality,Narrow,Narrow
+kidney_disease,1148915008,Glomerular disease due to thin basement membrane nephropathy,Disorder of glomerulus due to thin basement membrane nephropathy (disorder),Narrow,Narrow
+kidney_disease,723657005,Hemodialysis system chlorine monitor,Haemodialysis system chlorine monitor,Unclassified,Unclassified
+kidney_disease,108201000119105,Secondary undifferentiated large cell malignant neoplasm of kidney,Undifferentiated large cell carcinoma metastatic to kidney (disorder),Narrow,Narrow
+kidney_disease,1259584009,Dementia due to and following dialysis (disorder),Post-dialysis dementia,Exclude,Exclude
+kidney_disease,82525005,Multiple congenital cysts of kidney,Congenital cystic kidney disease (disorder),Narrow,Narrow
+kidney_disease,449288005,Infection of hemodialysis arteriovenous fistula,Infection of arteriovenous fistula for hemodialysis (disorder) | Infection of haemodialysis arteriovenous fistula,Unclassified,Exclude
+kidney_disease,1144973003,Disorder of kidney due to systemic lupus erythematosus (disorder),Renal disorder due to systemic lupus erythematosus,Narrow,Narrow
+kidney_disease,723373006,Uromodulin related autosomal dominant tubulointerstitial kidney disease (disorder),UMOD-related autosomal dominant tubulointerstitial kidney disease,Narrow,Narrow
+kidney_disease,1144916002,Soft tissue calcification due to chronic kidney disease,Calcification of soft tissue due to chronic kidney disease (disorder),Narrow,Narrow
+kidney_disease,708931003,Maintenance haemodialysis,Maintenance hemodialysis | Maintenance hemodialysis (procedure),Narrow,Narrow
+kidney_disease,50182002,Hemodialysis fluid,Haemodialysis fluid,Unclassified,Exclude
+kidney_disease,420051002,Hemodialysis fluid,Haemodialysis fluid,Unclassified,Exclude
+kidney_disease,236535001,Glomerulopathy with giant fibrillar deposits (disorder),Glomerulopathy with fibronectin deposits 1,Narrow,Narrow
+kidney_disease,251869004,Adequacy of haemodialysis,Adequacy of hemodialysis (finding) | Adequacy of hemodialysis,Unclassified,Narrow
+kidney_disease,358264008,Glucose free continuous hemodialysis solution,Glucose free continuous haemodialysis solution,Unclassified,Unclassified
+kidney_disease,236499007,Microalbuminuric nephropathy due to diabetes mellitus (disorder),Microalbuminuric diabetic nephropathy,Narrow,Narrow
+kidney_disease,358241006,Continuous hemodialysis solution,Continuous haemodialysis solution,Unclassified,Exclude
+kidney_disease,358242004,Haemodialysis liquid concentrate,Hemodialysis liquid concentrate (product) | Hemodialysis liquid concentrate,Unclassified,Unclassified
+kidney_disease,1237275009,Concentrate for solution for hemodialysis,Concentrate for conventional release solution for hemodialysis (dose form) | Concentrate for solution for haemodialysis,Unclassified,Unclassified
+kidney_disease,358240007,Hemodialysis concentrate,Haemodialysis concentrate,Unclassified,Unclassified
+kidney_disease,358243009,Hemodialysis dry concentrate (product),Haemodialysis dry concentrate,Unclassified,Unclassified
+kidney_disease,358244003,Acid hemodialysis liquid concentrate (product),Acid haemodialysis liquid concentrate,Unclassified,Unclassified
+kidney_disease,358253005,Glucose free acetate haemodialysis liquid concentrate,Glucose free acetate hemodialysis liquid concentrate (product) | Glucose free acetate hemodialysis liquid concentrate,Unclassified,Unclassified
+kidney_disease,358250008,Acetate haemodialysis dry concentrate,Acetate hemodialysis dry concentrate | Acetate hemodialysis dry concentrate (product),Unclassified,Unclassified
+kidney_disease,358251007,Glucose free acid hemodialysis liquid concentrate,Glucose free acid haemodialysis liquid concentrate,Unclassified,Unclassified
+kidney_disease,358245002,Basic bicarbonate hemodialysis liquid concentrate,Basic bicarbonate haemodialysis liquid concentrate,Unclassified,Unclassified
+kidney_disease,358248000,Basic bicarbonate hemodialysis dry concentrate,Basic bicarbonate haemodialysis dry concentrate,Unclassified,Unclassified
+kidney_disease,358246001,Acetate hemodialysis liquid concentrate (product),Acetate haemodialysis liquid concentrate,Unclassified,Unclassified
+kidney_disease,358247005,Acidic bicarbonate hemodialysis dry concentrate,Acidic bicarbonate haemodialysis dry concentrate,Unclassified,Unclassified
+kidney_disease,190829000,Chronic urate nephropathy (disorder),Chronic gouty nephropathy,Narrow,Narrow
+kidney_disease,236519008,Chronic disease of kidney caused by drug (disorder),Chronic drug-induced renal disease,Narrow,Narrow
+kidney_disease,276627004,Congenital uraemia,Congenital uremia | Congenital uremia (disorder),Unclassified,Narrow
+kidney_disease,236511006,Macroglobulinemic nephropathy (disorder),Macroglobulinaemic nephropathy,Narrow,Narrow
+kidney_disease,448423006,Removal of hemodialysis catheter (procedure),Removal of haemodialysis catheter,Unclassified,Unclassified
+kidney_disease,721840000,"Hyperuricaemia, anaemia, renal failure syndrome","Hyperuricemia, anemia, renal failure syndrome | Hyperuricemia, anemia, renal failure syndrome (disorder)",Narrow,Narrow
+kidney_disease,4390004,Lithium nephropathy,Disorder of kidney caused by lithium (disorder),Narrow,Narrow
+kidney_disease,236521003,Disorder of kidney caused by penicillamine (disorder),Penicillamine nephropathy,Narrow,Narrow
+kidney_disease,204957003,Medullary cystic disease (disorder),Medullary cystic disease of the kidney,Narrow,Unclassified
+kidney_disease,1148883008,Glomerular disease due to coagulation disorder,Disorder of glomerulus due to coagulation disorder (disorder),Narrow,Narrow
+kidney_disease,1148884002,Glomerular disease due to complement system disorder,Disorder of glomerulus due to complement system disorder (disorder),Narrow,Narrow
+kidney_disease,1148881005,Glomerular disease due to diffuse mesangial sclerosis,Disorder of glomerulus due to diffuse mesangial sclerosis (disorder),Narrow,Narrow
+kidney_disease,1148882003,Glomerular disease due to familial disease,Disorder of glomerulus due to familial disease (disorder),Narrow,Narrow
+kidney_disease,1187615007,"Thrombocytopenia, anasarca, fever, renal insufficiency, organomegaly syndrome (disorder)",TAFRO syndrome,Narrow,Exclude
+kidney_disease,1087041000119107,Gonorrhea of kidney and ureter,Infection of kidney and ureter caused by Neisseria gonorrhoeae (disorder),Narrow,Narrow
+kidney_disease,723720008,"Sex reversion, kidney, adrenal and lung dysgenesis syndrome (disorder)",SERKAL syndrome,Exclude,Narrow
+kidney_disease,58797008,Disorder due to and following transplant of kidney (disorder),Disorder of transplanted kidney,Narrow,Narrow
+kidney_disease,237230004,Uremia in pregnancy without hypertension (disorder),Uraemia in pregnancy without hypertension,Narrow,Unclassified
+kidney_disease,236452000,Chronic tubulointerstitial nephritis caused by drug (disorder),Chronic drug-induced tubulointerstitial nephritis,Narrow,Narrow
+kidney_disease,26944003,Acute megaloblastic anemia due to dialysis,Acute megaloblastic anaemia due to dialysis,Exclude,Narrow
+kidney_disease,371019009,Azotaemia due to intrarenal disease,Azotemia due to intrarenal disease | Azotemia due to intrarenal disease (disorder),Narrow,Exclude
+kidney_disease,724612006,Osteonecrosis due to and following renal dialysis,Avascular necrosis of bone due to and following renal dialysis (disorder),Exclude,Narrow
+kidney_disease,432952005,Percutaneous transluminal angioplasty of dialysis fistula using fluoroscopic guidance with contrast (procedure),Fluoroscopy guided percutaneous transluminal angioplasty of dialysis fistula with contrast,Unclassified,Unclassified
+kidney_disease,49708008,Anemia of chronic renal failure (disorder),Anaemia of chronic renal failure,Narrow,Narrow
+kidney_disease,1148921007,Glomerular disorder due to sickle cell trait,Disorder of glomerulus due to sickle cell trait (disorder),Narrow,Narrow
+kidney_disease,1148903009,Secondary disorder of glomerulus (disorder),Secondary glomerular disease,Narrow,Narrow
+kidney_disease,190406000,Malnutrition-related diabetes mellitus with ketoacidosis,Ketoacidosis due to malnutrition related diabetes mellitus (disorder),Unclassified,Unclassified
+kidney_disease,233586004,Hemodiafiltration (procedure),Haemodiafiltration,Exclude,Narrow
+kidney_disease,1148885001,Glomerular disease due to action myoclonus renal failure syndrome,Disorder of glomerulus due to action myoclonus renal failure syndrome (disorder),Narrow,Narrow
+kidney_disease,1148887009,Disorder of glomerulus due to Alport syndrome (disorder),Glomerular disease due to Alport syndrome,Narrow,Narrow
+kidney_disease,1269270002,Infection-related hemolytic uremic syndrome,Infection-related haemolytic uraemic syndrome,Unclassified,Narrow
+kidney_disease,1293264009,Atypical haemolytic uraemic syndrome with complement gene abnormality,Atypical hemolytic uremic syndrome with complement gene abnormality | Atypical hemolytic uremic syndrome with complement gene abnormality (disorder),Unclassified,Narrow
+kidney_disease,446048008,Change of prescription for hemodialysis (procedure),Change of prescription for haemodialysis,Unclassified,Unclassified
+kidney_disease,90971000119103,Vasculitis with glomerulonephritis,Glomerulonephritis co-occurrent and due to vasculitis (disorder),Unclassified,Narrow
+kidney_disease,1144975005,Disorder of glomerulus due to thrombotic thrombocytopenic purpura (disorder),Glomerular disorder due to thrombotic thrombocytopenic purpura,Narrow,Narrow
+kidney_disease,1144972008,Acute tubulo-interstitial nephritis due to immunological disorder,Acute tubulo-interstitial nephritis due to disorder of immune function (disorder),Narrow,Narrow
+kidney_disease,1177195002,Postrenal uraemia,Postrenal uremia (disorder) | Postrenal uremia,Unclassified,Exclude
+kidney_disease,741000119101,Chronic kidney disease stage 2 due to type 2 diabetes mellitus (disorder),Chronic kidney disease stage 2 associated with type 2 diabetes mellitus,Narrow,Narrow
+kidney_disease,731000119105,Chronic kidney disease stage 3 due to type 2 diabetes mellitus,Chronic kidney disease stage 3 associated with type 2 diabetes mellitus,Narrow,Narrow
+kidney_disease,751000119104,Chronic kidney disease stage 1 associated with type 2 diabetes mellitus,Chronic kidney disease stage 1 due to type 2 diabetes mellitus (disorder) | Chronic kidney disease stage 1 due to type 2 diabetes mellitus,Narrow,Narrow
+kidney_disease,711000119100,Chronic kidney disease stage 5 associated with type 2 diabetes mellitus,Chronic kidney disease stage 5 due to type 2 diabetes mellitus (disorder) | Chronic kidney disease stage 5 due to type 2 diabetes mellitus,Narrow,Narrow
+kidney_disease,721000119107,Chronic kidney disease stage 4 associated with type 2 diabetes mellitus,Chronic kidney disease stage 4 due to type 2 diabetes mellitus | Chronic kidney disease stage 4 due to type 2 diabetes mellitus (disorder),Narrow,Narrow
+kidney_disease,236463002,Hyperkalemic renal tubular acidosis (disorder),Hyperkalaemic renal tubular acidosis,Narrow,Narrow
+kidney_disease,236464008,Hyporeninaemic hypoaldosteronism,Hyporeninemic hypoaldosteronism | Hyporeninemic hypoaldosteronism (disorder),Unclassified,Unclassified
+kidney_disease,1144325002,Bilateral atrophy of kidney,Atrophy of bilateral kidney (disorder),Narrow,Narrow
+kidney_disease,1144979004,Glomerular disorder due to hemolytic uremic syndrome,Disorder of glomerulus due to hemolytic uremic syndrome (disorder) | Glomerular disorder due to haemolytic uraemic syndrome,Narrow,Narrow
+kidney_disease,462912002,Haemodialysis dialysate tubing,Hemodialysis dialysate tubing (physical object) | Hemodialysis dialysate tubing,Unclassified,Exclude
+kidney_disease,365399009,Adequacy of dialysis - finding,Finding of adequacy of dialysis (finding),Exclude,Narrow
+kidney_disease,236411009,IgM nephropathy,Immunoglobulin M nephropathy (disorder),Narrow,Narrow
+kidney_disease,59596005,Hemodialysis education at home (procedure),Haemodialysis education at home,Unclassified,Unclassified
+kidney_disease,34897002,"Hemodialysis, maintenance in hospital","Haemodialysis, maintenance in hospital",Narrow,Narrow
+kidney_disease,68341005,"Hemodialysis, supervision at home (procedure)","Haemodialysis, supervision at home",Exclude,Narrow
+kidney_disease,67970008,"Hemodialysis, maintenance at home (procedure)","Haemodialysis, maintenance at home",Unclassified,Narrow
+kidney_disease,286621006,Primate xenogenous transplant kidney (substance),Primate xenotransplant kidney,Exclude,Exclude
+kidney_disease,286624003,Allogeneic transplant kidney (substance),Allotransplant kidney,Exclude,Narrow
+kidney_disease,286625002,Cadaver allotransplant kidney,Cadaver allogeneic transplant kidney (substance),Exclude,Narrow
+kidney_disease,286619001,Pig xenotransplant kidney,Pig xenogenous transplant kidney (substance),Exclude,Narrow
+kidney_disease,236428007,Acute kidney injury due to nephrotoxicity (disorder),Nephrotoxic acute renal failure,Narrow,Narrow
+kidney_disease,286636009,Autotransplant kidney,Autologous transplant kidney (substance),Exclude,Narrow
+kidney_disease,708932005,Emergency haemodialysis,Emergency hemodialysis | Emergency hemodialysis (procedure),Exclude,Narrow
+kidney_disease,310489004,Care of haemodialysis equipment,Care of hemodialysis equipment (regime/therapy) | Care of hemodialysis equipment,Unclassified,Unclassified
+kidney_disease,133031000119106,Thrombosis of arteriovenous graft caused by hemodialysis arteriovenous access device (disorder),Thrombosis of arteriovenous graft due to hemodialysis arteriovenous access device | Thrombosis of arteriovenous graft caused by haemodialysis arteriovenous access device | Thrombosis of arteriovenous graft due to haemodialysis arteriovenous access device,Unclassified,Unclassified
+kidney_disease,718019005,Haemodialysis care management,Hemodialysis care management (procedure) | Hemodialysis care management,Exclude,Narrow
+kidney_disease,450866001,Hemodialysis catheter,Haemodialysis catheter,Unclassified,Exclude
+kidney_disease,236398000,Crescentic glomerulonephritis (disorder),Idiopathic crescentic glomerulonephritis,Narrow,Narrow
+kidney_disease,68544003,Acute glomerulonephritis due to and following streptococcal infection (disorder),Acute post-streptococcal glomerulonephritis,Narrow,Narrow
+kidney_disease,81987005,"Familial hypokalemic alkalosis, Gullner type (disorder)","Familial hypokalaemic alkalosis, Gullner type",Unclassified,Unclassified
+kidney_disease,463020009,Haemodialysis dialysate tester,Hemodialysis dialysate tester | Hemodialysis dialysate tester (physical object),Unclassified,Unclassified
+kidney_disease,462275000,"Hemodialysis catheter, implantable","Haemodialysis catheter, implantable",Unclassified,Unclassified
+kidney_disease,236505008,Cryoglobulinaemic glomerulonephritis,Cryoglobulinemic glomerulonephritis | Cryoglobulinemic glomerulonephritis (disorder),Unclassified,Narrow
+kidney_disease,236538004,Acute disorder of hemodialysis,Acute disorder of haemodialysis,Exclude,Narrow
+kidney_disease,197580009,Acute nephritis with lesions of necrotizing glomerulitis (disorder),Acute nephritis with lesions of necrotising glomerulitis,Narrow,Narrow
+kidney_disease,236402009,Ischemic glomerulopathy,Ischaemic glomerulopathy | Glomerulopathy due to ischemia (disorder),Narrow,Narrow
+kidney_disease,236369004,Renal acidemia,Renal acidaemia,Narrow,Exclude
+kidney_disease,1293004000,Acute tubular necrosis due to ischemia,Acute tubular necrosis due to ischaemia,Narrow,Narrow
+kidney_disease,444450007,Quantitative measurement of mass concentration of glucose in peritoneal dialysis fluid specimen at 4 hours postperitoneal dialysis (procedure),Quantitative measurement of concentration of glucose in peritoneal dialysis fluid at 4 hours postperitoneal dialysis,Unclassified,Unclassified
+kidney_disease,462826005,Hemodialysis system control/monitor (physical object),Haemodialysis system control/monitor,Unclassified,Unclassified
+kidney_disease,11932001,Stabilizing hemodialysis (procedure),Stabilising haemodialysis,Exclude,Narrow
+kidney_disease,57274006,Initial hemodialysis,Initial haemodialysis,Exclude,Narrow
+kidney_disease,463031001,Haemodialysis system central monitor,Hemodialysis system central monitor | Hemodialysis system central monitor (physical object),Unclassified,Unclassified
+kidney_disease,420514000,Persistent proteinuria associated with type 1 diabetes mellitus,Persistent proteinuria due to type 1 diabetes mellitus | Persistent proteinuria due to type 1 diabetes mellitus (disorder),Exclude,Exclude
+kidney_disease,307618001,Juxtaglomerular tumour,Juxtaglomerular tumor | Juxtaglomerular tumor (disorder),Unclassified,Unclassified
+kidney_disease,462550000,"Hemodialysis system, institutional/home-use","Haemodialysis system, institutional/home-use",Exclude,Unclassified
+kidney_disease,1144909003,Chronic tubulointerstitial nephritis due to connective tissue disorder (disorder),Chronic tubulo-interstitial nephritis due to connective tissue disorder,Narrow,Narrow
+kidney_disease,735474009,Ischemia of kidney,Ischaemia of kidney,Narrow,Exclude
+kidney_disease,707324008,Anaemia in end stage renal disease,Anemia in end stage renal disease | Anemia co-occurrent and due to end stage renal disease (disorder),Exclude,Exclude
+kidney_disease,707323002,Anemia in chronic kidney disease,Anemia co-occurrent and due to chronic kidney disease (disorder) | Anaemia in chronic kidney disease,Narrow,Exclude
+kidney_disease,444224006,Quantitative measurement of mass concentration of creatinine in 4 hour postperitoneal dialysis fluid specimen (procedure),Quantitative measurement of creatinine in 4 hour postperitoneal dialysis fluid specimen,Unclassified,Unclassified
+kidney_disease,422593004,Acute renal failure caused by angiotensin-converting-enzyme inhibitor,Acute renal failure due to ACE inhibitor,Narrow,Narrow
+kidney_disease,432621000124105,Hospital admission from dialysis facility,"Hospital admission, transfer from dialysis facility",Exclude,Narrow
+kidney_disease,295111000119108,Nephrotic syndrome co-occurrent and due to systemic lupus erythematosus (disorder),Systemic lupus erythematosus co-occurrent and due to nephrotic syndrome,Narrow,Narrow
+kidney_disease,15959221000119103,Bilateral neoplasm of uncertain behaviour of renal pelvises,Neoplasm of uncertain behavior of bilateral renal pelvises (disorder) | Bilateral neoplasm of uncertain behavior of renal pelvises,Exclude,Narrow
+kidney_disease,32599008,Hemodialysis-associated amyloidosis (disorder),Haemodialysis-associated amyloidosis,Narrow,Exclude
+kidney_disease,1169358003,"Multinucleated neurons, anhydramnios, renal dysplasia, cerebellar hypoplasia, hydranencephaly syndrome (disorder)",MARCH syndrome,Narrow,Narrow
+kidney_disease,433631008,Fluoroscopy guided percutaneous transluminal cutting balloon angioplasty of dialysis fistula with contrast,Percutaneous transluminal cutting balloon angioplasty of dialysis fistula using fluoroscopic guidance with contrast (procedure),Unclassified,Unclassified
+kidney_disease,722149000,Chronic kidney disease due to and following excision of neoplasm of kidney,Chronic kidney disease following excision of renal neoplasm,Narrow,Narrow
+kidney_disease,1295220004,Atypical hemolytic uremic syndrome with anti-factor H antibodies (disorder),Atypical haemolytic uraemic syndrome with anti-factor H antibodies,Narrow,Narrow
+kidney_disease,717746009,Congenital hemorrhagic renal cyst,Congenital haemorrhagic renal cyst,Narrow,Narrow
+kidney_disease,444271000,Erythropoietin resistance in anemia of chronic kidney disease,Erythropoietin resistance in anaemia of chronic kidney disease,Exclude,Exclude
+kidney_disease,762909008,Agenesis of left kidney co-occurrent with hypoplasia of right kidney (disorder),Left renal agenesis co-occurrent with right renal hypoplasia,Narrow,Narrow
+kidney_disease,762911004,Agenesis of right kidney co-occurrent with congenital dysplasia of left kidney (disorder),Right renal agenesis co-occurrent with left renal dysplasia,Narrow,Narrow
+kidney_disease,762910003,Right renal agenesis co-occurrent with left renal hypoplasia,Agenesis of right kidney co-occurrent with hypoplasia of left kidney (disorder),Narrow,Narrow
+kidney_disease,762912006,Agenesis of left kidney co-occurrent with congenital dysplasia of right kidney (disorder),Left renal agenesis co-occurrent with right renal dysplasia,Narrow,Narrow
+kidney_disease,722168002,Membranous glomerulonephritis co-occurrent with infectious disease (disorder),Infection-associated membranous nephropathy,Narrow,Narrow
+kidney_disease,1366183005,Viral infection of kidney (disorder),Viral kidney infection,Narrow,Narrow
+kidney_disease,736375002,Haemodialysis care plan,Hemodialysis care plan | Hemodialysis care plan (record artifact),Exclude,Narrow
+kidney_disease,716864001,Haemorrhagic fever with renal syndrome,Hemorrhagic fever with renal syndrome | Hemorrhagic fever with renal syndrome (disorder),Exclude,Narrow
+kidney_disease,425879009,AA amyloid nephropathy,Amyloid A nephropathy (disorder),Narrow,Narrow
+kidney_disease,771000119108,Chronic kidney disease due to type 2 diabetes mellitus (disorder),Chronic renal impairment associated with type 2 diabetes mellitus,Narrow,Narrow
+kidney_disease,720350002,Hemodialysis water purification system washer/disinfector,Haemodialysis water purification system washer/disinfector,Unclassified,Unclassified
+kidney_disease,85223007,Complication of haemodialysis,Complication of hemodialysis (disorder) | Complication of hemodialysis,Exclude,Narrow
+kidney_disease,764961009,Hereditary primary clear cell renal cell carcinoma (disorder),Hereditary clear cell renal cell carcinoma,Narrow,Narrow
+kidney_disease,1363284002,Gitelman-like kidney tubulopathy due to mitochondrial DNA mutation,Gitelman-like kidney tubulopathy due to mitochondrial deoxyribonucleic acid mutation (disorder),Narrow,Narrow
+kidney_disease,771509001,Hypertrophic cardiomyopathy and renal tubular disease due to mitochondrial deoxyribonucleic acid mutation (disorder),Hypertrophic cardiomyopathy and renal tubular disease due to mitochondrial DNA mutation,Narrow,Narrow
+kidney_disease,33763006,Hypercalcaemic nephropathy,Hypercalcemic nephropathy | Hypercalcemic nephropathy (disorder),Narrow,Narrow
+kidney_disease,726017001,MUC1-related autosomal dominant tubulointerstitial kidney disease,Mucin 1 related autosomal dominant tubulointerstitial kidney disease (disorder),Narrow,Narrow
+kidney_disease,368961000119107,Partial arginine vasopressin resistance (disorder),Partial vasopressin resistance,Unclassified,Unclassified
+kidney_disease,427053002,Extracorporeal albumin hemodialysis (procedure),Extracorporeal albumin haemodialysis,Exclude,Narrow
+kidney_disease,771447009,Laminin subunit beta 2 related infantile-onset nephrotic syndrome (disorder),LAMB2-related infantile-onset nephrotic syndrome,Narrow,Narrow
+kidney_disease,421986006,Persistent proteinuria associated with type 2 diabetes mellitus,Persistent proteinuria due to type 2 diabetes mellitus (disorder) | Persistent proteinuria due to type 2 diabetes mellitus,Exclude,Exclude
+kidney_disease,111395007,Arginine vasopressin resistance (disorder),Vasopressin resistance,Unclassified,Unclassified
+kidney_disease,736918003,Infection of bloodstream associated with hemodialysis catheter in situ (disorder),Infection of bloodstream associated with haemodialysis catheter in situ | Infection of bloodstream co-occurrent and due to hemodialysis catheter in situ | Infection of bloodstream co-occurrent and due to haemodialysis catheter in situ,Exclude,Exclude
+kidney_disease,736920000,Infection of bloodstream associated with tunneled hemodialysis catheter in situ (disorder),Infection of bloodstream co-occurrent and due to tunneled hemodialysis catheter in situ | Infection of bloodstream associated with tunnelled haemodialysis catheter in situ | Infection of bloodstream co-occurrent and due to tunnelled haemodialysis catheter in situ,Exclude,Exclude
+kidney_disease,736922008,Insertion of tunneled hemodialysis catheter,Insertion of tunnelled haemodialysis catheter,Unclassified,Unclassified
+kidney_disease,129561000119108,Prerenal renal failure,Pre-renal acute kidney injury (disorder),Narrow,Narrow
+kidney_disease,54879000,Hypokalemic nephropathy (disorder),Hypokalaemic nephropathy,Narrow,Narrow
+kidney_disease,358355001,Acetate free continuous hemodialysis solution,Acetate free continuous haemodialysis solution,Unclassified,Unclassified
+kidney_disease,736984007,Infection of bloodstream associated with temporary haemodialysis catheter in situ,Infection of bloodstream associated with temporary hemodialysis catheter in situ | Infection of bloodstream co-occurrent and due to temporary haemodialysis catheter in situ | Infection of bloodstream associated with temporary hemodialysis catheter in situ (disorder) | Infection of bloodstream co-occurrent and due to temporary hemodialysis catheter in situ,Unclassified,Exclude
+kidney_disease,448215006,Malignant epithelial neoplasm of renal pelvis (disorder),Carcinoma of renal pelvis,Narrow,Narrow
+kidney_disease,428982002,Dependence on hemodialysis due to end stage renal disease (finding),Dependence on haemodialysis due to end stage renal disease,Narrow,Narrow
+kidney_disease,42927005,Cholemic nephrosis (disorder),Cholaemic nephrosis,Narrow,Narrow
+kidney_disease,364671000,Dialysis observable (observable entity),Dialysis detail,Exclude,Exclude
+kidney_disease,15859004,Chronic hemodialysis diet (finding),Chronic haemodialysis diet,Exclude,Narrow
+kidney_disease,764990003,Renal mucinous tubular and spindle cell carcinoma (disorder),Mucinous tubular and spindle cell renal carcinoma,Narrow,Narrow
+kidney_disease,111407006,Hemolytic uremic syndrome (disorder),Haemolytic uraemic syndrome,Narrow,Narrow
+kidney_disease,310647000,Anemia secondary to renal failure (disorder),Anaemia secondary to renal failure,Exclude,Narrow
+kidney_disease,713886006,BK virus nephropathy,Nephropathy caused by BK polyomavirus (disorder),Narrow,Narrow
+kidney_disease,736795005,Hemodialysis needle gauge,Haemodialysis needle gauge,Unclassified,Unclassified
+kidney_disease,1187553006,Glomerular disorder due to secondary systemic amyloidosis,Disorder of glomerulus due to secondary systemic amyloidosis (disorder),Narrow,Narrow
+kidney_disease,1187555004,Glomerular disorder due to organ-limited amyloidosis,Disorder of glomerulus due to organ-limited amyloidosis (disorder),Narrow,Narrow
+kidney_disease,198809000,Failed attempted abortion with renal failure (disorder),Failed attempted termination of pregnancy with renal failure,Exclude,Narrow
+kidney_disease,381000124105,Increase dialyzer size for hemodialysis,Increase dialyser size for haemodialysis,Exclude,Narrow
+kidney_disease,90688005,Chronic renal failure syndrome (disorder),Chronic renal failure,Narrow,Narrow
+kidney_disease,46177005,End stage renal disease,End-stage renal disease (disorder) | End-stage renal disease,Narrow,Narrow
+kidney_disease,450865002,Insertion of nontunneled haemodialysis catheter,Insertion of nontunneled hemodialysis catheter (procedure) | Insertion of nontunneled hemodialysis catheter,Unclassified,Exclude
+kidney_disease,708011004,Increase blood flow for hemodialysis,Increase blood flow for haemodialysis,Unclassified,Unclassified
+kidney_disease,702635003,Inadequate hemodialysis,Inadequate haemodialysis,Exclude,Exclude
+kidney_disease,401000124105,Hemodialysis blood flow,Haemodialysis blood flow,Unclassified,Exclude
+kidney_disease,423533009,Acute renal failure due to ischemia,Acute renal failure due to ischaemia,Narrow,Narrow
+kidney_disease,430333000,Hematoma of dialysis access site,Haematoma of dialysis access site,Unclassified,Exclude
+kidney_disease,462729007,Haemodialysis system blood volume monitor,Hemodialysis system blood volume monitor (physical object) | Hemodialysis system blood volume monitor,Unclassified,Unclassified
+kidney_disease,708012006,Increase session time for hemodialysis (procedure),Increase session time for haemodialysis,Unclassified,Unclassified
+kidney_disease,462512006,Hemodialysis dialysate (physical object),Haemodialysis dialysate,Unclassified,Exclude
+kidney_disease,36965003,Haemodialysis machine,"Hemodialysis machine | Hemodialysis machine, device (physical object)",Unclassified,Unclassified
+kidney_disease,302497006,Hemodialysis,Haemodialysis,Exclude,Narrow
+kidney_disease,463041003,"Hemodialysis system, institutional","Haemodialysis system, institutional",Exclude,Narrow
+kidney_disease,444691002,Necrosis of cortex of kidney (disorder),Renal cortical necrosis,Narrow,Narrow
+kidney_disease,1351917001,Hemangioblastoma of kidney,Haemangioblastoma of kidney,Narrow,Narrow
+kidney_disease,462433004,Hemodialysis system volume control unit (physical object),Haemodialysis system volume control unit,Unclassified,Exclude
+kidney_disease,433635004,Active warming of subject using haemodialysis circuit,Active warming of subject using hemodialysis circuit (procedure) | Active warming of subject using hemodialysis circuit,Unclassified,Unclassified
+kidney_disease,411000124108,Hemodialysis residual renal function,Haemodialysis residual renal function,Exclude,Narrow
+kidney_disease,445940005,Duration of hemodialysis session (observable entity),Duration of haemodialysis session,Unclassified,Unclassified
+kidney_disease,429731000124108,Open injury to kidney grade V,Open injury of kidney grade V | Open injury of kidney grade V (disorder),Exclude,Exclude
+kidney_disease,292762005,Hemodialysis fluid adverse reaction (disorder),Haemodialysis fluid adverse reaction,Exclude,Exclude
+kidney_disease,187144000,Hydatid cyst of kidney,Hydatid cyst of kidney caused by Echinococcus (disorder),Narrow,Narrow
+kidney_disease,609490001,Induced termination of pregnancy complicated by uraemia,Induced termination of pregnancy complicated by uremia (disorder) | Induced termination of pregnancy complicated by uremia,Unclassified,Unclassified
+kidney_disease,421305000,Persistent microalbuminuria associated with type 1 diabetes mellitus,Persistent microalbuminuria due to type 1 diabetes mellitus (disorder) | Persistent microalbuminuria due to type 1 diabetes mellitus,Unclassified,Unclassified
+kidney_disease,12267851000119108,Thrombosis associated with hemodialysis catheter (disorder),Thrombosis associated with haemodialysis catheter,Exclude,Exclude
+kidney_disease,1187557007,Glomerular disorder due to amyloidosis,Disorder of glomerulus due to amyloidosis (disorder),Narrow,Narrow
+kidney_disease,1187554000,Glomerular disorder due to neuropathic heredofamilial amyloidosis,Disorder of glomerulus due to familial amyloid polyneuropathy (disorder),Narrow,Narrow
+kidney_disease,1163491000,Glomerular disorder due to infection caused by Schistosoma,Disorder of glomerulus due to infection caused by Schistosoma (disorder),Unclassified,Unclassified
+kidney_disease,236512004,Leukemic infiltrate of kidney,Leukaemic infiltrate of kidney,Narrow,Narrow
+kidney_disease,236541008,Hyperchloraemic acidosis associated with dialysis,Hyperchloremic acidosis associated with dialysis | Hyperchloremic acidosis associated with dialysis (disorder),Unclassified,Narrow
+kidney_disease,88351001,Hypercalcemia associated with chronic dialysis,Hypercalcaemia associated with chronic dialysis,Exclude,Narrow
+kidney_disease,1163484003,Disorder of glomerulus due to infection caused by Strongyloides (disorder),Glomerular disorder due to Strongyloides infection,Narrow,Narrow
+kidney_disease,236543006,Arthritis due to hemodialysis-associated amyloidosis,Arthritis due to haemodialysis-associated amyloidosis,Unclassified,Exclude
+kidney_disease,420715001,Persistent microalbuminuria due to type 2 diabetes mellitus (disorder),Persistent microalbuminuria associated with type 2 diabetes mellitus,Exclude,Unclassified
+kidney_disease,462351002,Haemodialysis system dialysate delivery unit,Hemodialysis system dialysate delivery unit | Hemodialysis system dialysate delivery unit (physical object),Unclassified,Exclude
+kidney_disease,423322005,Recurrent obstructive pyelonephritis,Recurrent pyelonephritis due to obstruction of urinary tract (disorder),Narrow,Narrow
+kidney_disease,703102004,Fluoroscopy guided dialysis catheter procedure,Dialysis catheter procedure using fluoroscopic guidance (procedure),Unclassified,Unclassified
+kidney_disease,462821000,Haemodialysis arm clamp,Hemodialysis arm clamp (physical object) | Hemodialysis arm clamp,Unclassified,Unclassified
+kidney_disease,1081901000112109,Glomerulonephritis suspected (situation),Suspected glomerulonephritis,Exclude,Exclude
+kidney_disease,462231004,Hemodialysis fistula dressing (physical object),Haemodialysis fistula dressing,Unclassified,Unclassified
+kidney_disease,463128004,Haemodialysis system fluid mixer,Hemodialysis system fluid mixer | Hemodialysis system fluid mixer (physical object),Unclassified,Unclassified
+kidney_disease,462823002,Haemodialysis dialysate tank,Hemodialysis dialysate tank (physical object) | Hemodialysis dialysate tank,Unclassified,Unclassified
+kidney_disease,1144903002,Chronic tubulointerstitial nephritis due to ischaemia,Chronic tubulointerstitial nephritis due to ischemia (disorder) | Chronic tubulointerstitial nephritis due to ischemia,Narrow,Narrow
+kidney_disease,462771008,Hemodialysis system blood level detector (physical object),Haemodialysis system blood level detector,Unclassified,Unclassified
+kidney_disease,462191006,Hemodialysis system blood leak detector,Haemodialysis system blood leak detector,Unclassified,Unclassified
+kidney_disease,762288006,Neonatal hemorrhage of kidney (disorder),Neonatal haemorrhage of kidney,Exclude,Exclude
+kidney_disease,691381000119104,Anaemia due to chronic kidney disease stage 1,Anemia due to chronic kidney disease stage 1 | Anemia due to chronic kidney disease stage 1 (disorder),Exclude,Narrow
+kidney_disease,12246481000119106,Metastatic malignant neoplasm to bilateral kidneys (disorder),Bilateral metastatic malignant neoplasm to kidneys,Narrow,Narrow
+kidney_disease,462311000,Hemodialysis system dialysate level detector (physical object),Haemodialysis system dialysate level detector,Unclassified,Unclassified
+kidney_disease,463152006,Haemodialysis system air/foam detector,Hemodialysis system air/foam detector (physical object) | Hemodialysis system air/foam detector,Unclassified,Unclassified
+kidney_disease,463162004,Haemodialysis system blood line clamp,Hemodialysis system blood line clamp | Hemodialysis system blood line clamp (physical object),Unclassified,Unclassified
+kidney_disease,445384000,Hemodialysate specimen from hemodialysis machine using reverse osmosis system,Haemodialysate specimen from haemodialysis machine using reverse osmosis system,Unclassified,Unclassified
+kidney_disease,463035005,Hemodialysis system dialysate flowmeter (physical object),Haemodialysis system dialysate flowmeter,Unclassified,Unclassified
+kidney_disease,331000124109,Hemodialysis finding,Haemodialysis finding,Exclude,Narrow
+kidney_disease,462888009,Hemodialysis system bicarbonate mixer (physical object),Haemodialysis system bicarbonate mixer,Unclassified,Unclassified
+kidney_disease,89681000119101,Glomerulonephritis co-occurrent and due to scleroderma (disorder),Scleroderma co-occurrent and due to glomerulonephritis,Narrow,Narrow
+kidney_disease,451000124109,Increase in hemodialysis blood flow,Increase in haemodialysis blood flow,Unclassified,Narrow
+kidney_disease,776416004,"Hyperuricemia, pulmonary hypertension, renal failure, alkalosis syndrome (disorder)","Hyperuricaemia, pulmonary hypertension, renal failure, alkalosis syndrome",Narrow,Narrow
+kidney_disease,99591000119101,Hemorrhage associated with renal dialysis graft (disorder),Haemorrhage associated with renal dialysis graft,Exclude,Narrow
+kidney_disease,12001621000119100,Hemorrhage associated with hemodialysis catheter (disorder),Haemorrhage associated with haemodialysis catheter,Exclude,Exclude
+kidney_disease,471000124104,Increase in hemodialysis session time (finding),Increase in haemodialysis session time,Unclassified,Unclassified
+kidney_disease,443946002,Quantitative measurement of glucose in peritoneal dialysis fluid specimen,Quantitative measurement of mass concentration of glucose in peritoneal dialysis fluid specimen (procedure),Unclassified,Unclassified
+kidney_disease,725033008,Familial primary hypomagnesemia with hypercalciuria and nephrocalcinosis without severe ocular involvement (disorder),Familial primary hypomagnesaemia with hypercalciuria and nephrocalcinosis without severe ocular involvement,Unclassified,Unclassified
+kidney_disease,461000124106,Increase in hemodialysis dialyzer size (finding),Increase in haemodialysis dialyzer size,Unclassified,Unclassified
+kidney_disease,462892002,Hemodialysis system plasma filtration unit,Haemodialysis system plasma filtration unit,Unclassified,Exclude
+kidney_disease,1336119008,C4 (complement component 4) glomerulopathy,Complement component 4 glomerulopathy (disorder),Unclassified,Narrow
+kidney_disease,481000124101,Hemodialysis detail,Haemodialysis observable | Hemodialysis observable | Haemodialysis detail | Hemodialysis observable (observable entity),Exclude,Narrow
+kidney_disease,870589006,Acute kidney injury due to disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),Acute kidney injury due to COVID-19,Narrow,Narrow
+kidney_disease,1163077002,Diphtheritic renal tubular necrosis,Renal tubular necrosis caused by diphtheria toxin (disorder),Narrow,Narrow
+kidney_disease,365757006,Serum creatinine level - finding,Finding of serum creatinine level (finding),Unclassified,Unclassified
+kidney_disease,29421008,Failed attempted abortion complicated by renal failure (disorder),Failed attempted termination of pregnancy complicated by renal failure,Narrow,Narrow
+kidney_disease,434061000124103,Hemodialysis access failure,Hmeodialysis access failure,Exclude,Exclude
+kidney_disease,462688007,Hemodialysis system blood pump (physical object),Haemodialysis system blood pump,Unclassified,Unclassified
+kidney_disease,462736008,Hemodialysis system transducer protector (physical object),Haemodialysis system transducer protector,Unclassified,Unclassified
+kidney_disease,445120004,Uremia due to inadequate renal perfusion (disorder),Uraemia due to inadequate renal perfusion,Narrow,Exclude
+kidney_disease,701666007,Citric acid hemodialysis system cleaning cartridge,Citric acid haemodialysis system cleaning cartridge,Unclassified,Unclassified
+kidney_disease,463165002,Hemodialysis system dialysate temperature alarm (physical object),Haemodialysis system dialysate temperature alarm,Unclassified,Unclassified
+kidney_disease,462501006,"Hemodialysis catheter, nonimplantable (physical object)","Haemodialysis catheter, nonimplantable",Exclude,Exclude
+kidney_disease,430332005,Infection of arteriovenous graft for hemodialysis,Infection of arteriovenous graft for haemodialysis,Unclassified,Exclude
+kidney_disease,715272002,Infection of haemodialysis catheter exit site,Infection of hemodialysis catheter exit site | Infection of hemodialysis catheter exit site (disorder),Unclassified,Unclassified
+kidney_disease,251860000,Peritoneal dialysis observable (observable entity),Peritoneal dialysis detail,Exclude,Narrow
+kidney_disease,243779008,Venous port blood sampling during haemodialysis,Venous port blood sampling during hemodialysis (procedure) | Venous port blood sampling during hemodialysis,Unclassified,Unclassified
+kidney_disease,243778000,Arterial port blood sampling during hemodialysis,Arterial port blood sampling during haemodialysis,Unclassified,Unclassified
+kidney_disease,78209002,"Hemolytic uremic syndrome, adult type (disorder)","Haemolytic uraemic syndrome, adult type",Narrow,Narrow
+kidney_disease,432654009,Insertion of peritoneal dialysis catheter using fluoroscopy guidance,Insertion of peritoneal dialysis catheter using fluoroscopy guidance with contrast (procedure),Unclassified,Unclassified
+kidney_disease,462454006,Hemodialysis system dialysate pyrogen filter (physical object),Haemodialysis system dialysate pyrogen filter,Unclassified,Unclassified
+kidney_disease,194909006,Acute pericarditis co-occurrent and due to uremia (disorder),Acute pericarditis secondary to uraemia | Acute pericarditis secondary to uremia,Exclude,Exclude
+kidney_disease,691421000119108,Anaemia co-occurrent and due to chronic kidney disease stage 3,Anemia co-occurrent and due to chronic kidney disease stage 3 | Anemia co-occurrent and due to chronic kidney disease stage 3 (disorder),Exclude,Narrow
+kidney_disease,76224000,Hemoglobinuric nephrosis,Haemoglobinuric nephrosis,Narrow,Narrow
+kidney_disease,23754003,Pyelonephritis due to kidney stone (disorder),Calculous pyelonephritis,Narrow,Narrow
+kidney_disease,691411000119101,Anaemia in chronic kidney disease stage 5,Anemia in chronic kidney disease stage 5 | Anemia co-occurrent and due to chronic kidney disease stage 5 (disorder),Narrow,Narrow
+kidney_disease,691401000119104,Anemia co-occurrent and due to chronic kidney disease stage 4 (disorder),Anaemia in chronic kidney disease stage 4 | Anemia in chronic kidney disease stage 4,Narrow,Narrow
+kidney_disease,428720002,Nephropathy caused by heroin (disorder),Nephropathy due to heroin,Narrow,Narrow
+kidney_disease,367611000119100,Hydronephrosis co-occurrent and due to ureteral stricture,Hydronephrosis due to ureteral stricture | Hydronephrosis due to ureteral stricture (disorder),Narrow,Narrow
+kidney_disease,403733004,Hemodialysis-associated pruritus,Haemodialysis-associated pruritus,Unclassified,Exclude
+kidney_disease,403732009,Hemodialysis-associated pseudoporphyria,Haemodialysis-associated pseudoporphyria,Unclassified,Exclude
+kidney_disease,11659006,Uremic neuropathy (disorder),Uraemic neuropathy,Exclude,Exclude
+kidney_disease,444499006,Quantitative measurement of mass concentration of glucose in first peritoneal dialysis fluid specimen (procedure),Quantitative measurement of glucose in first peritoneal dialysis fluid specimen,Unclassified,Unclassified
+kidney_disease,702141009,Hemodialysis system operation software,Haemodialysis system operation software,Unclassified,Unclassified
+kidney_disease,764643003,Removal of nephrostomy tube from transplanted kidney using fluoroscopic guidance (procedure),Fluoroscopy guided removal of nephrostomy tube from transplanted kidney,Exclude,Exclude
+kidney_disease,45927004,Immunologic mediated TIN (tubulointerstitial nephritis),Immunologic mediated T.I.N. | Immunologic mediated tubulointerstitial nephritis (disorder),Narrow,Narrow
+kidney_disease,13889008,Chronic disorder of kidney caused by semustine (disorder),Methyl CCNU nephropathy,Narrow,Narrow
+kidney_disease,441000124107,Hemodialysis access site patent (finding),Haemodialysis access site patent,Unclassified,Unclassified
+kidney_disease,11013005,"SLE glomerulonephritis syndrome, WHO class VI","Systemic lupus erythematosus glomerulonephritis syndrome, World Health Organization class VI (disorder)",Narrow,Narrow
+kidney_disease,52042003,"Systemic lupus erythematosus glomerulonephritis syndrome, World Health Organization class V (disorder)","SLE glomerulonephritis syndrome, WHO class V",Narrow,Narrow
+kidney_disease,36402006,"Systemic lupus erythematosus glomerulonephritis syndrome, World Health Organization class IV (disorder)","SLE glomerulonephritis syndrome, WHO class IV",Narrow,Narrow
+kidney_disease,76521009,"SLE glomerulonephritis syndrome, WHO class III","Systemic lupus erythematosus glomerulonephritis syndrome, World Health Organization class III (disorder)",Narrow,Narrow
+kidney_disease,4676006,"SLE glomerulonephritis syndrome, WHO class II","Systemic lupus erythematosus glomerulonephritis syndrome, World Health Organization class II (disorder)",Narrow,Narrow
+kidney_disease,73286009,"SLE glomerulonephritis syndrome, WHO class I","Systemic lupus erythematosus glomerulonephritis syndrome, World Health Organization class I (disorder)",Narrow,Narrow
+kidney_disease,1426004,Necrotizing glomerulonephritis,Necrotising glomerulonephritis,Narrow,Narrow
+kidney_disease,1237270004,Concentrate for solution for peritoneal dialysis,Concentrate for conventional release solution for peritoneal dialysis (dose form),Unclassified,Unclassified
+kidney_disease,431000124102,Hemodialysis access site non-patent,Haemodialysis access site non-patent,Unclassified,Exclude
+kidney_disease,56108007,Pelvic kidney,Congenital pelvic kidney (disorder),Exclude,Exclude
+kidney_disease,15958701000119105,Metastatic malignant melanoma to bilateral kidneys (disorder),Bilateral metastatic malignant melanoma to kidneys,Narrow,Narrow
+kidney_disease,1296897006,Autosomal hereditary arginine vasopressin resistance (disorder),Autosomal hereditary vasopressin resistance,Unclassified,Unclassified
+kidney_disease,371020003,Renal hematuria (disorder),Renal haematuria,Exclude,Exclude
+kidney_disease,704206001,Nephropathy induced by aminoglycoside,Nephropathy caused by aminoglycoside (disorder),Narrow,Narrow
+kidney_disease,736919006,Insertion of haemodialysis catheter,Insertion of hemodialysis catheter (procedure) | Insertion of hemodialysis catheter,Unclassified,Unclassified
+kidney_disease,446402005,Hemodialysis technique (qualifier value),Haemodialysis technique,Exclude,Exclude
+kidney_disease,1231768001,Nocturnal home hemodialysis,Nocturnal home haemodialysis,Narrow,Narrow
+kidney_disease,713727007,Hemoperitoneum as complication of peritoneal dialysis,Haemoperitoneum as complication of peritoneal dialysis,Unclassified,Narrow
+kidney_disease,54781007,"Hyperkalaemia, diminished renal excretion","Hyperkalemia, diminished renal excretion (disorder) | Hyperkalemia, diminished renal excretion",Exclude,Exclude
+kidney_disease,444794000,Acute necrosis of cortex of kidney (disorder),Acute renal cortical necrosis,Narrow,Narrow
+kidney_disease,766790006,Extracorporeal hemodialysis route,Extracorporeal haemodialysis route,Unclassified,Narrow
+kidney_disease,63510008,Nodular glomerulosclerosis of kidney due to diabetes mellitus (disorder),Nodular type diabetic glomerulosclerosis,Narrow,Narrow
+kidney_disease,713825007,Transplant renal artery stenosis,Renal artery stenosis of transplanted kidney (disorder),Exclude,Narrow
+kidney_disease,83563007,Renal hemosiderosis,Renal haemosiderosis,Narrow,Narrow
+kidney_disease,236478009,Familial renal hypouricemia,Familial renal hypouricaemia,Narrow,Exclude
+kidney_disease,263636009,Type of haemodialysis,Type of hemodialysis | Type of hemodialysis (attribute),Unclassified,Narrow
+kidney_disease,68815009,Systemic lupus erythematosus glomerulonephritis syndrome (disorder),SLE glomerulonephritis syndrome,Narrow,Narrow
+kidney_disease,236138007,Xenograft renal transplant,Xenogenous kidney transplantation (procedure),Exclude,Narrow
+kidney_disease,443994003,Quantitative measurement of mass concentration of creatinine corrected for glucose concentration in overnight peritoneal dialysis fluid,Quantitative measurement of mass concentration of creatinine corrected for glucose concentration in overnight peritoneal dialysis fluid specimen (procedure),Unclassified,Unclassified
+kidney_disease,27811000087103,Hemodialysis population (qualifier value),Haemodialysis population,Exclude,Narrow
+kidney_disease,463137004,Hemodialysis system dialyzer holder,Haemodialysis system dialyser holder,Unclassified,Unclassified
+kidney_disease,15966541000119105,Dissection of bilateral renal arteries (disorder),Bilateral renal artery dissection,Exclude,Narrow
+kidney_disease,7725007,Nephritis caused by radiation (disorder),Radiation nephritis,Narrow,Narrow
+kidney_disease,1268641007,Primary mucinous tubular and spindle cell renal carcinoma,Primary renal mucinous tubular and spindle cell carcinoma (disorder),Narrow,Narrow
+kidney_disease,761866001,POS-S Renal (Palliative care Outcome Scale symptom list for end-stage renal disease) score,Palliative care Outcome Scale symptom list for end-stage renal disease score (observable entity),Exclude,Exclude
+kidney_disease,895345000,Bilateral primary malignant neoplasm of kidneys,Primary malignant neoplasm of bilateral kidneys (disorder),Narrow,Narrow
+kidney_disease,462617005,Hemodialysis needle,Haemodialysis needle,Unclassified,Unclassified
+kidney_disease,781084007,"Accidental cut, puncture, perforation or haemorrhage during kidney dialysis","Accidental cut, puncture, perforation or hemorrhage during kidney dialysis (navigational concept) | Accidental cut, puncture, perforation or hemorrhage during kidney dialysis",Exclude,Exclude
+leukemia,94148006,Megakaryocytic leukemia in remission (disorder),Megakaryocytic leukaemia in remission,Narrow,Narrow
+leukemia,93169003,Lymphoid leukaemia in remission,Lymphoid leukemia in remission | Lymphoid leukemia in remission (disorder),Narrow,Narrow
+leukemia,359631009,"Acute myeloid leukaemia, minimal differentiation, FAB M0","Acute myeloid leukemia, minimal differentiation, FAB M0 | Acute myeloid leukemia, minimal differentiation, FAB M0 (disorder)",Narrow,Narrow
+leukemia,94716000,Myeloid leukaemia in remission,Myeloid leukemia in remission (disorder) | Myeloid leukemia in remission,Narrow,Narrow
+leukemia,427056005,Subacute leukemia in remission (disorder),Subacute leukaemia in remission,Narrow,Narrow
+leukemia,93143009,Leukemia,"Leukemia, disease (disorder) | Leukaemia",Narrow,Narrow
+leukemia,1162768007,Leukemia,Leukaemia,Narrow,Narrow
+leukemia,278170009,FAB type M5a,French-American-British type M5a (qualifier value),Unclassified,Unclassified
+leukemia,22331004,Acute monocytic leukemia (morphologic abnormality),Acute monocytic leukaemia,Narrow,Narrow
+leukemia,709471005,Periodontitis co-occurrent with leukemia,Periodontitis co-occurrent with leukaemia,Exclude,Exclude
+leukemia,92812005,Chronic leukaemia,"Chronic leukemia, disease (disorder) | Chronic leukemia",Narrow,Narrow
+leukemia,92811003,Chronic leukaemia in remission,Chronic leukemia in remission (disorder) | Chronic leukemia in remission,Narrow,Narrow
+leukemia,91854005,Acute leukaemia in remission,Acute leukemia in remission | Acute leukemia in remission (disorder),Narrow,Narrow
+leukemia,91855006,Acute leukaemia,"Acute leukemia | Acute leukemia, disease (disorder)",Narrow,Narrow
+leukemia,93142004,Leukemia in remission (disorder),Leukaemia in remission,Narrow,Narrow
+leukemia,285769009,Acute promyelocytic leukemia - hypogranular variant (disorder),Acute promyelocytic leukaemia - hypogranular variant,Narrow,Narrow
+leukemia,721308005,Acute leukemia of ambiguous lineage (disorder),Acute leukaemia of ambiguous lineage,Narrow,Narrow
+leukemia,397345009,Acute leukemia of ambiguous lineage,Acute leukaemia of ambiguous lineage,Narrow,Narrow
+leukemia,420890002,T-lymphoblastic leukaemia/lymphoblastic lymphoma,T-lymphoblastic leukemia/lymphoblastic lymphoma | T-lymphoblastic leukemia/lymphoblastic lymphoma (disorder),Narrow,Narrow
+leukemia,397348006,T-lymphoblastic lymphoma/leukemia (morphologic abnormality),T-lymphoblastic lymphoma/leukaemia,Narrow,Narrow
+leukemia,703819004,Acute myeloid leukaemia with CEBPA mutation,Acute myeloid leukemia with CEBPA mutation (morphologic abnormality) | Acute myeloid leukaemia with mutated CEBPA | Acute myeloid leukemia with mutated CEBPA | Acute myeloid leukemia with CEBPA mutation,Narrow,Narrow
+leukemia,788740009,Acute myeloid leukemia with biallelic CEBPA mutation,Acute myeloid leukaemia with biallelic CEBPA mutation,Narrow,Narrow
+leukemia,12281000132104,Relapsing acute myeloid leukaemia,Relapsing acute myeloid leukemia (disorder) | Relapsing acute myeloid leukemia,Narrow,Narrow
+leukemia,371012000,"Acute lymphoblastic leukaemia, transitional pre-B-cell","Acute lymphoblastic leukemia, transitional pre-B-cell | Acute lymphoblastic leukemia, transitional pre-B-cell (disorder)",Narrow,Narrow
+leukemia,302855005,Subacute leukemia (disorder),Subacute leukaemia,Narrow,Narrow
+leukemia,12301000132103,Acute lymphoid leukemia relapse,Acute lymphoid leukaemia relapse,Narrow,Narrow
+leukemia,413842007,Chronic myeloid leukemia in lymphoid blast crisis (disorder),Chronic myeloid leukaemia in lymphoid blast crisis,Narrow,Narrow
+leukemia,413843002,Chronic myeloid leukemia in myeloid blast crisis,Chronic myeloid leukaemia in myeloid blast crisis,Narrow,Narrow
+leukemia,766048008,Acute myeloid leukaemia and myelodysplastic syndrome related to radiation,Acute myeloid leukemia and myelodysplastic syndrome related to radiation (disorder) | Acute myeloid leukemia and myelodysplastic syndrome related to radiation,Narrow,Narrow
+leukemia,432824002,B-cell leukemia lymphoma 2 gene rearrangement analysis (procedure),B-cell leukaemia lymphoma 2 gene rearrangement analysis,Exclude,Exclude
+leukemia,103688009,Acute myeloid leukaemia with CBFB::MYH11 fusion,Acute myeloid leukemia with CBFB::MYH11 fusion | Acute myeloid leukemia with CBFB::MYH11 fusion (morphologic abnormality),Narrow,Narrow
+leukemia,763796007,Megakaryoblastic acute myeloid leukaemia with t(1;22)(p13;q13),Megakaryoblastic acute myeloid leukemia with t(1;22)(p13;q13) | Megakaryoblastic acute myeloid leukemia with t(1;22)(p13;q13) (disorder),Narrow,Narrow
+leukemia,12219003,Aleukemic lymphoid leukemia,Aleukaemic lymphoid leukaemia,Narrow,Narrow
+leukemia,188728002,Aleukemic lymphoid leukemia (disorder),Aleukaemic lymphoid leukaemia,Narrow,Narrow
+leukemia,277571004,B-cell acute lymphoblastic leukaemia,B-cell acute lymphoblastic leukemia | B-cell acute lymphoblastic leukemia (disorder),Narrow,Narrow
+leukemia,128823009,Precursor B-cell lymphoblastic leukemia,Precursor B-cell lymphoblastic leukaemia,Narrow,Narrow
+leukemia,838355002,Acute myeloid leukaemia with CBFB::MYH11 fusion,Acute myeloid leukemia with CBFB::MYH11 fusion | Acute myeloid leukemia with CBFB::MYH11 fusion (disorder) | Acute myeloid leukaemia with inv(16)(p13.1q22) or t(16;16)(p13.1;q22) CBFB-MYH11 | Acute myeloid leukemia with inv(16)(p13.1q22) or t(16;16)(p13.1;q22) CBFB-MYH11,Narrow,Narrow
+leukemia,721762007,Adult T-cell leukaemia/lymphoma of skin,Adult T-cell leukemia/lymphoma of skin | Adult T-cell leukemia/lymphoma of skin (disorder),Narrow,Narrow
+leukemia,723889003,B lymphoblastic leukemia lymphoma with t(9:22) (q34;q11.2); BCR-ABL 1 (disorder),B lymphoblastic leukaemia lymphoma with t(9:22) (q34;q11.2); BCR-ABL 1,Narrow,Narrow
+leukemia,450951003,B lymphoblastic leukemia lymphoma with t(v;11q23); MLL rearranged,B lymphoblastic leukaemia lymphoma with t(v;11q23); MLL rearranged,Narrow,Narrow
+leukemia,838341005,B lymphoblastic leukemia lymphoma with t(v;11q23); MLL rearranged,B lymphoblastic leukaemia lymphoma with t(v;11q23); MLL rearranged,Narrow,Narrow
+leukemia,838346000,B lymphoblastic leukemia lymphoma with hyperdiploidy (disorder),B lymphoblastic leukaemia lymphoma with hyperdiploidy,Narrow,Narrow
+leukemia,450953000,B lymphoblastic leukemia lymphoma with hyperdiploidy (morphologic abnormality),B lymphoblastic leukaemia lymphoma with hyperdiploidy,Narrow,Narrow
+leukemia,766046007,Acute myeloid leukaemia and myelodysplastic syndrome related to topoisomerase type 2 inhibitor,Acute myeloid leukemia and myelodysplastic syndrome related to topoisomerase type 2 inhibitor | Acute myeloid leukemia and myelodysplastic syndrome related to topoisomerase type 2 inhibitor (disorder),Narrow,Narrow
+leukemia,838344002,B lymphoblastic leukemia lymphoma with hypodiploidy (disorder),B lymphoblastic leukaemia lymphoma with hypodiploidy,Narrow,Narrow
+leukemia,721306009,Therapy related acute myeloid leukaemia and myelodysplastic syndrome,Therapy related acute myeloid leukemia and myelodysplastic syndrome | Therapy related acute myeloid leukemia and myelodysplastic syndrome (disorder),Exclude,Exclude
+leukemia,1157157006,Acute myeloid leukemia with 11q23 abnormality (disorder),Acute myeloid leukaemia with 11q23 abnormality,Narrow,Narrow
+leukemia,128829008,Acute myeloid leukemia with KMT2A rearrangement,Acute myeloid leukaemia with KMT2A rearrangement,Narrow,Narrow
+leukemia,444911000,Acute myeloid leukemia with t(9:11)(p22;q23); MLLT3-MLL (disorder),Acute myeloid leukaemia with t(9:11)(p22;q23); MLLT3-MLL,Narrow,Narrow
+leukemia,128833001,Aggressive NK-cell leukemia,Aggressive natural killer-cell leukemia (morphologic abnormality) | Aggressive NK-cell leukaemia,Narrow,Narrow
+leukemia,721310007,Aggressive natural killer-cell leukemia,Aggressive natural killer-cell leukaemia,Narrow,Narrow
+leukemia,450956008,B lymphoblastic leukemia lymphoma with t(1;19)(q23;p13.3); E2A-PBX1 (TCF3-PBX1),B lymphoblastic leukemia lymphoma with t(1;19)(q23;p13.3); E2A-PBX1 (TCF3-PBX1) (morphologic abnormality) | B lymphoblastic leukaemia lymphoma with t(1;19)(q23;p13.3); E2A-PBX1 (TCF3-PBX1),Narrow,Narrow
+leukemia,838343008,B lymphoblastic leukemia lymphoma with t(1;19)(Q23;P13.3); E2A-PBX1 (TCF3/PBX1) (disorder),B lymphoblastic leukaemia lymphoma with t(1;19)(Q23;P13.3); E2A-PBX1 (TCF3/PBX1) | B lymphoblastic leukemia lymphoma with t(1;19)(Q23;P13.3); E2A-PBX1 (TCF3/PBX1),Narrow,Narrow
+leukemia,838342003,B lymphoblastic leukemia lymphoma with t(12;21) (p13;q22); TEL/AML1 (ETV6-RUNX1),B lymphoblastic leukemia lymphoma with t(12;21) (p13;q22); TEL/AML1 (ETV6-RUNX1) (disorder) | B lymphoblastic leukaemia lymphoma with t(12;21) (p13;q22); TEL/AML1 (ETV6-RUNX1),Narrow,Narrow
+leukemia,450952005,B lymphoblastic leukaemia lymphoma with t(12;21)(p13;q22); TEL-AML1 (ETV6-RUNX1),B lymphoblastic leukemia lymphoma with t(12;21)(p13;q22); TEL-AML1 (ETV6-RUNX1) (morphologic abnormality) | B lymphoblastic leukemia lymphoma with t(12;21)(p13;q22); TEL-AML1 (ETV6-RUNX1),Narrow,Narrow
+leukemia,128828000,Acute myeloid leukemia with RUNX1::RUNX1T1 fusion (morphologic abnormality),Acute myeloid leukaemia with RUNX1::RUNX1T1 fusion,Narrow,Narrow
+leukemia,1148906001,Acute myeloid leukemia with t(8;21)(q22;q22) RUNX1-RUNX1T1,Acute myeloid leukaemia with t(8;21)(q22;q22) RUNX1-RUNX1T1,Narrow,Narrow
+leukemia,450950002,B lymphoblastic leukemia lymphoma with t(9;22)(q34;q11.2); BCR-ABL1,B lymphoblastic leukaemia lymphoma with t(9;22)(q34;q11.2); BCR-ABL1,Narrow,Narrow
+leukemia,128827005,Acute myeloid leukemia myelodysplasia related,Acute myeloid leukaemia with myelodysplasia-related changes | Acute myeloid leukaemia myelodysplasia related | Acute myeloid leukemia with myelodysplasia-related changes,Narrow,Narrow
+leukemia,445448008,Acute myeloid leukemia with myelodysplasia-related changes,Acute myeloid leukaemia with myelodysplasia-related changes,Narrow,Narrow
+leukemia,450955007,B lymphoblastic leukemia lymphoma with t(5;14)(q31;q32); IL3-IGH (morphologic abnormality),B lymphoblastic leukaemia lymphoma with t(5;14)(q31;q32); IL3-IGH,Narrow,Narrow
+leukemia,838340006,B lymphoblastic leukemia lymphoma with t(5;14)(q31;q32); IL3-IGH (disorder),B lymphoblastic leukaemia lymphoma with t(5;14)(q31;q32); IL3-IGH,Narrow,Narrow
+leukemia,188733003,Chronic eosinophilic leukaemia,Chronic eosinophilic leukemia | Chronic eosinophilic leukemia (disorder),Narrow,Narrow
+leukemia,413836008,Chronic eosinophilic leukemia (morphologic abnormality),Chronic eosinophilic leukaemia,Narrow,Narrow
+leukemia,450916006,Mixed phenotype acute leukaemia B/lymphoid,Mixed phenotype acute leukaemia B/myeloid | Mixed phenotype acute leukemia B/lymphoid | Mixed phenotype acute leukemia B/myeloid | Mixed phenotype acute leukemia with myeloid and B-cell lymphoid phenotypes (morphologic abnormality),Narrow,Narrow
+leukemia,1153381008,Mixed phenotype acute leukemia with myeloid and B-cell lymphoid phenotypes,Mixed phenotype acute leukaemia with myeloid and B-cell lymphoid phenotypes,Narrow,Narrow
+leukemia,427642009,T-lymphoblastic leukemia in remission (disorder),T-lymphoblastic leukaemia in remission,Narrow,Narrow
+leukemia,425941003,Precursor B-cell acute lymphoblastic leukemia in remission (disorder),Precursor B-cell acute lymphoblastic leukaemia in remission,Narrow,Narrow
+leukemia,766045006,Acute myeloid leukemia and myelodysplastic syndrome related to alkylating agent,Acute myeloid leukaemia and myelodysplastic syndrome related to alkylating agent,Narrow,Exclude
+leukemia,426124006,"Acute myeloid leukaemia with maturation, FAB M2, in remission","Acute myeloid leukemia with maturation, FAB M2, in remission | Acute myeloid leukemia with maturation, FAB M2, in remission (disorder)",Narrow,Narrow
+leukemia,426248008,Aleukemic lymphoid leukaemia in remission,Aleukemic lymphoid leukemia in remission (disorder) | Aleukaemic lymphoid leukaemia in remission | Aleukemic lymphoid leukemia in remission,Narrow,Narrow
+leukemia,12311000132101,Refractory acute lymphoid leukaemia,Refractory acute lymphoid leukemia | Refractory acute lymphoid leukemia (disorder),Narrow,Narrow
+leukemia,307617006,Neutrophilic leukemia,Neutrophilic leukaemia,Narrow,Narrow
+leukemia,190030009,Compound leukaemias,Compound leukemias | Compound leukemias (disorder),Narrow,Exclude
+leukemia,188770007,Subacute myelomonocytic leukaemia,Subacute myelomonocytic leukemia | Subacute myelomonocytic leukemia (disorder),Narrow,Narrow
+leukemia,450954006,B lymphoblastic leukemia lymphoma with hypodiploidy (Hypodiploid ALL) (morphologic abnormality),B lymphoblastic leukemia lymphoma with hypodiploidy (Hypodiploid ALL) | B lymphoblastic leukaemia lymphoma with hypodiploidy (Hypodiploid ALL),Narrow,Narrow
+leukemia,277619001,B-cell prolymphocytic leukemia (disorder),B-cell prolymphocytic leukaemia,Narrow,Narrow
+leukemia,128820007,"Prolymphocytic leukaemia, B-cell type","Prolymphocytic leukemia, B-cell type (morphologic abnormality) | Prolymphocytic leukemia, B-cell type",Narrow,Narrow
+leukemia,52168008,Monocytic leukemia (morphologic abnormality),Monocytic leukaemia,Narrow,Narrow
+leukemia,188744006,Monocytic leukemia,Monocytic leukaemia,Narrow,Narrow
+leukemia,1264458000,Acute undifferentiated leukemia,Acute undifferentiated leukaemia,Narrow,Narrow
+leukemia,277614006,Prethymic and thymic T-cell lymphoma/leukemia (disorder),Prethymic and thymic T-cell lymphoma/leukaemia,Narrow,Narrow
+leukemia,24072005,Acute leukemia,Acute leukaemia,Narrow,Narrow
+leukemia,1163590002,Myelomonocytic leukemia (morphologic abnormality),Myelomonocytic leukaemia,Exclude,Narrow
+leukemia,188768003,Myelomonocytic leukemia (disorder),Myelomonocytic leukaemia,Narrow,Narrow
+leukemia,1149131009,Rai staging system for chronic lymphocytic leukemia,Rai staging system for chronic lymphocytic leukaemia,Exclude,Exclude
+leukemia,128821006,"Prolymphocytic leukemia, T-cell type (morphologic abnormality)","Prolymphocytic leukaemia, T-cell type",Narrow,Narrow
+leukemia,277567002,T-cell prolymphocytic leukaemia,T-cell prolymphocytic leukemia | T-cell prolymphocytic leukemia (disorder),Narrow,Narrow
+leukemia,705127009,Gingivitis due to leukemia (disorder),Gingivitis due to leukaemia,Exclude,Exclude
+leukemia,413656006,Blastic phase chronic myeloid leukemia (disorder),Blastic phase chronic myeloid leukaemia,Narrow,Narrow
+leukemia,425869007,"Acute promyelocytic leukemia, FAB M3, in remission (disorder)","Acute promyelocytic leukaemia, FAB M3, in remission",Narrow,Narrow
+leukemia,427658007,"Acute myelomonocytic leukemia, FAB M4, in remission","Acute myelomonocytic leukaemia, FAB M4, in remission",Narrow,Narrow
+leukemia,783143001,Noonan syndrome-like disorder with juvenile myelomonocytic leukemia (disorder),Noonan syndrome-like disorder with juvenile myelomonocytic leukaemia,Narrow,Narrow
+leukemia,2557004,Chronic leukaemia,Chronic leukemia | Chronic leukemia (morphologic abnormality),Narrow,Narrow
+leukemia,191273000,Leukaemoid reaction of the newborn,Leukemoid reaction of the newborn (disorder) | Leukemoid reaction of the newborn,Exclude,Unclassified
+leukemia,12291000132102,Refractory acute myeloid leukemia,Refractory acute myeloid leukaemia,Narrow,Narrow
+leukemia,425688002,Philadelphia chromosome-positive acute lymphoblastic leukemia,Philadelphia chromosome-positive acute lymphoblastic leukaemia,Narrow,Narrow
+leukemia,426955004,Philadelphia chromosome-positive acute lymphoblastic leukaemia,Philadelphia chromosome-positive acute lymphoblastic leukemia (morphologic abnormality) | Philadelphia chromosome-positive acute lymphoblastic leukemia,Narrow,Narrow
+leukemia,1162660006,B lymphoblastic leukaemia lymphoma,B lymphoblastic leukemia lymphoma (morphologic abnormality) | B lymphoblastic leukemia lymphoma,Narrow,Narrow
+leukemia,397400006,Burkitt lymphoma/leukemia,Burkitt lymphoma/leukaemia,Narrow,Narrow
+leukemia,103689001,"Acute myeloid leukemia, minimal differentiation","Acute myeloid leukaemia with minimal differentiation | Acute myeloid leukaemia, minimal differentiation | Acute myeloid leukemia with minimal differentiation | Acute myeloid leukemia with minimal differentiation (morphologic abnormality)",Narrow,Narrow
+leukemia,278189009,Hypergranular promyelocytic leukemia,Hypergranular promyelocytic leukaemia,Narrow,Narrow
+leukemia,773537001,Differentiation syndrome due to and following chemotherapy co-occurrent with acute promyelocytic leukemia (disorder),Differentiation syndrome due to and following chemotherapy co-occurrent with acute promyelocytic leukaemia,Narrow,Exclude
+leukemia,426217000,Aleukemic leukemia in remission (disorder),Aleukaemic leukaemia in remission,Narrow,Narrow
+leukemia,128831004,Chronic myelomonocytic leukemia,Chronic myelomonocytic leukaemia,Narrow,Narrow
+leukemia,1287594004,Early T-precursor lymphoblastic lymphoma/leukemia (morphologic abnormality),Early T-precursor lymphoblastic lymphoma/leukaemia,Narrow,Narrow
+leukemia,1287593005,Early T-precursor lymphoblastic leukaemia/lymphoma,Early T-precursor lymphoblastic leukemia/lymphoma | Early T-precursor lymphoblastic leukemia/lymphoma (disorder),Narrow,Narrow
+leukemia,128818009,Acute biphenotypic leukemia,Acute biphenotypic leukaemia,Narrow,Narrow
+leukemia,733598001,Acute myeloid leukemia with t(6;9)(p23;q34) translocation,Acute myeloid leukaemia with t(6;9)(p23;q34) translocation,Narrow,Narrow
+leukemia,450935006,Myeloid leukemia associated with Down Syndrome,Myeloid leukaemia associated with Down Syndrome,Narrow,Narrow
+leukemia,724644005,Myeloid leukemia associated with Down syndrome (disorder),Myeloid leukaemia associated with Down syndrome,Narrow,Narrow
+leukemia,764855007,Acute myeloid leukemia with CCAAT/enhancer binding protein alpha somatic mutation (disorder),Acute myeloid leukaemia with CEBPA somatic mutations | Acute myeloid leukemia with CEBPA somatic mutations,Narrow,Narrow
+leukemia,188726003,Subacute lymphoid leukemia (disorder),Subacute lymphoid leukaemia,Narrow,Narrow
+leukemia,33560006,Subacute lymphoid leukemia (morphologic abnormality),Subacute lymphoid leukaemia,Narrow,Exclude
+leukemia,1162531007,Acute myeloid leukemia in complete remission,Acute myeloid leukaemia in complete remission,Narrow,Narrow
+leukemia,783211008,Non-chronic lymphocytic leukemia monoclonal B-cell lymphocytosis (disorder),Non-chronic lymphocytic leukaemia monoclonal B-cell lymphocytosis,Exclude,Exclude
+leukemia,1251642007,Acute myeloid leukemia with NUP98 rearrangement (morphologic abnormality),Acute myeloid leukaemia with NUP98 rearrangement,Narrow,Narrow
+leukemia,277474005,B-cell chronic lymphocytic leukemia variant,B-cell chronic lymphocytic leukaemia variant,Narrow,Narrow
+leukemia,69077002,Acute basophilic leukaemia,Acute basophilic leukemia | Acute basophilic leukemia (morphologic abnormality),Narrow,Narrow
+leukemia,307592006,Basophilic leukaemia,Basophilic leukemia (disorder) | Basophilic leukemia,Narrow,Narrow
+leukemia,450915005,Mixed phenotype acute leukaemia with t(v;11q23); MLL rearranged,Mixed phenotype acute leukemia with t(v;11q23); MLL rearranged (morphologic abnormality) | Mixed phenotype acute leukemia with t(v;11q23); MLL rearranged,Narrow,Narrow
+leukemia,450928003,Acute myeloid leukaemia with DEK::NUP214 fusion,Acute myeloid leukemia with DEK::NUP214 fusion (morphologic abnormality) | Acute myeloid leukemia with DEK::NUP214 fusion,Narrow,Narrow
+leukemia,780844005,Acute myeloid leukemia with inv(3)(q21q26.2) or t(3;3)(q21;q26.2); RPN1-EVI1 (disorder),Acute myeloid leukaemia with inv(3)(q21q26.2) or t(3;3)(q21;q26.2); RPN1-EVI1,Narrow,Narrow
+leukemia,450929006,Acute myeloid leukemia with MECOM rearrangement,Acute myeloid leukaemia with MECOM rearrangement,Narrow,Narrow
+leukemia,783744003,B-lymphoblastic leukaemia lymphoma BCR-ABL1-like,B-lymphoblastic leukemia lymphoma BCR-ABL1-like (morphologic abnormality) | B-lymphoblastic leukemia lymphoma BCR-ABL1-like,Narrow,Narrow
+leukemia,785825000,B lymphoblastic leukaemia lymphoma with iAMP21,B lymphoblastic leukemia lymphoma with intrachromosomal amplification of chromosome 21 (morphologic abnormality) | B lymphoblastic leukemia lymphoma with iAMP21,Narrow,Narrow
+leukemia,103691009,Acute myeloid leukaemia with maturation,Acute myeloid leukemia with maturation | Acute myeloid leukemia with maturation (morphologic abnormality),Narrow,Narrow
+leukemia,359648001,"Acute myeloid leukaemia with maturation, FAB M2","Acute myeloid leukemia with maturation, FAB M2 (disorder) | Acute myeloid leukemia with maturation, FAB M2",Narrow,Narrow
+leukemia,302856006,Aleukaemic leukaemia,Aleukemic leukemia (disorder) | Aleukemic leukemia,Narrow,Narrow
+leukemia,788874003,B-cell prolymphocytic leukemia in remission,B-cell prolymphocytic leukaemia in remission,Narrow,Narrow
+leukemia,404156009,Leukemic infiltration of skin (disorder),Leukaemic infiltration of skin,Exclude,Exclude
+leukemia,783017000,Acute myeloid leukaemia with BCR::ABL1 fusion,Acute myeloid leukemia with BCR::ABL1 fusion | Acute myeloid leukemia with BCR::ABL1 fusion (morphologic abnormality),Narrow,Narrow
+leukemia,1237368006,Acute myeloid leukemia with BCR-ABL1,Acute myeloid leukaemia with BCR-ABL1,Narrow,Narrow
+leukemia,783414002,NK-lymphoblastic leukemia/lymphoma,NK-lymphoblastic leukaemia/lymphoma | Natural killer-lymphoblastic leukemia/lymphoma (morphologic abnormality),Narrow,Narrow
+leukemia,1258932003,NK-lymphoblastic leukemia/lymphoma,NK-lymphoblastic leukaemia/lymphoma | Natural killer-lymphoblastic leukemia/lymphoma (disorder),Narrow,Narrow
+leukemia,703820005,Acute myeloid leukaemia with mutated NPM1,Acute myeloid leukemia with mutated NPM1 (morphologic abnormality) | Acute myeloid leukemia with mutated NPM1,Narrow,Narrow
+leukemia,450917002,Mixed phenotype acute leukemia with myeloid and T-cell lymphoid phenotypes (morphologic abnormality),Mixed phenotype acute leukaemia T/myeloid | Mixed phenotype acute leukemia T/myeloid,Narrow,Narrow
+leukemia,1153379006,Mixed phenotype acute leukemia with T-cell and myeloid lineage,Mixed phenotype acute leukaemia with T-cell and myeloid lineage,Narrow,Narrow
+leukemia,450937003,Acute myeloid leukemia with RBM15::MKL1 fusion (morphologic abnormality),Acute myeloid leukaemia with RBM15::MKL1 fusion,Narrow,Narrow
+leukemia,1187123005,Mixed phenotype acute leukaemia,Mixed phenotype acute leukemia | Mixed phenotype acute leukemia (disorder),Narrow,Narrow
+leukemia,450913003,Mixed phenotype acute leukemia,Mixed phenotype acute leukaemia,Narrow,Narrow
+leukemia,128822004,Precursor cell lymphoblastic leukemia,Precursor cell lymphoblastic leukaemia,Narrow,Narrow
+leukemia,450914009,Mixed phenotype acute leukemia with t(9;22)(q34;q11.2); BCR-ABL1,Mixed phenotype acute leukaemia with t(9;22)(q34;q11.2); BCR-ABL1,Narrow,Narrow
+leukemia,1153377008,Mixed phenotype acute leukaemia with t(9;22) (q34;q11.2); BCR-ABL1,Mixed phenotype acute leukemia with t(9;22) (q34;q11.2); BCR-ABL1 (disorder) | Mixed phenotype acute leukemia with t(9;22) (q34;q11.2); BCR-ABL1,Narrow,Narrow
+leukemia,722795004,Meningeal leukemia,Meningeal leukaemia,Narrow,Narrow
+leukemia,764940002,Inherited acute myeloid leukaemia,Inherited acute myeloid leukemia (disorder) | Inherited acute myeloid leukemia,Narrow,Narrow
+leukemia,898197001,Adult T-cell leukemia/lymphoma in remission (disorder),Adult T-cell leukaemia/lymphoma in remission,Narrow,Narrow
+leukemia,95209008,Plasma cell leukaemia in remission,Plasma cell leukemia in remission | Plasma cell leukemia in remission (disorder),Narrow,Narrow
+leukemia,92814006,"Chronic lymphoid leukemia, disease","Chronic lymphoid leukaemia, disease",Narrow,Narrow
+leukemia,92813000,Chronic lymphoid leukaemia in remission,Chronic lymphoid leukemia in remission (disorder) | Chronic lymphoid leukemia in remission,Narrow,Narrow
+leukemia,91857003,"Acute lymphoid leukemia, disease (disorder)",Acute lymphoid leukemia | Acute lymphoid leukaemia,Narrow,Narrow
+leukemia,91856007,Acute lymphoid leukemia in remission,Acute lymphoid leukaemia in remission,Narrow,Narrow
+leukemia,277545003,T-cell chronic lymphocytic leukemia (disorder),T-cell chronic lymphocytic leukaemia,Narrow,Narrow
+leukemia,110007008,Adult T-cell leukemia/lymphoma,Adult T-cell leukaemia/lymphoma,Narrow,Narrow
+leukemia,77430005,Adult T-cell leukemia/lymphoma,Adult T-cell leukaemia/lymphoma,Narrow,Narrow
+leukemia,789739001,Monoclonal B-cell lymphocytosis chronic lymphocytic leukemia-type (morphologic abnormality),Monoclonal B-cell lymphocytosis chronic lymphocytic leukaemia-type,Exclude,Exclude
+leukemia,786855003,Monoclonal B-cell lymphocytosis chronic lymphocytic leukemia-type (disorder),Monoclonal B-cell lymphocytosis chronic lymphocytic leukaemia-type,Exclude,Exclude
+leukemia,95210003,"Plasma cell leukemia, disease (disorder)",Plasma cell leukaemia | Plasma cell leukemia,Narrow,Narrow
+leukemia,307341004,Atypical hairy cell leukemia,Atypical hairy cell leukaemia,Narrow,Narrow
+leukemia,415287001,Relapsing chronic myeloid leukaemia,Relapsing chronic myeloid leukemia (disorder) | Relapsing chronic myeloid leukemia,Narrow,Narrow
+leukemia,763309005,Acute myeloid leukemia with NPM1 somatic mutation,Acute myeloid leukemia with nucleophosmin 1 somatic mutation (disorder) | Acute myeloid leukaemia with NPM1 somatic mutation,Narrow,Narrow
+leukemia,762315004,Therapy related acute myeloid leukemia due to and following administration of antineoplastic agent (disorder),Therapy related acute myeloid leukaemia due to and following administration of antineoplastic agent,Narrow,Narrow
+leukemia,110005000,"Acute myelomonocytic leukemia, FAB M4 (disorder)","Acute myelomonocytic leukaemia, FAB M4",Narrow,Narrow
+leukemia,30962008,Acute myelomonocytic leukemia,Acute myelomonocytic leukaemia,Narrow,Narrow
+leukemia,91858008,Acute monocytic leukemia in remission (disorder),Acute monocytic leukaemia in remission,Narrow,Narrow
+leukemia,413389003,Accelerated phase chronic myeloid leukemia,Accelerated phase chronic myeloid leukaemia,Narrow,Narrow
+leukemia,1163439000,Myeloid leukaemia,Myeloid leukemia (morphologic abnormality) | Myeloid leukemia,Narrow,Narrow
+leukemia,188732008,Myeloid leukemia,Myeloid leukaemia,Narrow,Narrow
+leukemia,413847001,Chronic phase chronic myeloid leukemia,Chronic phase chronic myeloid leukaemia,Narrow,Narrow
+leukemia,898198006,T-cell prolymphocytic leukaemia in remission,T-cell prolymphocytic leukemia in remission | T-cell prolymphocytic leukemia in remission (disorder),Narrow,Narrow
+leukemia,92818009,Chronic myeloid leukaemia,Chronic myeloid leukemia | Chronic myeloid leukemia (disorder),Narrow,Narrow
+leukemia,1162588009,Chronic myeloid leukaemia,Chronic myeloid leukemia | Chronic myeloid leukemia (morphologic abnormality),Narrow,Narrow
+leukemia,725391003,Acute myeloid leukemia with t(8;16)(p11;p13) translocation,Acute myeloid leukaemia with t(8;16)(p11;p13) translocation,Narrow,Narrow
+leukemia,725390002,Acute myeloid leukaemia with t(8;16)(p11;p13) translocation,Acute myeloid leukemia with t(8;16)(p11;p13) translocation (disorder) | Acute myeloid leukemia with t(8;16)(p11;p13) translocation,Narrow,Narrow
+leukemia,91861009,"Acute myeloid leukemia, disease","Acute myeloid leukaemia, disease | Acute myeloid leukemia (disorder)",Narrow,Narrow
+leukemia,92817004,Chronic myeloid leukemia in remission (disorder),Chronic myeloid leukaemia in remission,Narrow,Narrow
+leukemia,359640008,"Acute myeloid leukemia without maturation, FAB M1 (disorder)","Acute myeloid leukaemia without maturation, FAB M1",Narrow,Narrow
+leukemia,103690005,Acute myeloid leukaemia without maturation,Acute myeloid leukemia without maturation | Acute myeloid leukemia without maturation (morphologic abnormality),Narrow,Narrow
+leukemia,91860005,Acute myeloid leukemia in remission,Acute myeloid leukaemia in remission,Narrow,Narrow
+leukemia,277574007,Null cell acute lymphoblastic leukaemia,Null cell acute lymphoblastic leukemia (disorder) | Null cell acute lymphoblastic leukemia,Narrow,Narrow
+leukemia,128834007,Chronic neutrophilic leukemia,Chronic neutrophilic leukaemia,Narrow,Narrow
+leukemia,188734009,Chronic neutrophilic leukemia,Chronic neutrophilic leukaemia,Narrow,Narrow
+leukemia,127225006,Chronic myelomonocytic leukaemia,Chronic myelomonocytic leukemia (disorder) | Chronic myelomonocytic leukemia,Narrow,Narrow
+leukemia,110004001,"Acute promyelocytic leukemia, FAB M3","Acute promyelocytic leukaemia, FAB M3",Narrow,Narrow
+leukemia,426370008,Subacute lymphoid leukemia in remission (disorder),Subacute lymphoid leukaemia in remission,Narrow,Narrow
+leukemia,128923008,Prolymphocytic leukemia,Prolymphocytic leukaemia,Narrow,Narrow
+leukemia,110006004,Prolymphocytic leukemia (disorder),Prolymphocytic leukaemia (clinical),Narrow,Narrow
+leukemia,128922003,Plasma cell leukaemia,"Plasma cell leukemia | Plasma cell leukemia, morphology (morphologic abnormality)",Narrow,Narrow
+leukemia,61291000119103,Disorder of central nervous system co-occurrent and due to acute lymphoid leukemia in remission,Disorder of central nervous system co-occurrent and due to acute lymphoid leukaemia in remission,Exclude,Narrow
+leukemia,128819001,T-cell large granular lymphocytic leukaemia,T-cell large granular lymphocytic leukemia | T-cell large granular lymphocytic leukemia (morphologic abnormality),Narrow,Narrow
+leukemia,277569004,Large granular lymphocytic leukaemia,Large granular lymphocytic leukemia | Large granular lymphocytic leukemia (disorder),Narrow,Narrow
+leukemia,188649008,Leukaemic reticuloendotheliosis of lymph nodes of inguinal region and lower limb,Leukemic reticuloendotheliosis of lymph nodes of inguinal region and lower limb | Leukemic reticuloendotheliosis of lymph nodes of inguinal region and lower limb (disorder),Narrow,Unclassified
+leukemia,93150008,Leukemic reticuloendotheliosis of lymph nodes of multiple sites,Leukaemic reticuloendotheliosis of lymph nodes of multiple sites,Narrow,Unclassified
+leukemia,404172001,Mast cell leukemia affecting skin,Mast cell leukaemia affecting skin,Narrow,Narrow
+leukemia,93145002,Leukaemic reticuloendotheliosis of intrapelvic lymph nodes,Leukemic reticuloendotheliosis of intrapelvic lymph nodes (disorder) | Leukemic reticuloendotheliosis of intrapelvic lymph nodes,Narrow,Unclassified
+leukemia,93151007,Hairy cell leukemia of spleen (disorder),Hairy cell leukaemia of spleen,Narrow,Narrow
+leukemia,446688004,Leukemic infiltration,Leukaemic infiltration,Exclude,Unclassified
+leukemia,188645002,"Leukaemic reticuloendotheliosis of lymph nodes of head, face and neck","Leukemic reticuloendotheliosis of lymph nodes of head, face and neck (disorder) | Leukemic reticuloendotheliosis of lymph nodes of head, face and neck",Narrow,Unclassified
+leukemia,93146001,Leukemic reticuloendotheliosis of intrathoracic lymph nodes,Leukaemic reticuloendotheliosis of intrathoracic lymph nodes,Narrow,Unclassified
+leukemia,702446006,Core binding factor acute myeloid leukemia,Core binding factor acute myeloid leukaemia,Narrow,Narrow
+leukemia,93144003,Leukemic reticuloendotheliosis of intra-abdominal lymph nodes (disorder),Leukaemic reticuloendotheliosis of intra-abdominal lymph nodes,Narrow,Unclassified
+leukemia,188648000,Leukaemic reticuloendotheliosis of lymph nodes of axilla and upper limb,Leukemic reticuloendotheliosis of lymph nodes of axilla and upper limb (disorder) | Leukemic reticuloendotheliosis of lymph nodes of axilla and upper limb,Narrow,Unclassified
+leukemia,61301000119102,Disorder of central nervous system co-occurrent and due to acute lymphoid leukemia (disorder),Disorder of central nervous system co-occurrent and due to acute lymphoid leukaemia,Narrow,Narrow
+leukemia,128832006,Juvenile myelomonocytic leukemia (morphologic abnormality),Juvenile myelomonocytic leukaemia,Narrow,Narrow
+leukemia,277587001,Juvenile chronic myeloid leukaemia,Juvenile chronic myeloid leukemia | Juvenile chronic myeloid leukemia (disorder),Narrow,Narrow
+leukemia,445227008,Juvenile myelomonocytic leukaemia,Juvenile myelomonocytic leukemia (disorder) | Juvenile myelomonocytic leukemia,Narrow,Narrow
+leukemia,703387000,Cytogenetically normal acute myeloid leukaemia,Acute myeloid leukemia with normal karyotype (disorder) | Cytogenetically normal acute myeloid leukemia,Narrow,Narrow
+leukemia,1162928000,Acute myeloid leukaemia,Acute myeloid leukemia (morphologic abnormality) | Acute myeloid leukemia,Narrow,Narrow
+leukemia,17788007,Acute myeloid leukemia,Acute myeloid leukaemia,Narrow,Narrow
+leukemia,22197008,Burkitt cell leukemia (morphologic abnormality),Burkitt cell leukaemia,Exclude,Narrow
+leukemia,128924002,Mast cell leukemia (morphologic abnormality),Mast cell leukaemia,Narrow,Narrow
+leukemia,110002002,Mast cell leukaemia (clinical),Mast cell leukemia (disorder) | Mast cell leukemia (clinical),Narrow,Narrow
+leukemia,277549009,Chronic lymphocytic prolymphocytic leukemia syndrome (disorder),Chronic lymphocytic prolymphocytic leukaemia syndrome,Narrow,Narrow
+leukemia,54087003,Hairy cell leukemia,Hairy cell leukaemia,Narrow,Narrow
+leukemia,277568007,Hairy cell leukaemia variant,Hairy cell leukemia variant (disorder) | Hairy cell leukemia variant,Narrow,Narrow
+leukemia,1187193000,Hairy cell leukaemia variant,Hairy cell leukemia variant (morphologic abnormality) | Hairy cell leukemia variant,Narrow,Narrow
+leukemia,413441006,Acute monocytic leukaemia,Acute monocytic leukemia (disorder) | Acute monocytic leukemia,Narrow,Narrow
+leukemia,278453007,Acute biphenotypic leukemia (disorder),Acute biphenotypic leukaemia,Narrow,Narrow
+leukemia,430338009,Smouldering chronic lymphocytic leukaemia,Smoldering chronic lymphocytic leukemia (disorder) | Smoldering chronic lymphocytic leukemia,Narrow,Narrow
+leukemia,277572006,Precursor B-cell acute lymphoblastic leukaemia,Precursor B-cell acute lymphoblastic leukemia | Precursor B-cell acute lymphoblastic leukemia (disorder),Narrow,Narrow
+leukemia,788972003,Juvenile myelomonocytic leukemia in remission (disorder),Juvenile myelomonocytic leukaemia in remission,Narrow,Narrow
+leukemia,188754005,Megakaryocytic leukemia,Megakaryocytic leukaemia,Narrow,Narrow
+leukemia,52220008,Acute megakaryoblastic leukemia (morphologic abnormality),Acute megakaryoblastic leukaemia,Narrow,Narrow
+leukemia,277602003,Acute megakaryoblastic leukemia,Acute megakaryoblastic leukaemia,Narrow,Narrow
+leukemia,277573001,Common acute lymphoblastic leukemia,Common acute lymphoblastic leukaemia,Narrow,Narrow
+leukemia,1149099005,Binet staging classification for chronic lymphocytic leukemia (tumor staging),Binet staging classification for chronic lymphocytic leukaemia,Exclude,Exclude
+leukemia,28950004,Acute promyelocytic leukemia with PML::RARA fusion,Acute promyelocytic leukaemia with PML::RARA fusion,Narrow,Narrow
+leukemia,277575008,T-lymphoblastic leukaemia,T-lymphoblastic leukemia | T-lymphoblastic leukemia (disorder),Narrow,Narrow
+leukemia,128824003,T-lymphoblastic leukemia,T-lymphoblastic leukaemia,Narrow,Narrow
+leukemia,725437002,Chronic lymphocytic leukemia genetic mutation variant (disorder),Chronic lymphocytic leukaemia genetic mutation variant,Narrow,Narrow
+leukemia,699818003,T-cell large granular lymphocytic leukaemia,T-cell large granular lymphocytic leukemia (disorder) | T-cell large granular lymphocytic leukemia,Narrow,Narrow
+leukemia,51092000,B-cell chronic lymphocytic leukaemia/small lymphocytic lymphoma,B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma (morphologic abnormality) | B-cell chronic lymphocytic leukemia/small lymphocytic lymphoma,Narrow,Narrow
+leukemia,714251006,Philadelphia chromosome-negative precursor B-cell acute lymphoblastic leukemia (disorder),Philadelphia chromosome-negative precursor B-cell acute lymphoblastic leukaemia,Narrow,Narrow
+leukemia,1162993004,Acute eosinophilic leukemia,Acute eosinophilic leukaemia,Narrow,Narrow
+leukemia,789743002,Monoclonal B-cell lymphocytosis non-chronic lymphocytic leukemia type (morphologic abnormality),Monoclonal B-cell lymphocytosis non-chronic lymphocytic leukaemia type,Exclude,Exclude
+leukemia,404124002,Leukemic infiltration of skin (T-cell lymphoblastic leukemia),Leukemic infiltration of skin (T-cell lymphoblastic leukemia) (disorder) | Leukaemic infiltration of skin (T-cell lymphoblastic leukaemia),Narrow,Narrow
+leukemia,404136008,Aggressive NK-cell leukaemia involving skin,Aggressive NK-cell leukemia involving skin | Aggressive natural killer-cell leukemia involving skin (disorder),Narrow,Narrow
+leukemia,404139001,Leukemic infiltration of skin in hairy-cell leukemia,Leukaemic infiltration of skin in hairy-cell leukaemia,Narrow,Narrow
+leukemia,404151004,Leukemic infiltration of skin in myeloid leukemia,Leukaemic infiltration of skin in myeloid leukaemia,Exclude,Narrow
+leukemia,404122003,Leukemic infiltration of skin (chronic T-cell lymphocytic leukemia),Leukemic infiltration of skin (chronic T-cell lymphocytic leukemia) (disorder) | Leukaemic infiltration of skin (chronic T-cell lymphocytic leukaemia),Narrow,Narrow
+leukemia,188725004,Lymphoid leukaemia,Lymphoid leukemia | Lymphoid leukemia (disorder),Narrow,Narrow
+leukemia,1172709000,Lymphoid leukemia (morphologic abnormality),Lymphoid leukaemia,Narrow,Narrow
+leukemia,404123008,Leukemic infiltration of skin (T-cell prolymphocytic leukemia) (disorder),Leukemic infiltration of skin (T-cell prolymphocytic leukemia) | Leukaemic infiltration of skin (T-cell prolymphocytic leukaemia),Narrow,Narrow
+leukemia,118613001,Hairy cell leukemia (clinical),Hairy cell leukaemia (clinical),Narrow,Narrow
+leukemia,404152006,Leukemic infiltration of skin in acute myeloid leukemia (disorder),Leukaemic infiltration of skin in acute myeloid leukaemia,Narrow,Narrow
+leukemia,404153001,Leukemic infiltration of skin in chronic myeloid leukemia (disorder),Leukaemic infiltration of skin in chronic myeloid leukaemia,Narrow,Narrow
+leukemia,404154007,Leukemic infiltration of skin in monocytic leukemia,Leukaemic infiltration of skin in monocytic leukaemia,Narrow,Narrow
+leukemia,93451002,"Erythroleukemia, FAB M6 (disorder)","Erythroleukaemia, FAB M6",Narrow,Narrow
+leukemia,14317002,Acute erythroid leukemia,Acute erythroid leukaemia,Narrow,Narrow
+pulmonary_embolism_pe,267284008,Obstetric pyemic and septic pulmonary embolism,Obstetric pyaemic and septic pulmonary embolism,Narrow,Narrow
+pulmonary_embolism_pe,58123006,Failed attempted termination of pregnancy with pulmonary embolism,Failed attempted abortion with pulmonary embolism (disorder),Narrow,Narrow
+pulmonary_embolism_pe,200299000,Obstetric pulmonary thromboembolism,Obstetric blood-clot pulmonary embolism (disorder),Narrow,Narrow
+pulmonary_embolism_pe,83727005,Hemorrhagic pulmonary infarction,Haemorrhagic pulmonary infarction,Exclude,Exclude
+pulmonary_embolism_pe,15964701000119109,Acute cor pulmonale co-occurrent and due to saddle embolus of pulmonary artery (disorder),Saddle embolus of pulmonary artery with acute cor pulmonale,Narrow,Narrow
+pulmonary_embolism_pe,301083005,Embolisation of pulmonary artery,Embolization of pulmonary artery | Embolization of pulmonary artery (procedure),Exclude,Exclude
+pulmonary_embolism_pe,175267003,Percutaneous transluminal embolization of pulmonary artery,Percutaneous transluminal embolisation of pulmonary artery,Exclude,Exclude
+pulmonary_embolism_pe,175263004,Open embolization of pulmonary artery (procedure),Open embolisation of pulmonary artery,Unclassified,Exclude
+pulmonary_embolism_pe,1163244009,Pulmonary thromboembolism following operative procedure (disorder),Postoperative pulmonary thromboembolism,Narrow,Narrow
+respiratory_tract_infection_acute,763888005,Necrotizing pneumonia caused by Panton-Valentine leukocidin producing Staphylococcus aureus (disorder),Necrotising pneumonia caused by Panton-Valentine leukocidin producing Staphylococcus aureus,Unclassified,Narrow
+respiratory_tract_infection_acute,206284006,Congenital group A hemolytic streptococcal pneumonia,Congenital group A haemolytic streptococcal pneumonia,Unclassified,Unclassified
+respiratory_tract_infection_acute,450715004,Influenza caused by Influenza A virus subtype H7,Influenza due to Influenza A virus subtype H7,Unclassified,Unclassified
+respiratory_tract_infection_acute,870361009,Severe acute respiratory syndrome coronavirus 2 IgG,Immunoglobulin G antibody to severe acute respiratory syndrome coronavirus 2 (substance),Exclude,Exclude
+respiratory_tract_infection_acute,870362002,Severe acute respiratory syndrome coronavirus 2 IgM,Immunoglobulin M antibody to severe acute respiratory syndrome coronavirus 2 (substance),Exclude,Exclude
+respiratory_tract_infection_acute,450716003,Influenza caused by Influenza A virus subtype H9 (disorder),Influenza due to Influenza A virus subtype H9,Unclassified,Narrow
+respiratory_tract_infection_acute,10625391000119100,Bronchopneumonia caused by methicillin susceptible Staphylococcus aureus (disorder),Bronchopneumonia due to methicillin susceptible Staphylococcus aureus,Unclassified,Narrow
+respiratory_tract_infection_acute,1092951000119106,Pneumonia caused by Bordetella parapertussis,Pneumonia due to Bordetella parapertussis,Unclassified,Unclassified
+respiratory_tract_infection_acute,10625671000119106,Bronchopneumonia caused by Streptococcus (disorder),Bronchopneumonia due to Streptococcus,Unclassified,Narrow
+respiratory_tract_infection_acute,38699009,Pneumonia due to Histoplasma capsulatum,Pneumonia caused by Histoplasma capsulatum | Pneumonia caused by Histoplasma capsulatum (disorder),Unclassified,Unclassified
+respiratory_tract_infection_acute,1176988004,Pneumonia caused by Enterobacter (disorder),Enterobacter pneumonia,Unclassified,Narrow
+respiratory_tract_infection_acute,123589003,Necrotizing bronchopneumonia (disorder),Necrotising bronchopneumonia,Unclassified,Narrow
+respiratory_tract_infection_acute,880529761000119102,Infection of lower respiratory tract caused by SARS-CoV-2,Infection of lower respiratory tract caused by severe acute respiratory syndrome coronavirus 2 (disorder),Narrow,Narrow
+respiratory_tract_infection_acute,870590002,Acute hypoxemic respiratory failure due to COVID-19,Acute hypoxemic respiratory failure due to disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),Exclude,Exclude
+respiratory_tract_infection_acute,138389411000119105,Acute bronchitis caused by SARS-CoV-2,Acute bronchitis caused by severe acute respiratory syndrome coronavirus 2 (disorder),Narrow,Narrow
+respiratory_tract_infection_acute,674814021000119106,Acute respiratory distress syndrome due to disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),Acute respiratory distress syndrome due to COVID-19,Exclude,Exclude
+respiratory_tract_infection_acute,446594000,Infection of pharynx caused by Chlamydia trachomatis,Infection of pharynx due to Chlamydia trachomatis,Narrow,Narrow
+respiratory_tract_infection_acute,407495009,Disease due to Respirovirus,Disease caused by Respirovirus | Disease caused by Respirovirus (disorder),Exclude,Unclassified
+respiratory_tract_infection_acute,10625591000119108,Bronchopneumonia due to Staphylococcus,Bronchopneumonia caused by Staphylococcus (disorder) | Bronchopneumonia caused by Staphylococcus,Unclassified,Narrow
+respiratory_tract_infection_acute,22951000119104,Spasmodic croup (disorder),Recurrent croup,Unclassified,Unclassified
+respiratory_tract_infection_acute,10625151000119107,Bronchopneumonia caused by Group A Streptococcus (disorder),Bronchopneumonia due to Group A Streptococcus,Unclassified,Unclassified
+respiratory_tract_infection_acute,10625191000119102,Bronchopneumonia caused by Group B Streptococcus,Bronchopneumonia due to Group B Streptococcus,Unclassified,Unclassified
+respiratory_tract_infection_acute,29301000087104,Severe acute respiratory syndrome coronavirus 2 recombinant spike protein antigen,Antigen of severe acute respiratory syndrome coronavirus 2 recombinant spike protein (substance),Exclude,Exclude
+respiratory_tract_infection_acute,10625031000119102,Bronchopneumonia due to anaerobic bacteria,Bronchopneumonia caused by anaerobic bacteria (disorder) | Bronchopneumonia caused by anaerobic bacteria,Unclassified,Narrow
+respiratory_tract_infection_acute,266337001,Acute epiglottitis (non-streptococcal),Acute epiglottitis (non-streptococcal) (disorder),Narrow,Narrow
+respiratory_tract_infection_acute,16311000119108,Pneumonia due to influenza,Pneumonia caused by influenza virus | Pneumonia caused by influenza virus (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,10625511000119104,Bronchopneumonia caused by Pseudomonas (disorder),Bronchopneumonia due to Pseudomonas,Unclassified,Narrow
+respiratory_tract_infection_acute,442696006,Influenza caused by Influenza A virus subtype H1N1,Influenza due to Influenza A virus subtype H1N1,Unclassified,Unclassified
+respiratory_tract_infection_acute,92971000087109,Pharyngitis caused by Streptococcus pyogenes,Inflammation of pharynx caused by Streptococcus pyogenes (disorder),Unclassified,Unclassified
+respiratory_tract_infection_acute,195684009,Acute haemophilus influenzae laryngitis,Acute laryngitis caused by Haemophilus influenzae | Acute laryngitis caused by Haemophilus influenzae (disorder),Narrow,Narrow
+respiratory_tract_infection_acute,195680000,Acute edematous laryngitis,Acute oedematous laryngitis,Narrow,Narrow
+respiratory_tract_infection_acute,232432003,Pediatric acute epiglottitis and supraglottitis (disorder),Paediatric acute epiglottitis and supraglottitis,Narrow,Narrow
+respiratory_tract_infection_acute,10685111000119102,Upper respiratory tract infection caused by influenza virus (disorder),Upper respiratory tract infection due to Influenza,Narrow,Narrow
+respiratory_tract_infection_acute,240635003,Leishmanial pneumonia,Pneumonia caused by Leishmania (disorder),Unclassified,Unclassified
+respiratory_tract_infection_acute,84353005,Pulmonary disease caused by Mycobacteria (disorder),Pulmonary disease due to Mycobacteria,Unclassified,Exclude
+respiratory_tract_infection_acute,371685005,Infection caused by Mycobacterium avium (disorder),Infection due to Mycobacterium avium,Exclude,Exclude
+respiratory_tract_infection_acute,442094008,Pneumonia caused by Histoplasma (disorder),Pneumonia due to Histoplasma,Unclassified,Unclassified
+respiratory_tract_infection_acute,1179416004,Severe acute respiratory syndrome coronavirus 2 DNA,Deoxyribonucleic acid of severe acute respiratory syndrome coronavirus 2 (substance),Exclude,Exclude
+respiratory_tract_infection_acute,10625071000119104,Bronchopneumonia caused by bacteria,Bronchopneumonia due to bacteria,Unclassified,Narrow
+respiratory_tract_infection_acute,429271009,Ventilator associated pneumonia,Ventilator-acquired pneumonia (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,420403001,Pneumocystosis with AIDS (acquired immunodeficiency syndrome),Pneumocystosis with acquired immunodeficiency syndrome (disorder) | Pneumocystosis associated with AIDS,Unclassified,Unclassified
+respiratory_tract_infection_acute,12571000132104,Herpes zoster pneumonia,Pneumonia caused by Herpes zoster (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,1155866009,Messenger ribonucleic acid of severe acute respiratory syndrome coronavirus 2 encoding spike protein (substance),Severe acute respiratory syndrome coronavirus 2 mRNA encoding spike protein,Exclude,Exclude
+respiratory_tract_infection_acute,715659006,Respiratory diphtheria,Diphtheria of respiratory system (disorder),Narrow,Narrow
+respiratory_tract_infection_acute,1296672005,Acute infective pharyngitis caused by Streptococcus (disorder),Acute streptococcal pharyngitis,Narrow,Narrow
+respiratory_tract_infection_acute,195647007,Acute respiratory infections,Acute respiratory infection (disorder),Narrow,Narrow
+respiratory_tract_infection_acute,181007,Haemorrhagic bronchopneumonia,Hemorrhagic bronchopneumonia (disorder) | Hemorrhagic bronchopneumonia,Unclassified,Unclassified
+respiratory_tract_infection_acute,195881003,Pneumonia due to respiratory syncytial virus,Pneumonia caused by respiratory syncytial virus (disorder) | Pneumonia caused by respiratory syncytial virus,Narrow,Narrow
+respiratory_tract_infection_acute,87695000,Necrotizing bronchiolitis,Necrotising bronchiolitis,Unclassified,Narrow
+respiratory_tract_infection_acute,195721005,Acute bronchitis caused by Haemophilus influenzae,Acute haemophilus influenzae bronchitis,Narrow,Narrow
+respiratory_tract_infection_acute,233603001,Acute bronchiolitis caused by adenovirus (disorder),Acute bronchiolitis due to adenovirus,Narrow,Narrow
+respiratory_tract_infection_acute,45556008,Pulmonary tularemia,Pulmonary tularaemia,Unclassified,Unclassified
+respiratory_tract_infection_acute,445096001,Pneumonia caused by Human metapneumovirus,Pneumonia due to Human metapneumovirus,Unclassified,Narrow
+respiratory_tract_infection_acute,441658007,Pneumonia caused by Staphylococcus aureus (disorder),Pneumonia due to Staphylococcus aureus,Unclassified,Narrow
+respiratory_tract_infection_acute,30270006,Infection caused by Human parainfluenza virus 3 (disorder),Infection due to Human parainfluenza virus 3,Exclude,Narrow
+respiratory_tract_infection_acute,187196002,Toxoplasma pneumonia,Pneumonia caused by Toxoplasma (disorder),Unclassified,Unclassified
+respiratory_tract_infection_acute,409664000,Pneumonia caused by anaerobic bacteria (disorder),Pneumonia due to anaerobic bacteria,Unclassified,Narrow
+respiratory_tract_infection_acute,409665004,Pneumonia caused by aerobic bacteria (disorder),Pneumonia due to aerobic bacteria,Unclassified,Narrow
+respiratory_tract_infection_acute,128711000119106,Pneumonia caused by methicillin susceptible Staphylococcus aureus (disorder),Pneumonia due to methicillin susceptible Staphylococcus aureus,Unclassified,Narrow
+respiratory_tract_infection_acute,233617005,Hemorrhagic pneumonia,Haemorrhagic pneumonia,Unclassified,Unclassified
+respiratory_tract_infection_acute,206285007,Congenital group B hemolytic streptococcal pneumonia (disorder),Congenital group B haemolytic streptococcal pneumonia,Unclassified,Unclassified
+respiratory_tract_infection_acute,196035006,Pneumonitis caused by inhalation of vomitus (disorder),Pneumonitis due to inhalation of vomitus,Unclassified,Unclassified
+respiratory_tract_infection_acute,24662006,Influenza caused by Influenza B virus,"Influenza due to Influenza B virus | Influenza due to Influenza virus, type B",Unclassified,Narrow
+respiratory_tract_infection_acute,81524006,"Influenza due to Influenza virus, type C",Influenza due to Influenza C virus | Influenza caused by Influenza C virus (disorder) | Influenza caused by Influenza C virus,Exclude,Narrow
+respiratory_tract_infection_acute,75426006,Aspiration pneumonia caused by regurgitated food (disorder),Aspiration pneumonia due to regurgitated food,Unclassified,Unclassified
+respiratory_tract_infection_acute,448421008,Sepsis due to Streptococcus pneumoniae,Sepsis caused by Streptococcus pneumoniae (disorder) | Sepsis caused by Streptococcus pneumoniae,Unclassified,Exclude
+respiratory_tract_infection_acute,421671002,Pneumonia associated with AIDS,Pneumonia with AIDS (acquired immunodeficiency syndrome) | Pneumonia with acquired immunodeficiency syndrome (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,421508002,Viral pneumonia with acquired immunodeficiency syndrome (disorder),Viral pneumonia with AIDS (acquired immunodeficiency syndrome) | Viral pneumonia associated with AIDS,Unclassified,Narrow
+respiratory_tract_infection_acute,420544002,Bacterial pneumonia associated with AIDS,Bacterial pneumonia with AIDS (acquired immunodeficiency syndrome) | Bacterial pneumonia with acquired immunodeficiency syndrome (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,420787001,Pneumococcal pneumonia associated with AIDS,Pneumococcal pneumonia with AIDS (acquired immunodeficiency syndrome) | Pneumococcal pneumonia with acquired immunodeficiency syndrome (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,12611000132107,SARS (severe acute respiratory syndrome) confirmed,Severe acute respiratory syndrome confirmed (situation),Exclude,Exclude
+respiratory_tract_infection_acute,415125002,Pneumocystosis jirovecii pneumonia (disorder),Pneumocystosis pneumonia,Unclassified,Unclassified
+respiratory_tract_infection_acute,10625231000119106,Bronchopneumonia due to Haemophilus influenzae,Bronchopneumonia caused by Haemophilus influenzae | Bronchopneumonia caused by Haemophilus influenzae (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,719522009,Infection of upper respiratory tract caused by Candida co-occurrent with human immunodeficiency virus infection (disorder),Candidiasis of upper respiratory tract co-occurrent with human immunodeficiency virus infection,Narrow,Narrow
+respiratory_tract_infection_acute,240444009,Fusobacterial necrotizing tonsillitis,Fusobacterial necrotising tonsillitis,Narrow,Narrow
+respiratory_tract_infection_acute,707509000,Tracheobronchitis caused by Aspergillus,Tracheobronchitis due to Aspergillus,Unclassified,Unclassified
+respiratory_tract_infection_acute,707508008,Pneumonia caused by Schistosoma haematobium,Pneumonia due to Schistosoma haematobium,Unclassified,Unclassified
+respiratory_tract_infection_acute,707503004,Pneumonia caused by Schistosoma mansoni,Pneumonia due to Schistosoma mansoni,Unclassified,Unclassified
+respiratory_tract_infection_acute,707507003,Pneumonia caused by Schistosoma japonicum (disorder),Pneumonia due to Schistosoma japonicum,Unclassified,Unclassified
+respiratory_tract_infection_acute,47082005,Congenital pneumonia caused by rubella (disorder),Congenital rubella pneumonitis | Congenital rubella pneumonia,Unclassified,Unclassified
+respiratory_tract_infection_acute,195896004,Pneumonia due to pleuropneumonia-like organism,Pneumonia caused by pleuropneumonia-like organism (disorder) | Pneumonia caused by pleuropneumonia-like organism,Unclassified,Unclassified
+respiratory_tract_infection_acute,10625631000119108,Bronchopneumonia caused by Staphylococcus aureus,Bronchopneumonia due to Staphylococcus aureus,Unclassified,Narrow
+respiratory_tract_infection_acute,74372003,Gonorrhea of pharynx (disorder),Gonorrhoea of pharynx,Unclassified,Unclassified
+respiratory_tract_infection_acute,124691000119101,Pneumonia caused by methicillin resistant Staphylococcus aureus (disorder),Pneumonia due to methicillin resistant Staphylococcus aureus,Unclassified,Narrow
+respiratory_tract_infection_acute,10625551000119103,Bronchopneumonia caused by respiratory syncytial virus (disorder),Bronchopneumonia due to respiratory syncytial virus,Narrow,Narrow
+respiratory_tract_infection_acute,421047005,Candidiasis of lung with acquired immunodeficiency syndrome (disorder),Candidiasis of lung with AIDS (acquired immunodeficiency syndrome) | Candidiasis of lung associated with AIDS,Unclassified,Narrow
+respiratory_tract_infection_acute,142931000119100,Pneumonia due to H1N1 influenza,Pneumonia caused by Influenza A virus subtype H1N1 (disorder) | Pneumonia caused by Influenza A virus subtype H1N1,Unclassified,Narrow
+respiratory_tract_infection_acute,119981000146107,Dyspnea caused by severe acute respiratory syndrome coronavirus 2 (disorder),Dyspnoea caused by SARS-CoV-2 | Dyspnea caused by SARS-CoV-2,Exclude,Exclude
+respiratory_tract_infection_acute,1240541000000107,Infection of upper respiratory tract caused by Severe acute respiratory syndrome coronavirus 2,Infection of upper respiratory tract caused by SARS-CoV-2,Narrow,Narrow
+respiratory_tract_infection_acute,10625111000119106,Bronchopneumonia due to Escherichia coli,Bronchopneumonia caused by Escherichia coli | Bronchopneumonia caused by Escherichia coli (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,430395005,Pneumonia caused by Gram negative bacteria (disorder),Pneumonia due to Gram negative bacteria,Unclassified,Narrow
+respiratory_tract_infection_acute,328531000119104,Upper respiratory tract infection caused by Influenza A virus,Upper respiratory tract infection due to Influenza A | Upper respiratory tract infection caused by Influenza A,Narrow,Narrow
+respiratory_tract_infection_acute,1082721000119101,Pneumonia due to Ascaris,Pneumonia caused by Ascaris | Pneumonia caused by Ascaris (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,441590008,Pneumonia caused by Severe acute respiratory syndrome coronavirus,Pneumonia due to Severe acute respiratory syndrome coronavirus,Narrow,Narrow
+respiratory_tract_infection_acute,186435004,Bacterial infection due to Klebsiella pneumoniae,Bacterial infection caused by Klebsiella pneumoniae | Friedlander's bacillus infection (disorder),Exclude,Exclude
+respiratory_tract_infection_acute,16182006,Disease caused by Pneumovirus,Disease due to Pneumovirus,Unclassified,Unclassified
+respiratory_tract_infection_acute,442438000,Influenza caused by Influenza A virus (disorder),Influenza due to Influenza A virus,Unclassified,Narrow
+respiratory_tract_infection_acute,10625711000119105,Bronchopneumonia due to Streptococcus pneumoniae,Bronchopneumonia caused by Streptococcus pneumoniae | Bronchopneumonia caused by Streptococcus pneumoniae (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,1157045004,Antigen of severe acute respiratory syndrome coronavirus 2 protein (substance),Severe acute respiratory syndrome coronavirus 2 protein antigen,Exclude,Exclude
+respiratory_tract_infection_acute,1187591006,Deoxyribonucleic acid plasmid encoding severe acute respiratory syndrome coronavirus 2 spike protein (substance),Severe acute respiratory syndrome coronavirus 2 DNA plasmid encoding spike protein,Exclude,Exclude
+respiratory_tract_infection_acute,51530003,Pneumonia caused by Escherichia coli (disorder),Pneumonia due to Escherichia coli,Unclassified,Narrow
+respiratory_tract_infection_acute,39172002,Pneumonia caused by Proteus mirabilis,Pneumonia due to Proteus mirabilis,Unclassified,Unclassified
+respiratory_tract_infection_acute,1163489008,Bronchitis caused by Human metapneumovirus (disorder),Human metapneumovirus bronchitis,Unclassified,Narrow
+respiratory_tract_infection_acute,10625271000119109,Bronchopneumonia due to Human metapneumovirus,Bronchopneumonia caused by Human metapneumovirus (disorder) | Bronchopneumonia caused by Human metapneumovirus,Unclassified,Narrow
+respiratory_tract_infection_acute,406595002,Infection due to Mycoplasma pneumoniae,Infection caused by Mycoplasma pneumoniae | Infection caused by Mycoplasma pneumoniae (disorder),Exclude,Narrow
+respiratory_tract_infection_acute,882784691000119100,Pneumonia caused by severe acute respiratory syndrome coronavirus 2 (disorder),Pneumonia caused by SARS-CoV-2,Narrow,Narrow
+respiratory_tract_infection_acute,142941000119109,Upper respiratory tract infection due to H1N1 influenza,Upper respiratory tract infection caused by Influenza A virus subtype H1N1 (disorder) | Upper respiratory tract infection caused by Influenza A virus subtype H1N1,Narrow,Narrow
+respiratory_tract_infection_acute,445102008,Bronchiolitis due to Human metapneumovirus,Inflammation of bronchiole caused by Human metapneumovirus (disorder) | Inflammation of bronchiole caused by Human metapneumovirus,Unclassified,Narrow
+respiratory_tract_infection_acute,10625431000119105,Bronchopneumonia caused by Mycoplasma pneumoniae (disorder),Bronchopneumonia due to Mycoplasma pneumoniae,Unclassified,Unclassified
+respiratory_tract_infection_acute,31920006,Hemorrhagic varicella pneumonitis,Haemorrhagic varicella pneumonia | Hemorrhagic pneumonia caused by varicella (disorder) | Haemorrhagic varicella pneumonitis | Hemorrhagic varicella pneumonia,Unclassified,Unclassified
+respiratory_tract_infection_acute,707448003,Influenza caused by Influenza A virus subtype H7N9 (disorder),Influenza due to Influenza A virus subtype H7N9,Unclassified,Unclassified
+respiratory_tract_infection_acute,10625351000119105,Bronchopneumonia due to methicillin resistant Staphylococcus aureus,Bronchopneumonia caused by methicillin resistant Staphylococcus aureus (disorder) | Bronchopneumonia caused by methicillin resistant Staphylococcus aureus,Unclassified,Narrow
+respiratory_tract_infection_acute,64479007,Pneumonia caused by Klebsiella pneumoniae,Pneumonia due to Klebsiella pneumoniae,Unclassified,Narrow
+respiratory_tract_infection_acute,1351688002,Messenger ribonucleic acid of severe acute respiratory syndrome coronavirus 2 encoding JN.1 lineage spike protein (substance),Severe acute respiratory syndrome coronavirus 2 mRNA encoding JN.1 lineage spike protein,Exclude,Exclude
+respiratory_tract_infection_acute,408681003,Healthcare associated legionnaire's disease (disorder),Healthcare associated Legionnaires' disease,Unclassified,Unclassified
+respiratory_tract_infection_acute,34020007,Pneumonia caused by Streptococcus,Pneumonia due to Streptococcus,Unclassified,Narrow
+respiratory_tract_infection_acute,41381004,Pneumonia caused by Pseudomonas,Pneumonia due to Pseudomonas,Unclassified,Narrow
+respiratory_tract_infection_acute,1287546003,Messenger ribonucleic acid of severe acute respiratory syndrome coronavirus 2 encoding BA.4/BA.5 lineage spike protein (substance),Severe acute respiratory syndrome coronavirus 2 mRNA encoding BA.4/BA.5 lineage spike protein,Exclude,Exclude
+respiratory_tract_infection_acute,1287627006,Severe acute respiratory syndrome coronavirus 2 mRNA encoding B lineage spike protein,Messenger ribonucleic acid of severe acute respiratory syndrome coronavirus 2 encoding B lineage spike protein (substance),Exclude,Exclude
+respiratory_tract_infection_acute,425464007,Hospital acquired pneumonia,Nosocomial pneumonia (disorder),Unclassified,Narrow
+respiratory_tract_infection_acute,1287628001,Messenger ribonucleic acid of severe acute respiratory syndrome coronavirus 2 encoding BA.1 lineage spike protein (substance),Severe acute respiratory syndrome coronavirus 2 mRNA encoding BA.1 lineage spike protein,Exclude,Exclude
+respiratory_tract_infection_acute,10625311000119109,Bronchopneumonia due to Klebsiella pneumoniae,Bronchopneumonia caused by Klebsiella pneumoniae (disorder) | Bronchopneumonia caused by Klebsiella pneumoniae,Unclassified,Narrow
+respiratory_tract_infection_acute,407496005,Infection due to Human parainfluenza virus 1,Infection caused by Human parainfluenza virus 1 (disorder) | Infection caused by Human parainfluenza virus 1,Exclude,Narrow
+respiratory_tract_infection_acute,1119343008,Severe acute respiratory syndrome coronavirus 2 mRNA,Messenger ribonucleic acid of severe acute respiratory syndrome coronavirus 2 (substance),Exclude,Exclude
+respiratory_tract_infection_acute,269574000,Infection by Legionella pneumophilia,Infection caused by Legionella pneumophilia (disorder),Exclude,Exclude
+respiratory_tract_infection_acute,10624991000119103,Bronchopneumonia caused by Achromobacter (disorder),Bronchopneumonia due to Achromobacter,Unclassified,Narrow
+respiratory_tract_infection_acute,788997004,Obstruction of tracheobronchial tree caused by Aspergillus infection (disorder),Obstructing Aspergillus tracheobronchitis,Narrow,Unclassified
+respiratory_tract_infection_acute,41546002,Disease caused by Rhinovirus (disorder),Disease due to Rhinovirus,Exclude,Unclassified
+respiratory_tract_infection_acute,1187256004,Viral pneumonia due to Epstein-Barr virus infectious mononucleosis,Viral pneumonia due to infectious mononucleosis caused by human herpesvirus 4 (disorder),Unclassified,Unclassified
+respiratory_tract_infection_acute,195728004,Acute bronchitis caused by rhinovirus (disorder),Acute bronchitis due to rhinovirus,Narrow,Narrow
+respiratory_tract_infection_acute,195739001,Acute bronchiolitis caused by respiratory syncytial virus (disorder),Acute bronchiolitis due to respiratory syncytial virus,Narrow,Narrow
+respiratory_tract_infection_acute,415724006,Tonsillitis due to Gram negative bacteria,Tonsillitis caused by Gram negative bacteria (disorder) | Tonsillitis caused by Gram negative bacteria,Unclassified,Narrow
+single_organ_cutaneous_vasculitis_socv,239945009,Hypocomplementemic urticarial vasculitis,Hypocomplementaemic urticarial vasculitis,Exclude,Exclude
+single_organ_cutaneous_vasculitis_socv,402664001,Localised cutaneous vasculitis,Localized cutaneous vasculitis (disorder) | Localized cutaneous vasculitis,Narrow,Narrow
+single_organ_cutaneous_vasculitis_socv,718217000,Cutaneous leukocytoclastic angiitis,Cutaneous leucocytoclastic angiitis,Narrow,Narrow
+single_organ_cutaneous_vasculitis_socv,238806009,Infantile acute hemorrhagic edema,Infantile acute haemorrhagic oedema,Narrow,Narrow
+single_organ_cutaneous_vasculitis_socv,870336006,Necrotising cutaneous vasculitis due to childhood type dermatomyositis,Necrotizing cutaneous vasculitis due to childhood type dermatomyositis | Necrotizing cutaneous vasculitis due to childhood type dermatomyositis (disorder),Exclude,Exclude
+single_organ_cutaneous_vasculitis_socv,402416000,"Urticarial vasculitis with monoclonal immunoglobulin M component, Schnitzler (disorder)","Urticarial vasculitis with monoclonal IgM component, Schnitzler",Exclude,Exclude
+single_organ_cutaneous_vasculitis_socv,402655006,Necrotizing cutaneous vasculitis,Necrotising cutaneous vasculitis,Exclude,Exclude
+type_1_diabetes,28032008,Insulin dependent diabetes mellitus type 1B,Insulin dependent diabetes mellitus type IB (disorder),Narrow,Narrow
+type_1_diabetes,60991000119100,Blindness due to type 1 diabetes mellitus,Blindness co-occurrent and due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,421437000,Hypoglycemic coma due to type 1 diabetes mellitus,Hypoglycaemic coma due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,314893005,Type 1 diabetes mellitus with arthropathy,Arthropathy due to type 1 diabetes mellitus (disorder),Narrow,Narrow
+type_1_diabetes,10656231000119100,Skin ulcer of toe due to diabetes mellitis type 1,Ulcer of skin of toe due to type 1 diabetes mellitus (disorder) | Skin ulcer of toe due to diabetes mellitus type 1,Unclassified,Narrow
+type_1_diabetes,16747101000119101,Severe nonproliferative retinopathy of bilateral eyes due to diabetes mellitus type 1 (disorder),Bilateral severe nonproliferative retinopathy of eyes due to diabetes mellitus type 1,Narrow,Narrow
+type_1_diabetes,691000119103,Erectile dysfunction associated with Type 1 diabetes mellitus,Erectile dysfunction due to type 1 diabetes mellitus (disorder) | Erectile dysfunction due to type 1 diabetes mellitus | Diabetic erectile dysfunction associated with type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,16749781000119101,Bilateral proliferative retinopathy of eyes due to diabetes mellitus type 1,Proliferative retinopathy of bilateral eyes due to diabetes mellitus type 1 (disorder),Narrow,Narrow
+type_1_diabetes,46635009,Diabetes mellitus type 1 (disorder),Type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,190330002,Hyperosmolar coma due to type 1 diabetes mellitus (disorder),"Diabetes mellitus, juvenile type, with hyperosmolar coma",Narrow,Narrow
+type_1_diabetes,420514000,Persistent proteinuria associated with type 1 diabetes mellitus,Persistent proteinuria due to type 1 diabetes mellitus | Persistent proteinuria due to type 1 diabetes mellitus (disorder),Narrow,Narrow
+type_1_diabetes,190368000,Type I diabetes mellitus with ulcer (disorder),Type 1 diabetes mellitus with ulcer,Narrow,Narrow
+type_1_diabetes,190372001,Type I diabetes mellitus maturity onset (disorder),Type 1 diabetes mellitus maturity onset,Exclude,Narrow
+type_1_diabetes,1290118005,Presymptomatic type 1 diabetes mellitus,Presymptomatic diabetes mellitus type 1 (disorder),Narrow,Exclude
+type_1_diabetes,104941000119109,Ischaemia of retina due to type 1 diabetes mellitus,Ischemia of retina due to type 1 diabetes mellitus (disorder) | Ischemia of retina due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,368521000119107,Disorder of nerve co-occurrent and due to type 1 diabetes mellitus,Disorder of nerve due to type 1 diabetes mellitus (disorder) | Disorder of nerve due to type 1 diabetes mellitus,Narrow,Exclude
+type_1_diabetes,109171000119104,Retinal edema due to type 1 diabetes mellitus (disorder),Retinal oedema due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,23045005,Insulin dependent diabetes mellitus type IA (disorder),Insulin dependent diabetes mellitus type 1A,Narrow,Narrow
+type_1_diabetes,769219006,Macular oedema due to type 1 diabetes mellitus,Macular edema due to type 1 diabetes mellitus | Macular edema due to type 1 diabetes mellitus (disorder),Narrow,Narrow
+type_1_diabetes,137941000119106,Hyperlipidemia due to type 1 diabetes mellitus,Hyperlipidaemia due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,367991000119101,Hyperglycemia due to type 1 diabetes mellitus (disorder),Hyperglycaemia due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,16697521000119104,Bilateral moderate nonproliferative retinopathy due to diabetes mellitus type 1,Moderate nonproliferative retinopathy of bilateral eyes due to diabetes mellitus type 1 (disorder),Narrow,Narrow
+type_1_diabetes,16746661000119106,Bilateral nonproliferative retinopathy of eyes due to diabetes mellitus type 1,Nonproliferative retinopathy of bilateral eyes due to diabetes mellitus type 1 (disorder),Narrow,Narrow
+type_1_diabetes,84371000119108,Hypoglycemia due to type 1 diabetes mellitus (disorder),Hypoglycaemia due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,420868002,Disorder due to type 1 diabetes mellitus,Disorder associated with type 1 diabetes mellitus,Exclude,Narrow
+type_1_diabetes,87471000119106,Ulcer of ankle due to type 1 diabetes mellitus (disorder),Ankle ulcer due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,120711000119108,Hypoglycemic unawareness due to type 1 diabetes mellitus (disorder),Hypoglycaemic unawareness due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,421305000,Persistent microalbuminuria associated with type 1 diabetes mellitus,Persistent microalbuminuria due to type 1 diabetes mellitus (disorder) | Persistent microalbuminuria due to type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,421920002,Cataract of eye due to diabetes mellitus type 1 (disorder),Cataract due to diabetes mellitus type 1,Narrow,Narrow
+type_1_diabetes,104951000119106,Diabetic vitreous hemorrhage due to type 1 diabetes mellitus,Vitreous haemorrhage due to type 1 diabetes mellitus | Diabetic vitreous haemorrhage due to type 1 diabetes mellitus | Vitreous hemorrhage due to type 1 diabetes mellitus | Vitreous hemorrhage due to type 1 diabetes mellitus (disorder),Narrow,Narrow
+type_1_diabetes,420825003,Gangrene due to type 1 diabetes mellitus,Gangrene associated with type 1 diabetes mellitus,Narrow,Narrow
+type_1_diabetes,16745411000119104,Mild nonproliferative retinopathy of bilateral eyes due to diabetes mellitus type 1 (disorder),Bilateral mild nonproliferative retinopathy due to diabetes mellitus type 1,Narrow,Narrow

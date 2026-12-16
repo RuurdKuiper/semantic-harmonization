@@ -302,7 +302,13 @@ def publish():
     from experiments.benchmark_discussion_20261215.update import apply as benchmark_discussion
     benchmark_discussion(PAPER)
     from experiments.figure_placement_20261215.update import apply as figure_placement
+    from experiments.performance_metrics_20261215.update import apply as performance_metrics
+    performance_metrics(PAPER)
+    from experiments.model_prompts_20261215.update import apply as model_prompts
+    model_prompts(PAPER)
     figure_placement(PAPER)
+    from experiments.preprint_style_20261215.update import apply as preprint_style
+    preprint_style(PAPER)
     with (PAPER/'final_results_build.log').open('w') as log:
         subprocess.run(['latexmk','-pdf','-interaction=nonstopmode','-halt-on-error','main.tex','review.tex'],cwd=PAPER,
             stdout=log,stderr=subprocess.STDOUT,check=True)

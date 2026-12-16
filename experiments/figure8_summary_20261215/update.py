@@ -4,6 +4,7 @@ os.environ.setdefault('MPLBACKEND', 'Agg')
 os.environ.setdefault('MPLCONFIGDIR', '/tmp/figure8_summary_mpl')
 os.environ.setdefault('XDG_CACHE_HOME', '/tmp/figure8_summary_cache')
 import json
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -98,11 +99,8 @@ def apply(target=PAPER):
     old='Figure 8 shows the arithmetic mean of each triplet after accepting verified formatting variants.'
     new='Appendix Figures A5--A7 show phenotype-level means across runs after accepting verified formatting variants; Figure 8 averages these values across phenotypes.'
     text=text.replace(old,new)
-    if r'\section*{Figure A5.' in text:
-        first=text.index('\\clearpage\n\\section*{Figure A5.')
-        next_figure = text.find('\\clearpage\n\\section*{Figure A8.',first)
-        last=next_figure if next_figure >= 0 else text.index(r'\input{execution_details_appendix.tex}',first)
-        text=text[:first]+text[last:]
+    for number in [5,6,7]:
+        text=re.sub(r'\\clearpage\s*\\section\*\{Figure A'+str(number)+r'\.[^}]*\}.*?\\end\{center\}\s*','',text,flags=re.S)
     captions={
         'recall':'Recall is the proportion of corpus-available required reference codes included in the final codelist; optional reference codes do not enter its denominator.',
         'precision':'Precision is the proportion of predicted codes present in the required or optional reference sets; other predicted codes remain in the denominator.',
@@ -113,7 +111,7 @@ def apply(target=PAPER):
         blocks.extend([r'\clearpage',r'\section*{Figure A'+str(number)+'. Published benchmark: phenotype-level '+title+'}',
             captions[metric]+' Both corpus scopes are shown for our two pipelines and Gemini 3 Pro. Published bars average three runs; our bars show single runs. Average weights the seven phenotypes equally.',
             r'\begin{center}\includegraphics[width=\textwidth]{figures/study_published_benchmark_'+metric+r'.pdf}\end{center}',''])
-    anchor=r'\input{execution_details_appendix.tex}'
+    anchor=(r'\clearpage'+'\n'+r'\section*{Figure A8.') if r'\section*{Figure A8.' in text else (r'\input{model_prompts_appendix.tex}' if r'\input{model_prompts_appendix.tex}' in text else r'\input{execution_details_appendix.tex}')
     assert text.count(anchor)==1
     path.write_text(text.replace(anchor,'\n'.join(blocks)+'\n'+anchor))
     path=target/'main.tex';path.write_text(path.read_text().replace('Figures A1--A4','Figures A1--A7'))

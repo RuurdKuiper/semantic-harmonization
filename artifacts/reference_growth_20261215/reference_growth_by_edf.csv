@@ -1,0 +1,17 @@
+phenotype,edf,split,v01_file,v02_file,all_codes_v01,all_codes_v02,all_codes_added,all_codes_removed,all_narrow_v01,all_narrow_v02,all_new_codes_narrow,all_existing_promoted_narrow,all_narrow_codes_removed,all_existing_demoted_narrow,all_narrow_net_change,all_labels_changed,evaluated_codes_v01,evaluated_codes_v02,evaluated_codes_added,evaluated_codes_removed,evaluated_narrow_v01,evaluated_narrow_v02,evaluated_new_codes_narrow,evaluated_existing_promoted_narrow,evaluated_narrow_codes_removed,evaluated_existing_demoted_narrow,evaluated_narrow_net_change,evaluated_labels_changed
+acute_disseminated_encephalomyelitis,ADEM,validation,Ref-set V.01.csv,Ref-set- V.02.csv,839,839,0,0,12,12,0,1,0,1,0,2,554,554,0,0,9,9,0,1,0,1,0,2
+acute_heart_failure,Acute Heart Failure,test,Ref-set V.01.csv,Ref-set-V.02.csv,1252,777,18,493,405,374,18,1,46,4,-31,5,919,436,10,493,277,240,10,1,46,2,-37,3
+acute_myocardial_infarction,Acute Myocardial Infarction ( AMI),validation,Ref-set-V.01.csv,Ref-set-V0.2.csv,370,421,51,0,159,231,50,22,0,0,72,22,209,244,35,0,107,152,34,11,0,0,45,11
+acute_respiratory_distress_syndrome_ards,Acute respiratory distress syndrome(ARDS),test,Ref-set- V.01.csv,Red-set V.02.csv,260,261,1,0,48,42,1,0,0,7,-6,7,121,122,1,0,14,11,1,0,0,4,-3,4
+anaphylaxis,Anaphylaxis,test,Ref- set V.01.csv,Ref-set V.02.csv,2410,2411,1,0,204,205,1,0,0,0,1,0,1506,1507,1,0,149,150,1,0,0,0,1,0
+depressive_disorder,Depressive disorder,test,Ref-set- V.01.csv,Ref-set V.02.csv,703,704,1,0,513,508,1,0,0,6,-5,6,441,442,1,0,314,313,1,0,0,2,-1,2
+fever,Fever,test,Ref-set-V.01.csv,Ref-set-V.02.csv,390,424,34,0,299,268,11,0,0,42,-31,42,225,247,22,0,177,165,10,0,0,22,-12,22
+gestational_diabetes,Gestational diabetes,test,Ref-set V.01.csv,Ref-set V.02.csv,161,166,5,0,28,34,5,1,0,0,6,1,97,100,3,0,22,26,3,1,0,0,4,1
+gout,Gout,test,Ref-set V.01.csv,Ref-set V.02.csv,1009,1011,2,0,863,865,2,0,0,0,2,0,914,916,2,0,784,786,2,0,0,0,2,0
+ischemic_stroke,Ischemic Stroke,test,Ref-set-V.01.csv,Ref-set V.02.csv,730,807,77,0,298,369,73,0,0,2,71,2,530,600,70,0,255,319,66,0,0,2,64,2
+kidney_disease,Kidney disease,validation,Ref-set V.01.csv,Ref-set V.02.csv,6070,4912,803,1961,3192,3484,699,120,349,178,292,324,4950,3571,577,1956,2501,2585,473,117,349,157,84,295
+leukemia,Leukemia,test,Ref-set V.01.csv,Ref-set v.02.csv,1829,1853,24,0,1366,1371,7,0,0,2,5,2,880,891,11,0,626,628,4,0,0,2,2,2
+pulmonary_embolism_pe,Pulmonary Embolism (PE),test,Ref-set-V.01.csv,Ref-set- V.02.csv,149,177,28,0,80,92,12,0,0,0,12,0,91,109,18,0,54,66,12,0,0,0,12,0
+respiratory_tract_infection_acute,Respiratory tract infection (acute),test,Ref-set V.01.csv,Ref-set V.02.csv,2040,2427,392,5,1382,1710,342,5,3,16,328,21,1170,1464,294,0,815,1062,256,5,0,14,247,19
+single_organ_cutaneous_vasculitis_socv,Single Organ Cutaneous Vasculitis (SOCV),test,Ref-set V.01.csv,Ref-set V.02.csv,219,219,0,0,42,40,0,0,0,2,-2,2,108,108,0,0,29,27,0,0,0,2,-2,2
+type_1_diabetes,Type 1 Diabetes,test,Ref-set V.01.csv,Ref-set V.02.csv,553,567,14,0,310,309,13,0,0,14,-1,14,365,379,14,0,251,250,13,0,0,14,-1,14

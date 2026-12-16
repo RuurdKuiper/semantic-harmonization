@@ -1,0 +1,13 @@
+% Neutral preprint headers; retain the existing typesetting and pagination.
+\makeatletter
+\def\ps@preprint{%
+  \def\@oddhead{\small\itshape Preprint\hfill\normalfont\thepage}%
+  \def\@evenhead{\small\normalfont\thepage\hfill\itshape Preprint}%
+  \let\@oddfoot\@empty
+  \let\@evenfoot\@empty
+}
+\let\ps@headings\ps@preprint
+\let\ps@opening\ps@preprint
+\makeatother
+\AtBeginDocument{\pagestyle{preprint}}
+\hypersetup{pdfsubject={Preprint}}
